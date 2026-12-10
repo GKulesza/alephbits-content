@@ -1,0 +1,24 @@
+{
+  "packId": "6pz0o791:pl",
+  "bookId": "6pz0o791",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-10",
+  "lastReviewedAt": "2026-12-10",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/21 CollectionTwentyOne.md. Inspiration date 2025-10-13."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "qIaYDM7KTBA"
+    }
+  ],
+  "revisionNotes": "Collection Twenty One import — Polish only."
+}

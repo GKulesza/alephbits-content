@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Amadeusz?",
+      "answers": [
+        "Dwanaście",
+        "Osiem",
+        "Dziesięć",
+        "Czternaście"
+      ],
+      "correctIndex": 0,
+      "explanation": "Amadeusz ma dwanaście lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Amadeusz nie potrafi na początku?",
+      "answers": [
+        "Mówić do ludzi",
+        "Słuchać zwierząt",
+        "Czytać map",
+        "Liczyć monet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nie potrafi mówić do ludzi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię papuga z pierwszego rozdziału?",
+      "answers": [
+        "Aldona",
+        "Bianka",
+        "Melania",
+        "Honorata"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rozdział jest o papudze Aldonie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto w szkole mówi, że rozmowa ze zwierzętami jest czymś więcej?",
+      "answers": [
+        "Bianka",
+        "Anita",
+        "Daria",
+        "Celina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bianka staje w jego obronie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Amadeusz otwiera po powrocie?",
+      "answers": [
+        "Lecznicę dla zwierząt",
+        "Aptekę z piasku",
+        "Warsztat szewski",
+        "Klub opowieści"
+      ],
+      "correctIndex": 0,
+      "explanation": "Otwiera małą lecznicę dla zwierząt."
+    }
+  ]
+}

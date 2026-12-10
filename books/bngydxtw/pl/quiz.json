@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko Neli?",
+      "answers": [
+        "Stare Torowisko",
+        "Srebrne Wrota",
+        "Dębowa Polana",
+        "Nadbrzeże"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nela mieszka w Starym Torowisku."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Nela boi się na początku?",
+      "answers": [
+        "Nowych miejsc",
+        "Ciemnej piwnicy",
+        "Wysokich gałęzi",
+        "Złotej sowy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nela boi się nowych miejsc."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do kogo tata chce jechać pociągiem?",
+      "answers": [
+        "Do cioci Apolonii",
+        "Do babci Tekli",
+        "Do pani Bogumiły",
+        "Do mistrza Ambrożego"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jadą pociągiem do cioci Apolonii."
+    },
+    {
+      "type": "single_choice",
+      "question": "Za kogo Nela bierze ciocię przy modelu?",
+      "answers": [
+        "Za ten stary parowóz",
+        "Za panią wiosny",
+        "Za złotą sowę",
+        "Za strażnika ogrodu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nela mówi, że ciocia jest tym parowozem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Nela mówi o strachu po wizycie?",
+      "answers": [
+        "Że można go zabrać w podróż",
+        "Że znika przy pierwszej stacji",
+        "Że mieszka tylko w kamyku",
+        "Że zostaje na dworcu na zawsze"
+      ],
+      "correctIndex": 0,
+      "explanation": "Strach można zabrać w podróż jak kamyk."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się rodzina z tej księgi?",
+      "answers": [
+        "Wierzbowicze",
+        "Srebrne Wrota",
+        "Zielona Kotlina",
+        "Dolina Szeptów"
+      ],
+      "correctIndex": 0,
+      "explanation": "W domu mieszka rodzina Wierzbowiczów."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim jest pan Ambroży w tej opowieści?",
+      "answers": [
+        "Zegarmistrzem",
+        "Szewcem",
+        "Strażakiem",
+        "Szlifierzem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ojciec Ambroży jest zegarmistrzem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak mają na imię dwaj synowie?",
+      "answers": [
+        "Eleonora i Cyprian",
+        "Nela i Tymoteusz",
+        "Tymek i Jacek",
+        "Olek i Alfred"
+      ],
+      "correctIndex": 0,
+      "explanation": "Synowie to Eleonora i Cyprian."
+    },
+    {
+      "type": "single_choice",
+      "question": "O czym przypomina pani Bogumiła, gdy dzieci się kłócą?",
+      "answers": [
+        "O złotym sercu",
+        "O złotej sowie",
+        "O złotej wstążce",
+        "O złotej monecie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Każe pamiętać o złotym sercu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego dobro według księgi nie potrzebuje?",
+      "answers": [
+        "Rachunków i nagrody",
+        "Czasu i słońca",
+        "Słów i pamięci",
+        "Domu i chleba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prawdziwe dobro nie potrzebuje rachunków."
+    }
+  ]
+}

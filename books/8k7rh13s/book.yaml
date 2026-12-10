@@ -1,0 +1,7 @@
+book_id: "8k7rh13s"
+created: "2026-12-10"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_lusterko_neli"
+legacy_slug: "lusterko-neli"

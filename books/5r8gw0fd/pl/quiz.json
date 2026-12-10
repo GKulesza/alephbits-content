@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Faustyna mija codziennie w drodze do szkoły?",
+      "answers": [
+        "Starą aptekę za parkiem",
+        "Złotą studnię pod zamkiem",
+        "Warsztat szewski przy rynku",
+        "Wieżę opowieści nad rzeką"
+      ],
+      "correctIndex": 0,
+      "explanation": "Za parkiem stoi stara apteka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki szyld Faustyna pisze patykiem na piasku?",
+      "answers": [
+        "Apteka pod Liściem",
+        "Apteka pod Sową",
+        "Apteka pod Dębem",
+        "Apteka pod Mostem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Szyld brzmi: Apteka pod Liściem."
+    },
+    {
+      "type": "single_choice",
+      "question": "O co Faustyna prosi panią Bogumiłę?",
+      "answers": [
+        "Żeby zobaczyć układanie plastrów",
+        "Żeby dostać złotą sakiewkę",
+        "Żeby pojechać nad jezioro",
+        "Żeby uszyć jej aksamitny płaszcz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pyta, czy może zobaczyć, jak układa się plastry."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy pani Bogumiła zaprasza Faustynę?",
+      "answers": [
+        "W sobotę",
+        "W noc świętojańską",
+        "W najkrótszą noc",
+        "W dzień balu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi: przyjdź w sobotę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym pachnie liść, który Faustyna znajduje w kieszeni?",
+      "answers": [
+        "Miętą i słońcem",
+        "Dymem i kuźnią",
+        "Morzem i solą",
+        "Atramentem i kurzem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liść pachnie miętą i słońcem."
+    }
+  ]
+}

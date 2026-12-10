@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie mieszka Liwia?",
+      "answers": [
+        "W wiosce Srebrne Stawy",
+        "W grodzie Stary Gród",
+        "W mieście Srebrne Wrota",
+        "W dolinie Kwietniowej"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liwia mieszka w Srebrnych Stawach."
+    },
+    {
+      "type": "single_choice",
+      "question": "U stóp jakiej góry leży jej wioska?",
+      "answers": [
+        "Góry Księżycowej",
+        "Orlej Grani",
+        "Góry Pereł",
+        "Góry Luster"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wioska leży u stóp Góry Księżycowej."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię mama Liwii?",
+      "answers": [
+        "Dobrawa",
+        "Bogumiła",
+        "Bronisława",
+        "Aurelia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mama ma na imię Dobrawa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co rudy lis Ignacy przynosi w pysku?",
+      "answers": [
+        "Czerwony koralik",
+        "Złote piórko",
+        "Szare piórko",
+        "Srebrne lusterko"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lis trzyma czerwony koralik."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie owoce rodzi drzewko z gałązki?",
+      "answers": [
+        "Zwykłe brzoskwinie",
+        "Złote jabłka",
+        "Srebrne gruszki",
+        "Szklane śliwki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Drzewko rodzi zwykłe brzoskwinie."
+    }
+  ]
+}

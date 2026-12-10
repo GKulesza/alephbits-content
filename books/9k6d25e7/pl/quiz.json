@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się dolina, w której jest bal?",
+      "answers": [
+        "Kwietniowa Dolina",
+        "Bajkowa Dolina",
+        "Zielona Kotlina",
+        "Dębowa Polana"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bal odbywa się w Kwietniowej Dolinie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię dziewczynka z tej opowieści?",
+      "answers": [
+        "Ariadna",
+        "Marcelina",
+        "Klementyna",
+        "Faustyna"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dziewczynka ma na imię Ariadna."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak babcia Aurelia tłumaczy piękno?",
+      "answers": [
+        "Zepsuć się i nadać temu sens",
+        "Ukryć błąd i udawać spokój",
+        "Kupić suknię u dwóch krawców",
+        "Wygrać bal bez żadnej skazy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Piękno to zamienić to, co się zepsuje, w coś, co ma sens."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Ariadna wplata sobie we włosy?",
+      "answers": [
+        "Kilka bratków",
+        "Złote piórko",
+        "Czerwony koralik",
+        "Srebrne listki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zostają jej jeszcze bratki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się bal w dolinie?",
+      "answers": [
+        "Bal Przebierańców",
+        "Święto Tańczących Świateł",
+        "Noc Spadających Nut",
+        "Bal pod Złotą Sową"
+      ],
+      "correctIndex": 0,
+      "explanation": "Każdej wiosny jest Bal Przebierańców."
+    }
+  ]
+}

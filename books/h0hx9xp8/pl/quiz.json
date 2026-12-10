@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko Adeli?",
+      "answers": [
+        "Sielskie Wzgórza",
+        "Ciche Wzgórza",
+        "Słoneczna Polana",
+        "Stare Torowisko"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adela mieszka w Sielskich Wzgórzach."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Adela ma już dość na początku?",
+      "answers": [
+        "Bajek, które zna na pamięć",
+        "Pociągów i dalekich podróży",
+        "Lekcji u dentysty Barnaby",
+        "Treningu ze wstążką"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zna wszystkie bajki i jest nimi zmęczona."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki nowy napis widnieje na okładce księgi?",
+      "answers": [
+        "Dziewczynka, która napisała własne zakończenie",
+        "Dziewczynka, która zgubiła kompas",
+        "Dziewczynka, która bała się wody",
+        "Dziewczynka, która zjadła śmiech"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na okładce jest napis o własnym zakończeniu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Adela znajduje potem w kieszeni?",
+      "answers": [
+        "Zasuszony płatek bratka",
+        "Szare piórko dinozaura",
+        "Zielony liść mięty",
+        "Złotą monetę z sowy"
+      ],
+      "correctIndex": 0,
+      "explanation": "W kieszeni jest zasuszony płatek bratka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co zapisuje w zeszycie następnego deszczowego dnia?",
+      "answers": [
+        "Rozdział pierwszy",
+        "Koniec epoki",
+        "Pytania do świata",
+        "Apteka pod Liściem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przy „Moje własne baśnie” pisze rozdział pierwszy."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Malwina?",
+      "answers": [
+        "Żabką",
+        "Myszkiem",
+        "Wiewiórką",
+        "Kotem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Malwina jest żabką."
+    },
+    {
+      "type": "single_choice",
+      "question": "W kim Malwina jest zakochana?",
+      "answers": [
+        "W Bonifacym",
+        "W Baltazarze",
+        "W Barnabie",
+        "W Aureliuszu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Serce bije jej na widok Bonifacego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakiej rady Malwina udziela później żabce Róży?",
+      "answers": [
+        "Żeby po prostu była sobą",
+        "Żeby przebrała się za borsuka",
+        "Żeby pomalowała się jak motyl",
+        "Żeby zamilkła jak pszczoła"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi Róży, żeby była sobą."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego według morału nie należy robić dla kogoś?",
+      "answers": [
+        "Zmieniać się",
+        "Czekać",
+        "Słuchać",
+        "Mówić"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nie zmieniaj się dla kogoś."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Malwina nosi wianek od motyla, gdy jest za duży?",
+      "answers": [
+        "Jako bransoletkę",
+        "Jako kapelusz",
+        "Jako naszyjnik",
+        "Jako pasek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nosi go jako bransoletkę."
+    }
+  ]
+}

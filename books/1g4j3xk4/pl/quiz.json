@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Klementyna?",
+      "answers": [
+        "Czternaście",
+        "Osiem",
+        "Siedem",
+        "Dziesięć"
+      ],
+      "correctIndex": 0,
+      "explanation": "Klementyna ma czternaście lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię macocha Klementyny?",
+      "answers": [
+        "Apolonia",
+        "Bogumiła",
+        "Bronisława",
+        "Dobrawa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Macocha ma na imię Apolonia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię córka macochy?",
+      "answers": [
+        "Celina",
+        "Bianka",
+        "Daria",
+        "Anita"
+      ],
+      "correctIndex": 0,
+      "explanation": "Apolonia ma córkę Celinę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Klementyna robi najchętniej?",
+      "answers": [
+        "Haftuje wzory",
+        "Pasa owce",
+        "Szyje buty",
+        "Rysuje dźwięki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Haftuje kwiaty, ptaki i gwiazdy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo Klementyna odwiedza przy studni?",
+      "answers": [
+        "Leokadię",
+        "Melanię",
+        "Teklę",
+        "Honoratę"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wraca do studni, żeby odwiedzić Leokadię."
+    }
+  ]
+}

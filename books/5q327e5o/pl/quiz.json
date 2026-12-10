@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Nad jakim jeziorem mieszka Faustyna?",
+      "answers": [
+        "Nad Jeziorem Szeptów",
+        "Nad Jeziorem Luster",
+        "Nad Jeziorem Nut",
+        "Nad Jeziorem Monet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mieszka nad Jeziorem Szeptów."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Faustyna boi się na początku?",
+      "answers": [
+        "Że coś ją ominie",
+        "Że ktoś ją usłyszy",
+        "Że zgubi wstążkę",
+        "Że zaleje sąsiada"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boi się, że coś ją ominie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywają się światła nad jeziorem?",
+      "answers": [
+        "Tańczące Światła",
+        "Gasnące Zabawki",
+        "Spadające Nuty",
+        "Złote Wrota"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nad jeziorem pojawiają się Tańczące Światła."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Faustyna mówi mamie następnego roku, zanim wyjdą?",
+      "answers": [
+        "Że boli ją głowa",
+        "Że zgubiła kamyk",
+        "Że boi się Bianki",
+        "Że chce zostać w domu na zawsze"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że boli ją głowa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto przynosi jej rysunek świateł?",
+      "answers": [
+        "Bianka",
+        "Anita",
+        "Daria",
+        "Celina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bianka przynosi rysunek Tańczących Świateł."
+    }
+  ]
+}

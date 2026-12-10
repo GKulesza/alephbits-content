@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się królestwo Olka na początku?",
+      "answers": [
+        "Królestwo kanapowe",
+        "Królestwo zabawek",
+        "Królestwo luster",
+        "Królestwo dźwięków"
+      ],
+      "correctIndex": 0,
+      "explanation": "Olek jest królem kanapowym."
+    },
+    {
+      "type": "single_choice",
+      "question": "O czym jest bajka już w pierwszym zdaniu?",
+      "answers": [
+        "O dbaniu o siebie",
+        "O złotej sakiewce",
+        "O mowie zwierząt",
+        "O tańczących światłach"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bajka jest o chłopcu, który odkrył, że dbanie o siebie daje siłę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Olek może zbudować na wakacjach?",
+      "answers": [
+        "Kolejnego latającego smoka",
+        "Nową złotą księgę",
+        "Drewniany miecz gromu",
+        "Piaskową aptekę"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zastanawia się, czy zbuduje latającego smoka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy wakacje są według Olka najpiękniejsze?",
+      "answers": [
+        "Gdy ma się siłę robić to, co cieszy",
+        "Gdy nie trzeba nic robić",
+        "Gdy zostaje się na kanapie",
+        "Gdy wygrywa się zawody"
+      ],
+      "correctIndex": 0,
+      "explanation": "Są najpiękniejsze, gdy ma się siłę i ochotę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na co według morału zasługuje każdy człowiek?",
+      "answers": [
+        "Na szacunek",
+        "Na złotą monetę",
+        "Na własny zamek",
+        "Na najwyższą gałąź"
+      ],
+      "correctIndex": 0,
+      "explanation": "Każdy zasługuje na szacunek."
+    }
+  ]
+}

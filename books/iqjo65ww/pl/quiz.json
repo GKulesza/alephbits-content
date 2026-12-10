@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego boi się Adrianna?",
+      "answers": [
+        "Dentysty",
+        "Strażaka",
+        "Luster",
+        "Pająków"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adrianna boi się dentysty."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Adrianna?",
+      "answers": [
+        "Siedem",
+        "Dziesięć",
+        "Jedenaście",
+        "Czternaście"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ma siedem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię dentysta?",
+      "answers": [
+        "Pan Barnaba",
+        "Pan Ambroży",
+        "Pan Sknera",
+        "Pan Bonifacy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dentysta ma na imię pan Barnaba."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z kim Adrianna przychodzi na kolejny przegląd?",
+      "answers": [
+        "Z liskiem na szczoteczce",
+        "Z misiem Bartkiem",
+        "Z papugą Aldoną",
+        "Z lisem Ignacym"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że przyszła z liskiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego boi się sam pan Barnaba?",
+      "answers": [
+        "Pająków",
+        "Ognia",
+        "Wody",
+        "Ciemności"
+      ],
+      "correctIndex": 0,
+      "explanation": "Barnaba boi się pająków."
+    }
+  ]
+}

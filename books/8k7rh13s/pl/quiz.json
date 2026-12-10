@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie mieszka Nela z bratem?",
+      "answers": [
+        "W mieście Srebrne Wrota",
+        "W grodzie Stary Gród",
+        "W dolinie Bajkowej",
+        "W dolinie Miodowej"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mieszkają w mieście Srebrne Wrota."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim pracuje ich ojciec Ambroży?",
+      "answers": [
+        "Jest szlifierzem luster",
+        "Jest zegarmistrzem miejskim",
+        "Jest strażakiem z hełmem",
+        "Jest szewcem u majstra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mistrz Ambroży jest szlifierzem luster."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co dzieje się z Jasiem w piwnicy?",
+      "answers": [
+        "Zamienia się w szklaną figurę",
+        "Odnajduje złotą sakiewkę",
+        "Ucieka pociągiem do cioci",
+        "Zasypia pod starą brzozą"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jaś staje jak szklana figura."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Nela mówi o lusterku na końcu?",
+      "answers": [
+        "Że było tylko bardzo samotne",
+        "Że kradło złote monety",
+        "Że gasiło tańczące światła",
+        "Że zjadało ludzki śmiech"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nela mówi, że lusterko było samotne."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co ojciec obiecuje Neli po powrocie?",
+      "answers": [
+        "Że będzie jej więcej mówił",
+        "Że kupi jej złotą jabłoń",
+        "Że odda jej sakiewkę monet",
+        "Że zapisze ją na bal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ojciec obiecuje, że będzie więcej mówił."
+    }
+  ]
+}

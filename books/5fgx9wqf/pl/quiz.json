@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się górska wioska Tobiasza?",
+      "answers": [
+        "Dolina Szeptów",
+        "Dolina Zielona",
+        "Dolina Miodowa",
+        "Dolina Książek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tobiasz żyje w Dolinie Szeptów."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie tkwi miecz olbrzyma Baltazara?",
+      "answers": [
+        "Na szczycie Orlej Grani",
+        "Na dnie złotej studni",
+        "W wieży pękniętych serc",
+        "Pod kanapą Olka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Miecz tkwi na szczycie Orlej Grani."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dla kogo Tobiasz naprawdę chce złotej jabłoni?",
+      "answers": [
+        "Dla matki",
+        "Dla trzech sióstr",
+        "Dla sokoła",
+        "Dla burmistrza"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chce jabłoni dla siebie i matki, nie dla sióstr."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię sokół, który przylatuje na końcu?",
+      "answers": [
+        "Wawrzyniec",
+        "Baltazar",
+        "Barnaba",
+        "Ignacy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przylatuje sokół Wawrzyniec."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie według morału tkwi prawdziwa moc?",
+      "answers": [
+        "W pestce, którą sam zasadzisz",
+        "W mieczu, który dziedziczysz",
+        "W jabłku, które sprzedasz",
+        "W imieniu, które wykrzyczysz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moc jest w pestce, którą sam zasadzisz."
+    }
+  ]
+}

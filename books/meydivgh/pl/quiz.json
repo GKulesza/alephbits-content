@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kto w tej opowieści gubi swoją pieśń?",
+      "answers": [
+        "Wieloryb",
+        "Sowa",
+        "Papuga",
+        "Lis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wieloryb przestał śpiewać."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co przyśnić się Hani, gdy zasypia?",
+      "answers": [
+        "Wieloryb na oceanie gwiazd",
+        "Złota sowa w starej studni",
+        "Parowóz ze wstążką",
+        "Smok na kanapie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Śni jej się wieloryb na oceanie gwiazd."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto siedzi na grzbiecie wieloryba w tym śnie?",
+      "answers": [
+        "Mały ptaszek",
+        "Rudy lis",
+        "Szary myszek",
+        "Żółta kaczuszka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na grzbiecie siedzi mały ptaszek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co według morału warto zrobić, zanim uznamy, że wszystko wiemy?",
+      "answers": [
+        "Zwolnić i naprawdę posłuchać",
+        "Wspiąć się na najwyższą gałąź",
+        "Wydać monety tylko na siebie",
+        "Narysować pieśń od razu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Warto zwolnić i naprawdę posłuchać."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie kryją się według morału najważniejsze odpowiedzi?",
+      "answers": [
+        "W najmniejszych rzeczach",
+        "W największych księgach",
+        "W złotych wrotach",
+        "W pełnej sakiewce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kryją się w najmniejszych rzeczach."
+    }
+  ]
+}

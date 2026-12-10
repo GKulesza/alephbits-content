@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko Adrianny?",
+      "answers": [
+        "Książkowa Dolina",
+        "Kwietniowa Dolina",
+        "Zielona Kotlina",
+        "Miodowa Dolina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adrianna mieszka w Książkowej Dolinie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Adrianna boi się na początku?",
+      "answers": [
+        "Próbować nowych rzeczy",
+        "Jeździć samym pociągiem",
+        "Zaglądać do ciemnej piwnicy",
+        "Zalewać sąsiadowi sufit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boi się próbować nowych rzeczy."
+    },
+    {
+      "type": "single_choice",
+      "question": "O jakich bohaterkach opowiada na scenie?",
+      "answers": [
+        "O Wiewióreczce, Pandce i Lisiczce",
+        "O sowie, lisie i smoku",
+        "O żabce, motylu i ropusze",
+        "O kaczce, myszce i kozie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opowiada o Wiewióreczce, Pandce i Lisiczce."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto klaska najgłośniej po jej występie?",
+      "answers": [
+        "Alfred",
+        "Tymek",
+        "Jacek",
+        "Barnaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alfred klaska najgłośniej."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Adrianna dopisuje na ostatniej stronie księgi?",
+      "answers": [
+        "Że bała się wystąpić, ale spróbowała",
+        "Że zgubiła kompas na mapie",
+        "Że oddała wszystkie monety",
+        "Że zasadziła pestkę jabłka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wpisuje, że bała się wystąpić, ale spróbowała."
+    }
+  ]
+}

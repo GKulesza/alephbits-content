@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Alfred?",
+      "answers": [
+        "Młodym wiewiórkiem",
+        "Starym psem",
+        "Małym myszkiem",
+        "Gumową kaczką"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alfred jest młodym wiewiórkiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się jego las?",
+      "answers": [
+        "Zielona Kotlina",
+        "Zielona Dolina",
+        "Bajkowa Dolina",
+        "Dębowa Polana"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las nazywa się Zielona Kotlina."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Alfred lubi robić na początku?",
+      "answers": [
+        "Popisywać się skokami",
+        "Zbierać żołędzie w ciszy",
+        "Haftować kwiaty",
+        "Czytać mapy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uwielbia się popisywać."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto przyznaje, że zawsze się bała?",
+      "answers": [
+        "Daria",
+        "Anita",
+        "Bianka",
+        "Celina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Daria przyznaje, że zawsze się bała."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego według morału nie trzeba być, żeby być kochanym?",
+      "answers": [
+        "Najlepszym",
+        "Cichym",
+        "Małym",
+        "Samym"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nie musisz być najlepszy."
+    }
+  ]
+}

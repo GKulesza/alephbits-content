@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego według morału nie trzeba mieć wszystkich?",
+      "answers": [
+        "Opowieści",
+        "Monet",
+        "Zabawek",
+        "Map"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nie musisz mieć wszystkich opowieści."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego wystarczy szukać?",
+      "answers": [
+        "Tej jednej opowieści",
+        "Złotej sakiewki",
+        "Najwyższej gałęzi",
+        "Nowej wstążki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wystarczy znaleźć tę, której się szuka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto może pomóc opowieść opowiedzieć?",
+      "answers": [
+        "Ktoś obok ciebie",
+        "Złota sowa",
+        "Szklane lusterko",
+        "Stary parowóz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wystarczy ktoś, kto pomoże ją opowiedzieć."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co czasem trzeba zmienić, żeby historia stała się twoja?",
+      "answers": [
+        "Zakończenie",
+        "Imię bohatera",
+        "Okładkę księgi",
+        "Tytuł mapy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Czasem trzeba zmienić zakończenie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko z domami opowieści?",
+      "answers": [
+        "Bajkowa Dolina",
+        "Kwiatowa Polana",
+        "Książkowa Dolina",
+        "Miodowa Dolina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Domy stoją w Bajkowej Dolinie."
+    }
+  ]
+}

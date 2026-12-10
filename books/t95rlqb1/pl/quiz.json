@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jaki jest motyw balu w Kwiatowej Polanie?",
+      "answers": [
+        "Owady i kwiaty",
+        "Smoki i rycerze",
+        "Gwiazdy i sowy",
+        "Pociągi i dworce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Motywem są owady i kwiaty."
+    },
+    {
+      "type": "single_choice",
+      "question": "W jakim sklepie Marcelina szuka kostiumu?",
+      "answers": [
+        "Pod Zielonym Liściem",
+        "Pod Złotą Sową",
+        "Pod Trzema Studniami",
+        "Pod Czerwoną Latarnią"
+      ],
+      "correctIndex": 0,
+      "explanation": "Biega po sklepie Pod Zielonym Liściem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego powstaje kostium Marceliny?",
+      "answers": [
+        "Z liści",
+        "Z aksamitu",
+        "Z piór",
+        "Z luster"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kostium jest zrobiony z liści."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co babcia trzyma w szufladzie na pamiątkę?",
+      "answers": [
+        "Stary zasuszony liść",
+        "Złote piórko sowy",
+        "Pękniętą gałąź",
+        "Szary kamyk z torów"
+      ],
+      "correctIndex": 0,
+      "explanation": "Babcia zachowała zasuszony liść."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Marcelina zapomina przed balem?",
+      "answers": [
+        "Kostiumu",
+        "Biletu",
+        "Kompasu",
+        "Wstążki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opowiada babci o zapomnianym kostiumie."
+    }
+  ]
+}

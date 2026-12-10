@@ -1,0 +1,7 @@
+book_id: "we1lhirp"
+created: "2026-12-10"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_aniela_i_ksiega_szeptow"
+legacy_slug: "aniela-i-ksiega-szeptow"

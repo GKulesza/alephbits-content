@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko Aurelii?",
+      "answers": [
+        "Miodowa Dolina",
+        "Kwietniowa Dolina",
+        "Bajkowa Dolina",
+        "Zielona Dolina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aurelia mieszka w Miodowej Dolinie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Aurelia robi, gdy mama wychodzi z łazienki?",
+      "answers": [
+        "Odkręca kurek",
+        "Gasi świeczkę",
+        "Otwiera księgę",
+        "Wsiada do pociągu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Odkręca kurek, żeby było więcej wody."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo zalewa woda z wanny?",
+      "answers": [
+        "Sąsiada Ambrożego",
+        "Majstra Sknerę",
+        "Strażaka Jacka",
+        "Zegarmistrza z Lipowej"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pan Ambroży mówi, że zalało mu mieszkanie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Aurelia piecze na przeprosiny?",
+      "answers": [
+        "Ciasteczka owsiane",
+        "Szarlotkę z jabłek",
+        "Chleb na miodzie",
+        "Bułki z makiem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Piecze ciasteczka owsiane z rodzynkami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo Aurelia przeprasza jeszcze następnego dnia?",
+      "answers": [
+        "Gumową kaczuszkę",
+        "Złotą sowę",
+        "Pluszowego lisa",
+        "Rudego wiewiórka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przeprasza kaczuszkę, że jej nie posłuchała."
+    }
+  ]
+}

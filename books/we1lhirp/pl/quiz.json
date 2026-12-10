@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko Anieli?",
+      "answers": [
+        "Ciche Wzgórza",
+        "Sielskie Wzgórza",
+        "Zielone Wzgórza",
+        "Srebrne Wrota"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aniela przeprowadza się do Cichych Wzgórz."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Aniela?",
+      "answers": [
+        "Jedenaście lat",
+        "Siedem lat",
+        "Osiem lat",
+        "Czternaście lat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aniela ma jedenaście lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co babcia wyznaje Anieli w zapisce?",
+      "answers": [
+        "Że też się jąkała",
+        "Że też bała się ognia",
+        "Że też zgubiła pieśń",
+        "Że też zalała sąsiada"
+      ],
+      "correctIndex": 0,
+      "explanation": "Babcia pisze, że też się jąkała."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co dzieje się, gdy Aniela odpowiada w szkole?",
+      "answers": [
+        "Dokańcza i nikt się nie śmieje",
+        "Milczy i wychodzi z klasy",
+        "Dostaje reprymendę od matki",
+        "Gubi głos przy złotej bramie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dokańcza zdanie, a nikt się nie śmieje."
+    },
+    {
+      "type": "single_choice",
+      "question": "Komu Aniela opowiada wieczorem na głos?",
+      "answers": [
+        "Swojemu pluszowemu lisowi",
+        "Swojemu pluszowemu misiowi",
+        "Swojej gumowej kaczuszce",
+        "Swojemu szaremu piórku"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opowiada pluszowemu lisowi."
+    }
+  ]
+}

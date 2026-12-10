@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko Nadii?",
+      "answers": [
+        "Bajkowa Dolina",
+        "Kwietniowa Dolina",
+        "Sielskie Wzgórza",
+        "Dolina Szeptów"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nadia mieszka w Bajkowej Dolinie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co ma dach jeden z trzech domów?",
+      "answers": [
+        "Dach z książek",
+        "Dach ze szkła",
+        "Dach ze słomy",
+        "Dach ze złota"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jeden dom ma dach z książek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaką pieśń dopowiada babcia?",
+      "answers": [
+        "Że las odpowiedział ciszą",
+        "Że wieloryb odzyskał głos",
+        "Że sowa oddała sakiewkę",
+        "Że kompas wskazał północ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Babcia mówi, że las odpowiedział ciszą."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Nadia zakłada następnego dnia w szkole?",
+      "answers": [
+        "Klub Opowieści",
+        "Klub Kompasów",
+        "Klub Dinozaurów",
+        "Klub Strażaków"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zakłada Klub Opowieści."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie według Nadii naprawdę są opowieści?",
+      "answers": [
+        "W ludziach",
+        "W złotych wrotach",
+        "W sakiewce monet",
+        "W hełmie strażaka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opowieści są w ludziach, nie w domach."
+    }
+  ]
+}

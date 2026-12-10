@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego boi się Ignacy na początku?",
+      "answers": [
+        "Ognia",
+        "Psów",
+        "Wody",
+        "Ciemności"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ignacy boi się ognia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się jego miasteczko?",
+      "answers": [
+        "Dębowa Polana",
+        "Słoneczna Polana",
+        "Kwiatowa Polana",
+        "Bajkowa Dolina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mieszka w Dębowej Polanie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię strażak z chmurką?",
+      "answers": [
+        "Jacek",
+        "Tymek",
+        "Klemens",
+        "Cyryl"
+      ],
+      "correctIndex": 0,
+      "explanation": "Strażak ma na imię Jacek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Ignacy trzyma na półce na pamiątkę?",
+      "answers": [
+        "Czerwony hełm",
+        "Złoty miecz",
+        "Szary kamyk",
+        "Zielony liść"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nosi czerwony hełm na półce."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego boi się nowy chłopiec Tymek?",
+      "answers": [
+        "Psów",
+        "Ognia",
+        "Pociągów",
+        "Dentysty"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tymek boi się psów."
+    }
+  ]
+}

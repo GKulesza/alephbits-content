@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Skąd przychodzi mały stworek Neli?",
+      "answers": [
+        "Zza szafy",
+        "Z dna studni",
+        "Z Orlej Grani",
+        "Z piaskowej apteki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rozdział mówi o stworku zza szafy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię stworek, którego Nela rozpoznaje?",
+      "answers": [
+        "Szumek",
+        "Piórko",
+        "Barnaba",
+        "Bohdan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nela myśli, że to mógł być Szumek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Od czego według zakończenia zaczynają się najwspanialsze historie?",
+      "answers": [
+        "Od jednego maleńkiego dźwięku",
+        "Od wielkiego huku fanfar",
+        "Od pełnej złotej sakiewki",
+        "Od najwyższej gałęzi dębu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zaczynają się od maleńkiego dźwięku."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego według morału nie jest wszystko, co najważniejsze?",
+      "answers": [
+        "Głośne, wielkie i widoczne",
+        "Ciche, małe i ukryte",
+        "Wolne, miękkie i jasne",
+        "Krótkie, proste i znane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Najważniejsze nie musi być głośne, wielkie i widoczne."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co trzeba zrobić, żeby usłyszeć to, co inni pomijają?",
+      "answers": [
+        "Zatrzymać się i naprawdę posłuchać",
+        "Krzyczeć głośniej niż wiatr",
+        "Narysować każdy dźwięk od razu",
+        "Uciec do krainy ciszy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trzeba się zatrzymać i naprawdę posłuchać."
+    }
+  ]
+}

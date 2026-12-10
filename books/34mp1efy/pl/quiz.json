@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię miś Tobiasza?",
+      "answers": [
+        "Bartek",
+        "Bonifacy",
+        "Barnaba",
+        "Baltazar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Miś ma na imię Bartek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dokąd trafia Tobiasz?",
+      "answers": [
+        "Do krainy zgaszonych zabawek",
+        "Do krainy narysowanych dźwięków",
+        "Do krainy złotych wrót",
+        "Do krainy tańczących świateł"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trafia do krainy zgaszonych zabawek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co według misia nie zniknie na zawsze?",
+      "answers": [
+        "Zapomnienie",
+        "Strach",
+        "Śmiech",
+        "Ciemność"
+      ],
+      "correctIndex": 0,
+      "explanation": "Miś mówi, że zapomnienie nie zniknie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co ma wielką moc według morału?",
+      "answers": [
+        "Pamięć",
+        "Sakiewka",
+        "Miecz",
+        "Wstążka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pamięć ma wielką moc."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co błyska, gdy Tobiasz przytula misia?",
+      "answers": [
+        "Guzikowe oko",
+        "Złote piórko",
+        "Szklana twarz",
+        "Czerwony koralik"
+      ],
+      "correctIndex": 0,
+      "explanation": "Guzikowe oko Bartka błyska."
+    }
+  ]
+}

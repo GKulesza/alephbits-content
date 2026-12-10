@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię mały bohater lasu?",
+      "answers": [
+        "Myszek",
+        "Alfred",
+        "Ferdynand",
+        "Bonifacy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mały bohater ma na imię Myszek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się las, w którym mieszka?",
+      "answers": [
+        "Zielona Dolina",
+        "Zielona Kotlina",
+        "Bajkowa Dolina",
+        "Dębowa Polana"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las nazywa się Zielona Dolina."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co według morału liczy się bardziej niż rozmiar?",
+      "answers": [
+        "Odwaga serca",
+        "Złote owoce",
+        "Głośny ryk",
+        "Długi ogon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liczy się odwaga serca."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto patrzy na Myszka z wysokiej skały?",
+      "answers": [
+        "Lew",
+        "Sokół",
+        "Sowa",
+        "Smok"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wysoko na skale patrzy lew."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy piórko z grzywy lwa świeci?",
+      "answers": [
+        "Gdy Myszek komuś pomaga",
+        "Gdy Myszek jest sam",
+        "Gdy świeci księżyc",
+        "Gdy pada deszcz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Świeci tylko wtedy, gdy pomaga komuś."
+    }
+  ]
+}

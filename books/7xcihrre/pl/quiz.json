@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego Nikodem nie umie na początku?",
+      "answers": [
+        "Czekać",
+        "Czytać",
+        "Liczyć",
+        "Szyć"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nikodem nie umie czekać."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię jego babcia?",
+      "answers": [
+        "Tekla",
+        "Bogumiła",
+        "Aurelia",
+        "Dobrawa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Babcia ma na imię Tekla."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co babcia daje mu do posadzenia?",
+      "answers": [
+        "Ziarno pomidora",
+        "Pestkę jabłka",
+        "Gałązkę brzoskwini",
+        "Żołądź dębu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Daje mu ziarno pomidora."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię siostra Nikodema?",
+      "answers": [
+        "Judyta",
+        "Bianka",
+        "Daria",
+        "Róża"
+      ],
+      "correctIndex": 0,
+      "explanation": "Siostra ma na imię Judyta."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego według morału potrzebują najpiękniejsze rzeczy?",
+      "answers": [
+        "Czasu",
+        "Złota",
+        "Krzyku",
+        "Mapy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Najpiękniejsze rzeczy potrzebują czasu."
+    }
+  ]
+}

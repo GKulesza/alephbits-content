@@ -1,0 +1,24 @@
+{
+  "packId": "we1lhirp:pl",
+  "bookId": "we1lhirp",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-10",
+  "lastReviewedAt": "2026-12-10",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/20 CollectionTwenty.md. Inspiration date 2026-09-29."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "JIEaWWi1m3A"
+    }
+  ],
+  "revisionNotes": "Collection Twenty import — Polish only."
+}

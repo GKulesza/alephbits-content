@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Alina?",
+      "answers": [
+        "Dziesięć",
+        "Siedem",
+        "Osiem",
+        "Jedenaście"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alina ma dziesięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego trenuje Alina?",
+      "answers": [
+        "Gimnastykę ze wstążką",
+        "Jazdę na łyżwach",
+        "Skok w dal",
+        "Taniec ludowy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trenuje gimnastykę artystyczną ze wstążką."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię jej trenerka?",
+      "answers": [
+        "Bronisława",
+        "Bogumiła",
+        "Dobrawa",
+        "Honorata"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trenerką jest pani Bronisława."
+    },
+    {
+      "type": "single_choice",
+      "question": "Komu Alina podaje wstążkę z plamą?",
+      "answers": [
+        "Anicie",
+        "Nadii",
+        "Faustynie",
+        "Klementynie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Podaje wstążkę Anicie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co liczy się według morału bardziej niż upadki?",
+      "answers": [
+        "To, ile razy wstaniesz",
+        "To, ile razy wygrasz",
+        "To, ile osób patrzy",
+        "To, ile masz wstążek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liczy się, ile razy wstaniesz."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie pracuje Wawrzyniec?",
+      "answers": [
+        "W warsztacie szewskim",
+        "W aptece za parkiem",
+        "W młynie przy lipach",
+        "W sali gimnastycznej"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pracuje w warsztacie szewskim przy ulicy Szewskiej."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię skąpy majster Wawrzyńca?",
+      "answers": [
+        "Pan Sknera",
+        "Pan Ambroży",
+        "Pan Barnaba",
+        "Pan Bonifacy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Majster nazywa się pan Sknera."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile monet jest w sakiewce od sowy?",
+      "answers": [
+        "Trzydzieści",
+        "Dwanaście",
+        "Sześć",
+        "Sto"
+      ],
+      "correctIndex": 0,
+      "explanation": "W sakiewce jest trzydzieści złotych monet."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na co sowa każe wydać monety?",
+      "answers": [
+        "Tylko na siebie",
+        "Tylko na biednych",
+        "Tylko na majstra",
+        "Tylko na buty"
+      ],
+      "correctIndex": 0,
+      "explanation": "Monety wolno wydać tylko na siebie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie według zakończenia jest prawdziwe bogactwo?",
+      "answers": [
+        "W sercu, nie w sakiewce",
+        "W skrzyni pod podłogą",
+        "W złotej jabłoni",
+        "W mieczu na grani"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prawdziwe bogactwo jest w sercu."
+    }
+  ]
+}

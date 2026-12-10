@@ -1,0 +1,7 @@
+book_id: "ysm6keji"
+created: "2026-12-10"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_ferdynand_i_zjadacz_smiechu"
+legacy_slug: "ferdynand-i-zjadacz-smiechu"

@@ -1,0 +1,7 @@
+book_id: "qztxrve9"
+created: "2026-12-10"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_wawrzyniec_i_zlota_sowa"
+legacy_slug: "wawrzyniec-i-zlota-sowa"

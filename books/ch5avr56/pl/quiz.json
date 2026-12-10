@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię chłopiec od dinozaurów?",
+      "answers": [
+        "Tymek",
+        "Wawrzyniec",
+        "Ignacy",
+        "Nikodem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chłopiec ma na imię Tymek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Tymek znajduje rano na poduszce?",
+      "answers": [
+        "Małe szare piórko",
+        "Złotą monetę sowy",
+        "Gumową żółtą kaczuszkę",
+        "Zasuszony liść z balu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Obok diplodoka leży szare piórko."
+    },
+    {
+      "type": "single_choice",
+      "question": "O co Tymek pyta następnego dnia w szkole?",
+      "answers": [
+        "Dlaczego dinozaury miały pióra",
+        "Gdzie schowano miecz gromu",
+        "Kiedy zakwitnie złota jabłoń",
+        "Kto zjadł jego śmiech"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pyta, dlaczego dinozaury miały pióra."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego brama uczy Tymka o pytaniach?",
+      "answers": [
+        "Że pytanie musi być jego",
+        "Że pytanie musi być głośne",
+        "Że pytanie musi być krótkie",
+        "Że pytanie musi być cudze"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pytanie musi być jego, nawet jeśli drży."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co leży obok piórka na poduszce?",
+      "answers": [
+        "Pluszowy diplodok",
+        "Pluszowy miś Bartek",
+        "Pluszowy lis Anieli",
+        "Pluszowy lew Baltazar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Obok pluszowego diplodoka leży piórko."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+book_id: "bngydxtw"
+created: "2026-12-10"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_nela_i_pociag_ktory_mial_serce"
+legacy_slug: "nela-i-pociag-ktory-mial-serce"

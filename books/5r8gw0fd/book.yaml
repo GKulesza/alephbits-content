@@ -1,0 +1,7 @@
+book_id: "5r8gw0fd"
+created: "2026-12-10"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_faustyna_i_apteka_z_piasku"
+legacy_slug: "faustyna-i-apteka-z-piasku"

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie mieszka Adela, która lubi mapy?",
+      "answers": [
+        "W miasteczku Nadbrzeże",
+        "W mieście Srebrne Wrota",
+        "W wiosce Srebrne Stawy",
+        "W grodzie Stary Gród"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adela mieszka w Nadbrzeżu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Adela lubi najbardziej na początku?",
+      "answers": [
+        "Mapy",
+        "Lustra",
+        "Pociągi",
+        "Wstążki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uwielbia mapy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co według morału podpowiada, dokąd warto pójść?",
+      "answers": [
+        "Nasze serce",
+        "Cudza fasola",
+        "Złota sowa",
+        "Pełna sakiewka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Serce podpowiada, dokąd warto pójść."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaka bywa według Adeli najważniejsza przygoda?",
+      "answers": [
+        "Zauważenie kogoś, komu można pomóc",
+        "Zdobycie miecza przed świtem",
+        "Wygranie balu przebierańców",
+        "Odnalezienie wszystkich opowieści"
+      ],
+      "correctIndex": 0,
+      "explanation": "Czasem ważniejsze jest zauważyć kogoś, komu można pomóc."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co igła kompasu może wskazać następnym razem?",
+      "answers": [
+        "Drogę, której nie było na mapie",
+        "Północ, którą zawsze znał",
+        "Studnię pod starym zamkiem",
+        "Aptekę za zielonym parkiem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Może wskazać drogę, której nie było na żadnej mapie."
+    }
+  ]
+}

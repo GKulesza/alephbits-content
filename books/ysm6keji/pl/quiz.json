@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Ferdynand?",
+      "answers": [
+        "Starym psem pasterskim",
+        "Młodym szewcem z grodu",
+        "Sokolim doradcą z grani",
+        "Strażakiem z chmurką"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ferdynand jest starym psem, kiedyś pasterskim."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo Ferdynand teraz pilnuje?",
+      "answers": [
+        "Ogrodu i małej Tosi",
+        "Złotej jabłoni sióstr",
+        "Piaskowej apteki",
+        "Krainy zabawek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pilnuje ogrodu i małej Tosi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co według morału nie każdy strażnik musi robić?",
+      "answers": [
+        "Szczekać",
+        "Spać",
+        "Pamiętać",
+        "Czekać"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nie każdy strażnik musi szczekać."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do czego Ferdynand czuje się potrzebny na końcu?",
+      "answers": [
+        "Do pamiętania i bycia obok",
+        "Do biegania i szczekania",
+        "Do latania i śpiewania",
+        "Do liczenia i ważenia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jest potrzebny do pamiętania i bycia obok."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto przez sen podaje Ferdynandowi kocyk?",
+      "answers": [
+        "Tosia",
+        "Nela",
+        "Aurelia",
+        "Malwina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tosia podaje mu kocyk przez sen."
+    }
+  ]
+}
