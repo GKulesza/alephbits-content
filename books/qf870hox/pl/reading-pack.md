@@ -5,8 +5,8 @@
 **Pack ID:** qf870hox
 **Book ID:** qf870hox
 **Legacy Pack ID:** polish_otylia_i_trzy_domki
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Otylia i Trzy Domki  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fifteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: brakowało deszczu, nie śniegu. |
 
 ### Editorial history
 
@@ -347,17 +348,17 @@ A deszcz przychodzi wtedy, gdy znów zaczynamy słuchać.**
 
 ### Question 2
 
-**Question:** Co nie pada od trzech miesięcy?
+**Question:** Czego nie było od trzech miesięcy?
 
 **Answers:**
-- A) Pada deszcz
-- B) Pada śnieg
-- C) Pada grad
-- D) Pada mgła
+- A) Deszczu
+- B) Śniegu
+- C) Gradu
+- D) Mgły
 
-**Correct:** B
-**Explanation:** Nie spadła kropla deszczu.
-**Text reference:** deszcz
+**Correct:** A
+**Explanation:** Od trzech miesięcy nie spadła ani jedna kropla deszczu.
+**Text reference:** kropla deszczu
 
 ### Question 3
 
@@ -398,6 +399,6 @@ A deszcz przychodzi wtedy, gdy znów zaczynamy słuchać.**
 - D) Stado owiec
 
 **Correct:** B
-**Explanation:** Tytuł: Trzy domki.
-**Text reference:** domki
+**Explanation:** Tam, gdzie rzeka skręca w stronę lasu, stoją trzy domki.
+**Text reference:** trzy domki
 

@@ -5,8 +5,8 @@
 **Pack ID:** qryjqr83
 **Book ID:** qryjqr83
 **Legacy Pack ID:** polish_planeta_harmonia_i_muszelka_pelna_dzwiekow
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Planeta Harmonia i Muszelka Pełna Dźwięków  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fifteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: dokończona urwana odpowiedź o muszelkach. |
 
 ### Editorial history
 
@@ -442,11 +443,11 @@ Leczy się ją obecnością — i odwagą, by zostać, gdy ktoś boi się, że o
 
 **Answers:**
 - A) Śpią bez dźwięku
-- B) Dzwonią jak
+- B) Dzwonią jak srebrne dzwoneczki
 - C) Pękają od słońca
 - D) Topią się w piasku
 
 **Correct:** B
-**Explanation:** Muszelki dzwonią jak dzwoneczki.
+**Explanation:** Muszelki na plażach dzwoniły jak srebrne dzwoneczki.
 **Text reference:** muszelki
 

@@ -8,8 +8,8 @@
   "legacySlug": "martwe-oczy",
   "title": "Martwe oczy",
   "language": "pl",
-  "version": "1.0.1",
-  "editionVersion": "1.0.1",
+  "version": "1.0.2",
+  "editionVersion": "1.0.2",
   "updated": "2026-07-12",
   "description": "Kasia budzi się w nocy i widzi w oczach Karola coś pustego — martwego. Po rozstaniu czyta o psychopatii i prowadzi warsztaty dla kobiet, które nabrały się na słowa bez melodii. Opowieść o tym, że intuicja wie, zanim umysł zaakceptuje.",
   "author": {
@@ -84,7 +84,7 @@
           "Że psychopatia nie istnieje"
         ],
         "correctIndex": 1,
-        "explanation": "Dopisuje, że to nie znaczy, że ona jest słaba."
+        "explanation": "W notesie jest zdanie: oni nie wiedzą, czym jest siła."
       },
       {
         "type": "single_choice",

@@ -1,5 +1,5 @@
 {
-  "repositoryVersion": "1.3.0",
+  "repositoryVersion": "1.3.1",
   "schemaVersion": "1",
   "minimumAppVersion": "0.5.0",
   "generatedAt": "2026-12-10T00:00:00Z",
@@ -2335,8 +2335,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Bajka o Panu Kazimierzu, mopie Florku i dniu, w którym nikt nie nabrudził",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['fairy_tale']"
       ],
@@ -2740,8 +2740,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Zabij go",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['article']"
       ],
@@ -2968,8 +2968,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Kto zabił mistrza",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['article']"
       ],
@@ -3196,8 +3196,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Czerwony Kaptur i Wilk, Który Mówił Prawdę",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['fairy_tale']"
       ],
@@ -6130,8 +6130,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Błażej i Szkoła, Której Się Bał",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['fairy_tale']"
       ],
@@ -8619,8 +8619,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Drzwi, które zostały zamknięte",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['article']"
       ],
@@ -11670,8 +11670,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Martwe oczy",
-      "version": "1.0.1",
-      "editionVersion": "1.0.1",
+      "version": "1.0.2",
+      "editionVersion": "1.0.2",
       "categories": [
         "psychology",
         "short_story"
@@ -17398,8 +17398,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Otylia i Trzy Domki",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['fairy_tale']"
       ],
@@ -17865,8 +17865,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Planeta Harmonia i Muszelka Pełna Dźwięków",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['fairy_tale']"
       ],
@@ -23059,8 +23059,8 @@
       "language": "pl",
       "locale": "pl",
       "title": "Sposobik i Skarb, Który Nosimy w Kieszeni",
-      "version": "1.0.0",
-      "editionVersion": "1.0.0",
+      "version": "1.0.1",
+      "editionVersion": "1.0.1",
       "categories": [
         "['fairy_tale']"
       ],

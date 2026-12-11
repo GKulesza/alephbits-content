@@ -5,8 +5,8 @@
 **Pack ID:** 2vgdglm2
 **Book ID:** 2vgdglm2
 **Legacy Pack ID:** polish_kto_zabil_mistrza
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Kto zabił mistrza  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fourteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: pytania o pektorał zgodne z tekstem, pełne imiona. |
 
 ### Editorial history
 
@@ -295,17 +296,17 @@ I to wystarczy.
 
 ### Question 2
 
-**Question:** Czyje ciało potwierdza rycerz?
+**Question:** Czyją śmierć potwierdza pektorał?
 
 **Answers:**
 - A) Zawiszy Czarnego
-- B) Ulricha von
-- C) Jagiełły króla
-- D) Mszcjuja ze Skrzynna
+- B) Ulricha von Jungingena
+- C) Władysława Jagiełły
+- D) Mszczuja ze Skrzynna
 
 **Correct:** B
-**Explanation:** Wielki mistrz nie żyje.
-**Text reference:** Jungingen
+**Explanation:** Pektorał nosił na piersi wielki mistrz Ulrich von Jungingen.
+**Text reference:** Ulrich von Jungingen
 
 ### Question 3
 
@@ -318,22 +319,22 @@ I to wystarczy.
 - D) Szarfa herbowa
 
 **Correct:** C
-**Explanation:** Pektorał Ulricha von Jungingen.
+**Explanation:** Rycerz niesie złoty pektorał zdjęty z wielkiego mistrza.
 **Text reference:** pektorał
 
 ### Question 4
 
-**Question:** Kto zgłasza się jako sprawca?
+**Question:** Kto przynosi królowi pektorał?
 
 **Answers:**
 - A) Rycerz bez imienia
-- B) Jagiełło król
-- C) Zawisza rycerz
-- D) Mszczuj ze
+- B) Władysław Jagiełło
+- C) Zawisza Czarny
+- D) Mszczuj ze Skrzynna
 
 **Correct:** D
-**Explanation:** Mszczuj ze Skrzynna, z rodu Łabędziów.
-**Text reference:** Mszczuj
+**Explanation:** Na pytanie króla odpowiada: Mszczuj ze Skrzynna, z rodu Łabędziów.
+**Text reference:** Mszczuj ze Skrzynna
 
 ### Question 5
 

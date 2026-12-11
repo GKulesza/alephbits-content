@@ -33,7 +33,7 @@
       "answers": [
         "Cukierki gratis",
         "Złote monety",
-        "Kolorowe",
+        "Kolorowe naklejki",
         "Bilety do kina"
       ],
       "correctIndex": 2,
@@ -56,12 +56,12 @@
       "question": "Co pachnie w sklepie?",
       "answers": [
         "Tytoniem i drewnem",
-        "Wanilią i",
+        "Wanilią i starymi książkami",
         "Rybą i solą",
         "Benzyną i metalem"
       ],
       "correctIndex": 1,
-      "explanation": "Pachniał wanilią i książkami."
+      "explanation": "Sklep pachniał wanilią i starymi książkami."
     }
   ]
 }

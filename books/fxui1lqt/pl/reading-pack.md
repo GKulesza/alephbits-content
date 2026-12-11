@@ -5,8 +5,8 @@
 **Pack ID:** fxui1lqt
 **Book ID:** fxui1lqt
 **Legacy Pack ID:** polish_drzwi_ktore_zostaly_zamkniete
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Drzwi, które zostały zamknięte  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fourteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: dokończone urwane odpowiedzi o Biskupinie, warsztacie i zabawkach. |
 
 ### Editorial history
 
@@ -296,27 +297,27 @@ A to chyba najpiękniejsza rzecz, jaką można komuś dać.
 **Question:** Gdzie zaczyna się prolog?
 
 **Answers:**
-- A) Biskupin, po
+- A) Biskupin, dwa dni po pogrzebie
 - B) Warszawa, w biurze
 - C) Kraków, na dworcu
 - D) Gdańsk, nad morzem
 
 **Correct:** A
-**Explanation:** Biskupin, dwa dni po pogrzebie.
+**Explanation:** Prolog zaczyna się w Biskupinie, dwa dni po pogrzebie.
 **Text reference:** Biskupin
 
 ### Question 2
 
-**Question:** Czego dziewczynka nie miała wstępu?
+**Question:** Do czego dziewczynka nie miała wstępu?
 
 **Answers:**
 - A) Do szkolnej biblioteki
-- B) Do dziadkowego
+- B) Do dziadkowego warsztatu
 - C) Do sąsiedniego lasu
 - D) Do miejskiego ratusza
 
 **Correct:** B
-**Explanation:** Do warsztatu przez całe życie.
+**Explanation:** Przez całe życie nie miała wstępu do warsztatu dziadka.
 **Text reference:** warsztat
 
 ### Question 3
@@ -326,11 +327,11 @@ A to chyba najpiękniejsza rzecz, jaką można komuś dać.
 **Answers:**
 - A) Listy do urzędu miasta
 - B) Złote monety dla sąsiadów
-- C) Drewniane zabawki dla
+- C) Drewniane zabawki dla dzieci
 - D) Obrazy na aukcje
 
 **Correct:** C
-**Explanation:** Robił zabawki dla obcych dzieci.
+**Explanation:** Przez lata robił drewniane zabawki dla dzieci, których nigdy nie poznał.
 **Text reference:** zabawki
 
 ### Question 4

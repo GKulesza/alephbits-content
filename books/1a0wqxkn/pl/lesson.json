@@ -8,8 +8,8 @@
   "legacySlug": "zabij-go",
   "title": "Zabij go",
   "language": "pl",
-  "version": "1.0.0",
-  "editionVersion": "1.0.0",
+  "version": "1.0.1",
+  "editionVersion": "1.0.1",
   "updated": "2026-10-03",
   "description": "Słońce stało wysoko nad luksusową rezydencją, kiedy przed domem zatrzymał się radiowóz. Funkcjonariusze wysiedli, poprawili pasy i ruszyli w stronę wejścia. Na pierwszy rzut oka to miała być zwykła interwencja domowa. Kolejna kłótnia mał…",
   "author": {
@@ -67,7 +67,7 @@
         "answers": [
           "Chata w Bieszczadach",
           "Mieszkanie w Tokio",
-          "Dom wakacyjny na",
+          "Dom wakacyjny na Bahamach",
           "Jacht na Bałtyku"
         ],
         "correctIndex": 2,

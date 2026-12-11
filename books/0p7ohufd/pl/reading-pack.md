@@ -5,8 +5,8 @@
 **Pack ID:** 0p7ohufd
 **Book ID:** 0p7ohufd
 **Legacy Pack ID:** polish_bajka_o_panu_kazimierzu_mopie_florku_i_dniu_w_ktorym_nikt_nie_nabrudzil
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Bajka o Panu Kazimierzu, mopie Florku i dniu, w którym nikt nie nabrudził  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fourteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: dokończona urwana odpowiedź o porządku. |
 
 ### Editorial history
 
@@ -427,10 +428,10 @@ Tym razem wiedział już, co to znaczy.
 - A) Szybciej, szybciej
 - B) Praca, praca, praca
 - C) Cicho, cicho, cicho
-- D) Porządek, nie na
+- D) Porządek, ale nie na pokaz
 
 **Correct:** D
-**Explanation:** Porządek, ale nie na pokaz.
+**Explanation:** Mruczy: porządek, porządek, ale nie na pokaz.
 **Text reference:** porządek
 
 ### Question 5

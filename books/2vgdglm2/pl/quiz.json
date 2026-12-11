@@ -17,15 +17,15 @@
     },
     {
       "type": "single_choice",
-      "question": "Czyje ciało potwierdza rycerz?",
+      "question": "Czyją śmierć potwierdza pektorał?",
       "answers": [
         "Zawiszy Czarnego",
-        "Ulricha von",
-        "Jagiełły króla",
-        "Mszcjuja ze Skrzynna"
+        "Ulricha von Jungingena",
+        "Władysława Jagiełły",
+        "Mszczuja ze Skrzynna"
       ],
       "correctIndex": 1,
-      "explanation": "Wielki mistrz nie żyje."
+      "explanation": "Pektorał nosił na piersi wielki mistrz Ulrich von Jungingen."
     },
     {
       "type": "single_choice",
@@ -37,19 +37,19 @@
         "Szarfa herbowa"
       ],
       "correctIndex": 2,
-      "explanation": "Pektorał Ulricha von Jungingen."
+      "explanation": "Rycerz niesie złoty pektorał zdjęty z wielkiego mistrza."
     },
     {
       "type": "single_choice",
-      "question": "Kto zgłasza się jako sprawca?",
+      "question": "Kto przynosi królowi pektorał?",
       "answers": [
         "Rycerz bez imienia",
-        "Jagiełło król",
-        "Zawisza rycerz",
-        "Mszczuj ze"
+        "Władysław Jagiełło",
+        "Zawisza Czarny",
+        "Mszczuj ze Skrzynna"
       ],
       "correctIndex": 3,
-      "explanation": "Mszczuj ze Skrzynna, z rodu Łabędziów."
+      "explanation": "Na pytanie króla odpowiada: Mszczuj ze Skrzynna, z rodu Łabędziów."
     },
     {
       "type": "single_choice",

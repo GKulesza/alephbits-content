@@ -5,8 +5,8 @@
 **Pack ID:** 3haoc92s
 **Book ID:** 3haoc92s
 **Legacy Pack ID:** polish_czerwony_kaptur_i_wilk_ktory_mowil_prawde
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Czerwony Kaptur i Wilk, Który Mówił Prawdę  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fifteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: dokończone urwane odpowiedzi o ścieżce i koszyku. |
 
 ### Editorial history
 
@@ -362,7 +363,7 @@ kogo nikt inny nie chciał słuchać.**
 **Answers:**
 - A) Śpiewać głośno
 - B) Biec do lasu
-- C) Nie zbaczać ze
+- C) Nie zbaczać ze ścieżki
 - D) Zbierać grzyby
 
 **Correct:** C
@@ -377,10 +378,10 @@ kogo nikt inny nie chciał słuchać.**
 - A) Koc i poduszkę
 - B) Wiaderko wody
 - C) Stary zegar
-- D) Koszyk z
+- D) Koszyk z bułkami, miodem i ziołami
 
 **Correct:** D
-**Explanation:** Koszyk: bułki, miód, zioła.
+**Explanation:** W koszyku były bułeczki, słoik miodu i zioła na kaszel.
 **Text reference:** koszyk
 
 ### Question 5

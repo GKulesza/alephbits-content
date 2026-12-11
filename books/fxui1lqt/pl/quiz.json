@@ -7,25 +7,25 @@
       "type": "single_choice",
       "question": "Gdzie zaczyna się prolog?",
       "answers": [
-        "Biskupin, po",
+        "Biskupin, dwa dni po pogrzebie",
         "Warszawa, w biurze",
         "Kraków, na dworcu",
         "Gdańsk, nad morzem"
       ],
       "correctIndex": 0,
-      "explanation": "Biskupin, dwa dni po pogrzebie."
+      "explanation": "Prolog zaczyna się w Biskupinie, dwa dni po pogrzebie."
     },
     {
       "type": "single_choice",
-      "question": "Czego dziewczynka nie miała wstępu?",
+      "question": "Do czego dziewczynka nie miała wstępu?",
       "answers": [
         "Do szkolnej biblioteki",
-        "Do dziadkowego",
+        "Do dziadkowego warsztatu",
         "Do sąsiedniego lasu",
         "Do miejskiego ratusza"
       ],
       "correctIndex": 1,
-      "explanation": "Do warsztatu przez całe życie."
+      "explanation": "Przez całe życie nie miała wstępu do warsztatu dziadka."
     },
     {
       "type": "single_choice",
@@ -33,11 +33,11 @@
       "answers": [
         "Listy do urzędu miasta",
         "Złote monety dla sąsiadów",
-        "Drewniane zabawki dla",
+        "Drewniane zabawki dla dzieci",
         "Obrazy na aukcje"
       ],
       "correctIndex": 2,
-      "explanation": "Robił zabawki dla obcych dzieci."
+      "explanation": "Przez lata robił drewniane zabawki dla dzieci, których nigdy nie poznał."
     },
     {
       "type": "single_choice",

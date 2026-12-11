@@ -17,15 +17,15 @@
     },
     {
       "type": "single_choice",
-      "question": "Co nie pada od trzech miesięcy?",
+      "question": "Czego nie było od trzech miesięcy?",
       "answers": [
-        "Pada deszcz",
-        "Pada śnieg",
-        "Pada grad",
-        "Pada mgła"
+        "Deszczu",
+        "Śniegu",
+        "Gradu",
+        "Mgły"
       ],
-      "correctIndex": 1,
-      "explanation": "Nie spadła kropla deszczu."
+      "correctIndex": 0,
+      "explanation": "Od trzech miesięcy nie spadła ani jedna kropla deszczu."
     },
     {
       "type": "single_choice",
@@ -61,7 +61,7 @@
         "Stado owiec"
       ],
       "correctIndex": 1,
-      "explanation": "Tytuł: Trzy domki."
+      "explanation": "Tam, gdzie rzeka skręca w stronę lasu, stoją trzy domki."
     }
   ]
 }

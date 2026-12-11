@@ -8,8 +8,8 @@
   "legacySlug": "blazej-i-szkola-ktorej-sie-bal",
   "title": "Błażej i Szkoła, Której Się Bał",
   "language": "pl",
-  "version": "1.0.0",
-  "editionVersion": "1.0.0",
+  "version": "1.0.1",
+  "editionVersion": "1.0.1",
   "updated": "2026-10-03",
   "description": "W małej norce pod starym dębem, na skraju lasu, mieszkał jeżyk o imieniu Błażej.",
   "author": {
@@ -80,7 +80,7 @@
           "Kawa z mlekiem",
           "Ryba w sosie",
           "Pizza z pieca",
-          "Naleśniki z"
+          "Naleśniki z jagodami"
         ],
         "correctIndex": 3,
         "explanation": "Naleśniki z jagodami."

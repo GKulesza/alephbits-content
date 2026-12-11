@@ -33,7 +33,7 @@
       "answers": [
         "Śpiewać głośno",
         "Biec do lasu",
-        "Nie zbaczać ze",
+        "Nie zbaczać ze ścieżki",
         "Zbierać grzyby"
       ],
       "correctIndex": 2,
@@ -46,10 +46,10 @@
         "Koc i poduszkę",
         "Wiaderko wody",
         "Stary zegar",
-        "Koszyk z"
+        "Koszyk z bułkami, miodem i ziołami"
       ],
       "correctIndex": 3,
-      "explanation": "Koszyk: bułki, miód, zioła."
+      "explanation": "W koszyku były bułeczki, słoik miodu i zioła na kaszel."
     },
     {
       "type": "single_choice",

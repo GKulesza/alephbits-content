@@ -46,10 +46,10 @@
         "Szybciej, szybciej",
         "Praca, praca, praca",
         "Cicho, cicho, cicho",
-        "Porządek, nie na"
+        "Porządek, ale nie na pokaz"
       ],
       "correctIndex": 3,
-      "explanation": "Porządek, ale nie na pokaz."
+      "explanation": "Mruczy: porządek, porządek, ale nie na pokaz."
     },
     {
       "type": "single_choice",

@@ -5,8 +5,8 @@
 **Pack ID:** yq2b6l73
 **Book ID:** yq2b6l73
 **Legacy Pack ID:** polish_sposobik_i_skarb_ktory_nosimy_w_kieszeni
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Sposobik i Skarb, Który Nosimy w Kieszeni  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fifteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: dokończone urwane odpowiedzi o naklejkach i zapachu. |
 
 ### Editorial history
 
@@ -540,7 +541,7 @@ a kiedy dać coś komuś, kto potrzebuje tego bardziej.**
 **Answers:**
 - A) Cukierki gratis
 - B) Złote monety
-- C) Kolorowe
+- C) Kolorowe naklejki
 - D) Bilety do kina
 
 **Correct:** C
@@ -567,11 +568,11 @@ a kiedy dać coś komuś, kto potrzebuje tego bardziej.**
 
 **Answers:**
 - A) Tytoniem i drewnem
-- B) Wanilią i
+- B) Wanilią i starymi książkami
 - C) Rybą i solą
 - D) Benzyną i metalem
 
 **Correct:** B
-**Explanation:** Pachniał wanilią i książkami.
+**Explanation:** Sklep pachniał wanilią i starymi książkami.
 **Text reference:** wanilią
 

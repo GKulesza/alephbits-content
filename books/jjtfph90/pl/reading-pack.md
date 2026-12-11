@@ -5,8 +5,8 @@
 **Pack ID:** jjtfph90
 **Book ID:** jjtfph90
 **Legacy Pack ID:** polish_martwe_oczy
-**Version:** 1.0.1  
-**Edition version:** 1.0.1  
+**Version:** 1.0.2  
+**Edition version:** 1.0.2  
 
 **Title:** Martwe oczy  
 **Subtitle:** Urok, pustka i intuicja  
@@ -65,6 +65,7 @@
 |---------|------|------|
 | 1.0.0 | 2026-07-12 | Collection editorial import (Phase 102) |
 | 1.0.1 | 2026-08-26 | Polish prose correction — closed open emphasis in memory fragment |
+| 1.0.2 | 2026-12-11 | Quiz: wyjaśnienie wskazuje zdanie, które jest kluczem. |
 
 ### Editorial history
 
@@ -314,7 +315,7 @@ Nie dlatego, że go pokonała. Ale dlatego, że przestała być jego pionkiem.
 - D) Że psychopatia nie istnieje
 
 **Correct:** B
-**Explanation:** Dopisuje, że to nie znaczy, że ona jest słaba.
+**Explanation:** W notesie jest zdanie: oni nie wiedzą, czym jest siła.
 **Text reference:** nie wiedzą, czym jest siła
 
 ### Question 5

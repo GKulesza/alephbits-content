@@ -5,8 +5,8 @@
 **Pack ID:** 1a0wqxkn
 **Book ID:** 1a0wqxkn
 **Legacy Pack ID:** polish_zabij_go
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Zabij go  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fourteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: dokończona urwana odpowiedź o domu na Bahamach. |
 
 ### Editorial history
 
@@ -344,7 +345,7 @@ Odpowiedź pozostawiamy wam.
 **Answers:**
 - A) Chata w Bieszczadach
 - B) Mieszkanie w Tokio
-- C) Dom wakacyjny na
+- C) Dom wakacyjny na Bahamach
 - D) Jacht na Bałtyku
 
 **Correct:** C

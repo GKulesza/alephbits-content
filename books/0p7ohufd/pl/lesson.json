@@ -8,8 +8,8 @@
   "legacySlug": "bajka-o-panu-kazimierzu-mopie-florku-i-dniu-w-ktorym-nikt-nie-nabrudzil",
   "title": "Bajka o Panu Kazimierzu, mopie Florku i dniu, w którym nikt nie nabrudził",
   "language": "pl",
-  "version": "1.0.0",
-  "editionVersion": "1.0.0",
+  "version": "1.0.1",
+  "editionVersion": "1.0.1",
   "updated": "2026-10-03",
   "description": "W Szkole nr 7 w Zielonym Dębie pracował woźny, pan Kazimierz. Był to człowiek, który kochał porządek tak mocno, że potrafił poprawiać wycieraczkę trzy razy, zanim uznał, że leży dobrze. Jego najlepszym przyjacielem był mop o imieniu Flor…",
   "author": {
@@ -80,10 +80,10 @@
           "Szybciej, szybciej",
           "Praca, praca, praca",
           "Cicho, cicho, cicho",
-          "Porządek, nie na"
+          "Porządek, ale nie na pokaz"
         ],
         "correctIndex": 3,
-        "explanation": "Porządek, ale nie na pokaz."
+        "explanation": "Mruczy: porządek, porządek, ale nie na pokaz."
       },
       {
         "type": "single_choice",

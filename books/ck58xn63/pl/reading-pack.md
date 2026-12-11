@@ -5,8 +5,8 @@
 **Pack ID:** ck58xn63
 **Book ID:** ck58xn63
 **Legacy Pack ID:** polish_blazej_i_szkola_ktorej_sie_bal
-**Version:** 1.0.0  
-**Edition version:** 1.0.0  
+**Version:** 1.0.1  
+**Edition version:** 1.0.1  
 
 **Title:** Błażej i Szkoła, Której Się Bał  
 **Subtitle:** *(none)*  
@@ -60,6 +60,7 @@
 | Version | Date | Note |
 |---------|------|------|
 | 1.0.0 | 2026-10-03 | Collection Fifteen editorial import (PL). |
+| 1.0.1 | 2026-12-11 | Quiz: dokończona urwana odpowiedź o naleśnikach. |
 
 ### Editorial history
 
@@ -372,7 +373,7 @@ Odwaga to robienie czegoś, mimo że się boimy.**
 - A) Kawa z mlekiem
 - B) Ryba w sosie
 - C) Pizza z pieca
-- D) Naleśniki z
+- D) Naleśniki z jagodami
 
 **Correct:** D
 **Explanation:** Naleśniki z jagodami.

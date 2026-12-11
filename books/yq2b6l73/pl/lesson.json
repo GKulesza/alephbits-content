@@ -8,8 +8,8 @@
   "legacySlug": "sposobik-i-skarb-ktory-nosimy-w-kieszeni",
   "title": "Sposobik i Skarb, Który Nosimy w Kieszeni",
   "language": "pl",
-  "version": "1.0.0",
-  "editionVersion": "1.0.0",
+  "version": "1.0.1",
+  "editionVersion": "1.0.1",
   "updated": "2026-10-03",
   "description": "W pewnym mieście, tam gdzie ulice pachniały świeżym pieczywem, a parki szumiały liśćmi przez całe lato, mieszkał chłopiec o imieniu Szymon.",
   "author": {
@@ -67,7 +67,7 @@
         "answers": [
           "Cukierki gratis",
           "Złote monety",
-          "Kolorowe",
+          "Kolorowe naklejki",
           "Bilety do kina"
         ],
         "correctIndex": 2,
@@ -90,12 +90,12 @@
         "question": "Co pachnie w sklepie?",
         "answers": [
           "Tytoniem i drewnem",
-          "Wanilią i",
+          "Wanilią i starymi książkami",
           "Rybą i solą",
           "Benzyną i metalem"
         ],
         "correctIndex": 1,
-        "explanation": "Pachniał wanilią i książkami."
+        "explanation": "Sklep pachniał wanilią i starymi książkami."
       }
     ]
   },

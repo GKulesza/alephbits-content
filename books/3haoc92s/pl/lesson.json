@@ -8,8 +8,8 @@
   "legacySlug": "czerwony-kaptur-i-wilk-ktory-mowil-prawde",
   "title": "Czerwony Kaptur i Wilk, Który Mówił Prawdę",
   "language": "pl",
-  "version": "1.0.0",
-  "editionVersion": "1.0.0",
+  "version": "1.0.1",
+  "editionVersion": "1.0.1",
   "updated": "2026-10-03",
   "description": "Kornelia miała dziewięć lat, złote włosy i czerwoną pelerynkę z kapturem, którą uszyła jej babcia Salomea. Pelerynka była ciepła, miękka i pachniała lawendą. Ale nie miała w sobie żadnej magii.",
   "author": {
@@ -67,7 +67,7 @@
         "answers": [
           "Śpiewać głośno",
           "Biec do lasu",
-          "Nie zbaczać ze",
+          "Nie zbaczać ze ścieżki",
           "Zbierać grzyby"
         ],
         "correctIndex": 2,
@@ -80,10 +80,10 @@
           "Koc i poduszkę",
           "Wiaderko wody",
           "Stary zegar",
-          "Koszyk z"
+          "Koszyk z bułkami, miodem i ziołami"
         ],
         "correctIndex": 3,
-        "explanation": "Koszyk: bułki, miód, zioła."
+        "explanation": "W koszyku były bułeczki, słoik miodu i zioła na kaszel."
       },
       {
         "type": "single_choice",
