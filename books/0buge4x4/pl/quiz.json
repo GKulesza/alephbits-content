@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Iga?",
+      "answers": [
+        "Sześć lat",
+        "Dziesięć lat",
+        "Osiem lat",
+        "Dwanaście lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Iga miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak przedstawia się mapa na ścianie?",
+      "answers": [
+        "Baltazar",
+        "Węgielek",
+        "Piskotek",
+        "Barnaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mapa mówi, że nazywa się Baltazar."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Iga wskazuje na mapie zamiast Polski?",
+      "answers": [
+        "Japonię",
+        "Norwegię",
+        "Hiszpanię",
+        "Wymyśloną wyspę na oceanie"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wskazuje środek oceanu i mówi, że tam jest jej wyspa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto śmieje się, że wyspa Igi jest głupia?",
+      "answers": [
+        "Lars",
+        "Ksawery",
+        "Mateo",
+        "Sakura"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chłopiec o imieniu Ksawery woła, że Iga wymyśliła wyspę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo Iga ma wśród przyjaciół po roku?",
+      "answers": [
+        "Tylko Ksawerego",
+        "Tylko panią Leokadię",
+        "Sakurę, Larsa, Prię i Mateo",
+        "Kubę i Weronikę"
+      ],
+      "correctIndex": 2,
+      "explanation": "Po roku ma przyjaciół: Sakurę, Larsa, Prię i Mateo."
+    }
+  ]
+}

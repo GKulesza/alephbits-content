@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Emil?",
+      "answers": [
+        "Dziewięć lat",
+        "Osiem lat",
+        "Jedenaście lat",
+        "Sześć lat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Emil miał dziewięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się kot, który mówi do Emila?",
+      "answers": [
+        "Karmel",
+        "Piskotek",
+        "Węgielek",
+        "Barnaba"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kot na parapecie przedstawia się: nazywam się Węgielek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Przed którą klasą Emil staje pierwszego dnia?",
+      "answers": [
+        "Klasą 1B",
+        "Klasą 2C",
+        "Klasą 4A",
+        "Klasą 3A"
+      ],
+      "correctIndex": 3,
+      "explanation": "Emil staje przed drzwiami klasy 3A."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto siada obok Emila na ławce i mówi, że też się boi?",
+      "answers": [
+        "Zuzanna",
+        "Lila",
+        "Paulina",
+        "Pani Leokadia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dziewczynka mówi: cześć, jestem Lila, też się boję."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dokąd leci piłka przy drugim kopnięciu Emila?",
+      "answers": [
+        "W trybuny",
+        "Pod ławkę",
+        "Do bramki",
+        "Na dach szkoły"
+      ],
+      "correctIndex": 2,
+      "explanation": "Przy drugim kopnięciu piłka wpada do bramki."
+    }
+  ]
+}

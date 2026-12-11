@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Iga?",
+      "answers": [
+        "Osiem lat",
+        "Dziewięć lat",
+        "Jedenaście lat",
+        "Sześć lat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Iga miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dokąd szafa zanosi Igę?",
+      "answers": [
+        "Do Szkoły pod Srebrnym Dębem",
+        "Na farmę alpak",
+        "Do Krainy Zapomnianych Opowieści",
+        "Do Hotelu pod Złotym Obłokiem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lisek mówi, że jest w Krainie Zapomnianych Opowieści."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię lisek, który pilnuje krainy?",
+      "answers": [
+        "Węgielek",
+        "Piskotek",
+        "Baltazar",
+        "Barnaba"
+      ],
+      "correctIndex": 3,
+      "explanation": "Siwy lisek w okularach nazywa się Barnaba."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię księżniczka, która nie może zasnąć?",
+      "answers": [
+        "Apolonia",
+        "Liliana",
+        "Leokadia",
+        "Honorata"
+      ],
+      "correctIndex": 1,
+      "explanation": "Księżniczka na łożu ma na imię Liliana."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co dziewczynka mówi latarni w opowieści Igi?",
+      "answers": [
+        "Że światło musi zgasnąć",
+        "Że las jest za duży",
+        "Że bajki są niemożliwe",
+        "Że nawet małe światło wystarczy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dziewczynka mówi, że nawet małe światło wystarczy, żeby znaleźć drogę."
+    }
+  ]
+}

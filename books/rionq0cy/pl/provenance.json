@@ -1,0 +1,24 @@
+{
+  "packId": "rionq0cy:pl",
+  "bookId": "rionq0cy",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-11",
+  "lastReviewedAt": "2026-12-11",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/23 CollectionTwentyThree.md. Inspiration date 2026-07-17."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "1_wk_GvY2lc"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Three import — Polish only."
+}

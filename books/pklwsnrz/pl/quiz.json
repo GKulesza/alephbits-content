@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego nie ma Igor?",
+      "answers": [
+        "Uszu",
+        "Wąsów",
+        "Pazurów",
+        "Ogona"
+      ],
+      "correctIndex": 3,
+      "explanation": "Igor był inny, bo nie miał ogona."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię sowa na starym dębie?",
+      "answers": [
+        "Melania",
+        "Barnaba",
+        "Apolonia",
+        "Leokadia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sowa przedstawia się: nazywam się Barnaba."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co szyje szewc Anastazy?",
+      "answers": [
+        "Zieloną czapkę",
+        "Niebieski szalik",
+        "Czerwone buciki",
+        "Szary płaszcz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Szewc szyje małe, czerwone buciki, które nie są magiczne."
+    },
+    {
+      "type": "single_choice",
+      "question": "Komu Igor zdejmuje latawiec z drzewa?",
+      "answers": [
+        "Mamie Apolonii",
+        "Bratu Klemensowi",
+        "Sowie Barnabie",
+        "Dziewczynce Zofii"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dziewczynka na ławce nazywa się Zofia i płacze przez latawiec."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Zofia odpowiada, gdy Igor pyta o ogon?",
+      "answers": [
+        "Że ogon jeszcze urośnie",
+        "Że bez ogona nie wolno się wspinać",
+        "A po co ci ogon",
+        "Że ogon został w warsztacie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pyta, po co mu ogon, skoro uratował latawiec."
+    }
+  ]
+}

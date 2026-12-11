@@ -1,0 +1,7 @@
+book_id: "1jydvlwq"
+created: "2026-12-11"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_kapsula_i_wielki_ogon"
+legacy_slug: "kapsula-i-wielki-ogon"

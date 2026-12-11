@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Ada?",
+      "answers": [
+        "Sześć lat",
+        "Siedem lat",
+        "Osiem lat",
+        "Dziesięć lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ada miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię babcia, która przyjeżdża w deszczu?",
+      "answers": [
+        "Apolonia",
+        "Leokadia",
+        "Celestyna",
+        "Honorata"
+      ],
+      "correctIndex": 3,
+      "explanation": "W deszczowe popołudnie przyjeżdża babcia Honorata."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co babcia daje Adzie?",
+      "answers": [
+        "Różową muszelkę",
+        "Mosiężny klucz",
+        "Czerwoną karteczkę",
+        "Złoty kryształ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Babcia wyjmuje mały, mosiężny klucz do szafy z dzieciństwa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego uszyta jest sukienka małej Honoraty?",
+      "answers": [
+        "Z tiulu",
+        "Z firanki",
+        "Z tetrowych pieluch",
+        "Ze skarpetek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sukienka na przedstawienie jest uszyta z tetrowych pieluch."
+    },
+    {
+      "type": "single_choice",
+      "question": "Od czego, według babci, nie zależy szczęście?",
+      "answers": [
+        "Od pogody",
+        "Od liczby rzeczy",
+        "Od koloru sukienki",
+        "Od długości kolejki"
+      ],
+      "correctIndex": 1,
+      "explanation": "Babcia mówi, że szczęście nie zależy od tego, ile masz rzeczy."
+    }
+  ]
+}

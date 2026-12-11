@@ -1,0 +1,7 @@
+book_id: "0buge4x4"
+created: "2026-12-11"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_iga_i_mapa_ktora_ozyla"
+legacy_slug: "iga-i-mapa-ktora-ozyla"

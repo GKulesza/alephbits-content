@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Marcelina?",
+      "answers": [
+        "Pięć lat",
+        "Sześć lat",
+        "Siedem lat",
+        "Osiem lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Marcelina miała siedem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaką rolę dostaje Marcelina w przedstawieniu?",
+      "answers": [
+        "Motyla",
+        "Królową",
+        "Chmurkę",
+        "Ślimaka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pani mówi, że Marcelina będzie motylem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Marcelina tytułuje pierwszą stronę notesu?",
+      "answers": [
+        "Dziwne powiedzenia dorosłych",
+        "Much w nosie nie ma",
+        "Lista problemów hotelu",
+        "Dokończyć most"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na pierwszej stronie pisze: dziwne powiedzenia dorosłych."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo przedstawia obraz na ścianie u babci?",
+      "answers": [
+        "Mamę Marceliny",
+        "Panią ze szkoły",
+        "Małą babcię Apolonię",
+        "Dziewczynkę z klasy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Babcia mówi, że na obrazie jest ona, kiedy była mała."
+    },
+    {
+      "type": "single_choice",
+      "question": "O co Marcelina prosi panią na próbie?",
+      "answers": [
+        "Żeby zdjęła skrzydła",
+        "Żeby mówiła po prostu nie wierć się",
+        "Żeby odwołała występ",
+        "Żeby dała jej inną rolę"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prosi, żeby pani mówiła po prostu: nie wierć się."
+    }
+  ]
+}

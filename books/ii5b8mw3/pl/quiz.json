@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Lila?",
+      "answers": [
+        "Sześć lat",
+        "Dziewięć lat",
+        "Osiem lat",
+        "Jedenaście lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lila miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się hotel z folderu?",
+      "answers": [
+        "Hotel pod Srebrnym Dębem",
+        "Hotel pod Złotym Obłokiem",
+        "Hotel nad Morzem",
+        "Hotel w Zielonych Wzgórzach"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mama mówi, że to Hotel pod Złotym Obłokiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co stoi w basenie zamiast wody?",
+      "answers": [
+        "Fontanna",
+        "Zjeżdżalnia",
+        "Łódka",
+        "Betoniarka"
+      ],
+      "correctIndex": 3,
+      "explanation": "W basenie zamiast wody była betoniarka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co rezydent robi z listą problemów?",
+      "answers": [
+        "Wyrzuca ją",
+        "Podpisuje ją",
+        "Chowają ją w sejfie",
+        "Odsyła ją pocztą"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rezydent patrzy na zdjęcia i podpisuje listę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię duch hotelu?",
+      "answers": [
+        "Piskotek",
+        "Baltazar",
+        "Barnaba",
+        "Węgielek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Złoty skrzat mówi, że nazywa się Piskotek."
+    }
+  ]
+}

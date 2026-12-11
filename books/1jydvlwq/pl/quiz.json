@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim Papa chce zostać?",
+      "answers": [
+        "Ogrodnikiem",
+        "Kierowcą Kapsuły",
+        "Ratownikiem",
+        "Kapitanem piratów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Papa marzy, żeby zostać kierowcą Kapsuły."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co leży w bagażniku Kapsuły?",
+      "answers": [
+        "Serce filtra",
+        "Złoty kryształ",
+        "Mapa skarbu",
+        "Czerwona flaga"
+      ],
+      "correctIndex": 0,
+      "explanation": "W bagażniku leży serce filtra dla ogrodu społecznościowego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Za ile minut znak pozwala na wjazd rodzinny?",
+      "answers": [
+        "Za osiem minut",
+        "Za dziesięć minut",
+        "Za czterdzieści minut",
+        "Za godzinę"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tia czyta, że wjazd rodzinny jest dozwolony za czterdzieści minut."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaką głębokość kałuży podaje czujnik?",
+      "answers": [
+        "Cztery centymetry",
+        "Osiem centymetrów",
+        "Trzydzieści osiem centymetrów",
+        "Osiemdziesiąt metrów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Czujnik mówi, że kałuża ma osiem centymetrów, a dopuszczalne są cztery."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis ma odznaka Papy?",
+      "answers": [
+        "Kierowca, który słucha",
+        "Najlepszy pływak Bałtyku",
+        "Strażnik snów",
+        "Kierowca starego wózka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Odznaka ma napis: kierowca, który słucha."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Nina?",
+      "answers": [
+        "Sześć lat",
+        "Osiem lat",
+        "Dziewięć lat",
+        "Dziesięć lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nina miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dokąd rodzice zabierają Ninę?",
+      "answers": [
+        "Do stadniny koni",
+        "Na dogoterapię",
+        "Do cyrku",
+        "Na farmę alpak"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ulotka zaprasza na farmę, która jest domem dla kilkudziesięciu alpak."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak pan Anastazy nazywa nieśmiałą alpakę?",
+      "answers": [
+        "Pralinka",
+        "Karmel",
+        "Kłębuszek",
+        "Apolonia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Podchodzi z alpaką i mówi: to Pralinka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym, według pana Anastazego, jest prychnięcie alpaki?",
+      "answers": [
+        "Groźbą ugryzienia",
+        "Prośbą o wodę",
+        "Powitaniem",
+        "Znakiem choroby"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że to nie groźba, tylko powitanie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakiego kota Nina drapie u cioci za uchem?",
+      "answers": [
+        "Rudego Karmela",
+        "Czarnego Kłębuszka",
+        "Szarego Węgielka",
+        "Białego Mruczka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Do salonu wchodzi czarny kot o imieniu Kłębuszek."
+    }
+  ]
+}

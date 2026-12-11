@@ -1,0 +1,24 @@
+{
+  "packId": "zo31nqm8:pl",
+  "bookId": "zo31nqm8",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-11",
+  "lastReviewedAt": "2026-12-11",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/23 CollectionTwentyThree.md. Inspiration date 2026-07-10."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "XxzudqCWBMI"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Three import — Polish only."
+}

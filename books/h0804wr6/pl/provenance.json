@@ -1,0 +1,24 @@
+{
+  "packId": "h0804wr6:pl",
+  "bookId": "h0804wr6",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-11",
+  "lastReviewedAt": "2026-12-11",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/23 CollectionTwentyThree.md. Inspiration date 2023-02-05."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "BbTDhy6mb50"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Three import — Polish only."
+}

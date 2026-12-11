@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Nadia?",
+      "answers": [
+        "Sześć lat",
+        "Osiem lat",
+        "Dziesięć lat",
+        "Jedenaście lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nadia miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co tata Anastazy nazywa skarpetkami odwagi?",
+      "answers": [
+        "Niebieskie getry",
+        "Zielone kalosze",
+        "Białe tenisówki",
+        "Różowe skarpetki antypoślizgowe"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tata trzyma parę różowych skarpetek antypoślizgowych."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię dziewczynka w neonowych spodniach?",
+      "answers": [
+        "Sylwia",
+        "Weronika",
+        "Bianka",
+        "Celestyna"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dziewczynka w neonowych spodniach ma na imię Sylwia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Od jak dawna Nadia trenuje karate?",
+      "answers": [
+        "Od tygodnia",
+        "Od miesiąca",
+        "Od dwóch lat",
+        "Od pięciu lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Od dwóch lat trenowała karate i umie zrobić unik."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego Nadia wyciąga rękę do Sylwii?",
+      "answers": [
+        "Bo chce wygrać zawody",
+        "Bo każdy czasem upada",
+        "Bo boi się pianek",
+        "Bo tata każe jej przeprosić"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że każdy czasem upada i każdy potrzebuje pomocy."
+    }
+  ]
+}

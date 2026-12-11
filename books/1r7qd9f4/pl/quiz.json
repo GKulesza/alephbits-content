@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Aniela?",
+      "answers": [
+        "Sześć lat",
+        "Dziesięć lat",
+        "Osiem lat",
+        "Dwanaście lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aniela miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Aniela nazywa kotka z transportera?",
+      "answers": [
+        "Mruczek",
+        "Karmel",
+        "Kłębuszek",
+        "Węgielek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Szepcze, że będzie miał na imię Mruczek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego, według taty, boi się kotek?",
+      "answers": [
+        "Anieli",
+        "Przysmaki",
+        "Czytania bajek",
+        "Świata"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tata mówi, że kotek boi się świata, bo świat jest duży i głośny."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego Aniela robi wędkę?",
+      "answers": [
+        "Ze sznurka i dzwoneczka",
+        "Z patyka i piórka z poduszki",
+        "Z wełny i myszki",
+        "Z gumki i piłeczki"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na końcu patyka przywiązuje kolorowe piórko, które wypadło z poduszki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię kot przyjaciółki Basi?",
+      "answers": [
+        "Puszek",
+        "Leon",
+        "Karmel",
+        "Hipolit"
+      ],
+      "correctIndex": 2,
+      "explanation": "Basia przynosi rudego, wesołego Karmela."
+    }
+  ]
+}

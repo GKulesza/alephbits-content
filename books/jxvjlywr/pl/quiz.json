@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat mają siostry?",
+      "answers": [
+        "Kalina ma sześć, Nina osiem",
+        "Kalina ma osiem, Nina trzy",
+        "Obie mają osiem",
+        "Kalina ma dziesięć, Nina pięć"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kalina miała osiem lat, a Nina trzy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Od kogo Nina dostaje różową muszelkę?",
+      "answers": [
+        "Od ratownika",
+        "Od kapitana piratów",
+        "Od mamy",
+        "Od babci Apolonii"
+      ],
+      "correctIndex": 3,
+      "explanation": "Muszelkę dostała od babci Apolonii."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak kapitan nazywa białego szczura?",
+      "answers": [
+        "Alfred",
+        "Barnaba",
+        "Klemens",
+        "Taro"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kapitan mówi, że szczur to Alfred, jego przyjaciel."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie Kalina znajduje zgubioną muszelkę?",
+      "answers": [
+        "W szufladzie w domku",
+        "W kieszeni misia",
+        "W małym dołku obok zamku",
+        "Na schodach latarni"
+      ],
+      "correctIndex": 2,
+      "explanation": "Obok prawie zburzonego zamku, w małym dołku, coś błyszczy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówi głos babci z muszelki?",
+      "answers": [
+        "Że trzeba wracać do domu",
+        "Że najważniejsze jest to, co pamiętamy",
+        "Że perła jest skarbem",
+        "Że notes trzeba zapełnić"
+      ],
+      "correctIndex": 1,
+      "explanation": "Babcia mówi, że najważniejsze jest to, co pamiętamy, i z kim to przeżyliśmy."
+    }
+  ]
+}

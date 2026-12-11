@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Ignacy?",
+      "answers": [
+        "Najmłodszym ślimakiem w studni",
+        "Kierowcą kapsuły",
+        "Chłopcem z klasy 3A",
+        "Kotem bez ogona"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ignacy jest najmłodszym ślimakiem w rodzinie na dnie studni."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie mieszka rodzina ślimaków?",
+      "answers": [
+        "W morzu",
+        "Na strychu",
+        "W starym hotelu",
+        "Na dnie starej studni"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rodzina mieszka na dnie starej studni, dokąd przynieśli ich ludzie z wiadrem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak świeci muszelka, gdy Ignacy wyjrzy na świat?",
+      "answers": [
+        "Na niebiesko",
+        "Na zielono",
+        "Delikatnym złotym blaskiem",
+        "Wcale nie świeci"
+      ],
+      "correctIndex": 2,
+      "explanation": "Muszelka świeci delikatnym, złotym blaskiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto chce włożyć Ignacego do spirytusu?",
+      "answers": [
+        "Poeta",
+        "Przyrodnik",
+        "Ogrodniczka",
+        "Bocian"
+      ],
+      "correctIndex": 1,
+      "explanation": "Przyrodnik mówi, że ma ochotę włożyć ślimaka do spirytusu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co pęka Ignacemu w drodze powrotnej?",
+      "answers": [
+        "Złote ziarenko",
+        "Skrzydło motyla",
+        "Wiaderko",
+        "Muszelka"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uderza muszelką o ostry kamień i muszelka pęka."
+    }
+  ]
+}

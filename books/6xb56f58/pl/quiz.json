@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Amadeusz?",
+      "answers": [
+        "Sześć lat",
+        "Osiem lat",
+        "Dziewięć lat",
+        "Dziesięć lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amadeusz miał osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co łopocze na maszcie przed plażą?",
+      "answers": [
+        "Biała flaga",
+        "Zielona flaga",
+        "Żółta flaga",
+        "Czerwona flaga"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na maszcie łopocze wielka, czerwona flaga."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak przedstawia się głos z wiru?",
+      "answers": [
+        "Wiry",
+        "Artur",
+        "Anastazy",
+        "Barnaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Głos mówi: ja, Wiry, mieszkam w morzu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię ratownik?",
+      "answers": [
+        "Pan Klemens",
+        "Pan Artur",
+        "Pan Baltazar",
+        "Pan Anastazy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na wieżyczce siedzi ratownik, pan Artur."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis Amadeusz daje rysunkowi flagi?",
+      "answers": [
+        "Tu świecimy dla siebie",
+        "Najważniejsze są wspomnienia",
+        "Ta flaga mnie chroni",
+        "Hotel pod Złotym Obłokiem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Podpisuje rysunek: ta flaga mnie chroni."
+    }
+  ]
+}

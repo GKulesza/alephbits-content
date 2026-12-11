@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Marcelina?",
+      "answers": [
+        "Pięć lat",
+        "Siedem lat",
+        "Osiem lat",
+        "Dziesięć lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Marcelina miała siedem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak mają na imię rodzice Marceliny?",
+      "answers": [
+        "Leokadia i Barnaba",
+        "Honorata i Artur",
+        "Apolonia i Klemens",
+        "Celestyna i Anastazy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rodzice to pani Celestyna i pan Anastazy."
+    },
+    {
+      "type": "single_choice",
+      "question": "O ile lat Bartek jest młodszy od Marceliny?",
+      "answers": [
+        "O rok",
+        "O dwa lata",
+        "O trzy lata",
+        "O pięć lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bartek jest młodszy od Marceliny o dwa lata."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego Marcelina boi się rejsu?",
+      "answers": [
+        "Bo spadła z rowerka do wody",
+        "Bo nie lubi delfinów",
+        "Bo statek jest za duży",
+        "Bo zostawiła muszelkę"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że kiedyś spadła z rowerka do wody i teraz boi się, że znowu wpadnie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co zostaje nad głową Marceliny, gdy chmurka znika?",
+      "answers": [
+        "Tęcza",
+        "Deszcz",
+        "Małe szare światełko",
+        "Czerwona flaga"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na miejscu chmurki pojawia się małe, szare światełko."
+    }
+  ]
+}

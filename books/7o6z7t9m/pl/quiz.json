@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Filip?",
+      "answers": [
+        "Osiem lat",
+        "Dziewięć lat",
+        "Dziesięć lat",
+        "Jedenaście lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Filip miał dziesięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się gra Filipa?",
+      "answers": [
+        "Kryształowa Kraina",
+        "Kapsuła",
+        "Park trampolin",
+        "Szkoła pod Dębem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Filip gra w grę o nazwie Kryształowa Kraina."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaką ocenę Filip dostaje ze sprawdzianu?",
+      "answers": [
+        "Szóstkę",
+        "Czwórkę",
+        "Trójkę",
+        "Jedynkę"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na kartce Filipa widnieje jedynka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest napisane na starej karteczce dziadka?",
+      "answers": [
+        "Dokończyć most nad rzeką",
+        "Ta flaga mnie chroni",
+        "Nie wierć się",
+        "Kupić jagodzianki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na karteczce jest zdanie: dokończyć most nad rzeką."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do kogo Filip jedzie z karteczką?",
+      "answers": [
+        "Do pana Artura",
+        "Do babci Honoraty",
+        "Do dziadka Anastazego",
+        "Do Klemensa"
+      ],
+      "correctIndex": 2,
+      "explanation": "Następnego dnia jedzie z mamą do dziadka Anastazego."
+    }
+  ]
+}
