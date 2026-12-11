@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Elena?",
+      "answers": [
+        "Osiem lat",
+        "Dziewięć lat",
+        "Jedenaście lat",
+        "Sześć lat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elena miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wychodzi z jajka zamiast pluszowej kotki?",
+      "answers": [
+        "Pan Apolonia",
+        "Złoty okruch chleba",
+        "Iskra, która jest wyborem",
+        "Sowa Melania"
+      ],
+      "correctIndex": 2,
+      "explanation": "W jajku jest Iskra i mówi, że jest wyborem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo Elena wybiera najpierw?",
+      "answers": [
+        "Mruczkę, bo jest piękniejsza",
+        "Kluskę, bo dziś potrzebuje przytulenia",
+        "Obie kotki naraz",
+        "Żadnej, zostawia jajko"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi: wybieram Kluskę, bo dziś potrzebuje przytulenia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Po co Elena wraca później do sklepu?",
+      "answers": [
+        "Żeby oddać Kluskę",
+        "Żeby kupić kalosze",
+        "Żeby znaleźć mapę",
+        "Żeby kupić Mruczkę, bo potrzebuje odwagi"
+      ],
+      "correctIndex": 3,
+      "explanation": "W sklepie mówi: dziś potrzebuję odwagi, i kupuje Mruczkę."
+    },
+    {
+      "type": "single_choice",
+      "question": "W co zamienia się pęknięte jajko?",
+      "answers": [
+        "W srebrny i złoty półksiężyc",
+        "W niebieskie piórko",
+        "W złote jajo",
+        "W medal z żołędzia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pęknięte jajko zamienia się w dwa półksiężyce, srebrny i złoty."
+    }
+  ]
+}

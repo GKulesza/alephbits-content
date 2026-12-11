@@ -1,0 +1,24 @@
+{
+  "packId": "4mxxejmy:pl",
+  "bookId": "4mxxejmy",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-11",
+  "lastReviewedAt": "2026-12-11",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/22 CollectionTwentyTwo.md. Inspiration date 2016-03-18."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "NFtFrlt62Zs"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Two import — Polish only."
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Anita?",
+      "answers": [
+        "Sześć lat",
+        "Osiem lat",
+        "Dziesięć lat",
+        "Jedenaście lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Anita miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię dziewczynka przy zamku z piasku?",
+      "answers": [
+        "Liliana",
+        "Aurelia",
+        "Celestyna",
+        "Bianka"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dziewczynka przedstawia się: jestem Celestyna."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Bartłomiej mówi, gdy Anita proponuje huśtanie?",
+      "answers": [
+        "Nie teraz, mała",
+        "Jasne, chodź od razu",
+        "Zabierz żołądź",
+        "Idź do mamy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bartłomiej mówi: nie teraz, mała, jesteśmy zajęci."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis pojawia się na medaliku?",
+      "answers": [
+        "Książki to drzwi",
+        "Las trzeba poznać",
+        "Nie musisz być najlepsza",
+        "Odwaga to jeden mały krok"
+      ],
+      "correctIndex": 3,
+      "explanation": "Żołądź zamienia się w medalik z napisem: odwaga to jeden mały krok."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile małych kroków Anita liczy mamie?",
+      "answers": [
+        "Dwa",
+        "Trzy",
+        "Pięć",
+        "Siedem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Anita mówi mamie, że zrobiła trzy małe kroki."
+    }
+  ]
+}

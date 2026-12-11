@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Aurelia?",
+      "answers": [
+        "Osiem lat",
+        "Dziewięć lat",
+        "Jedenaście lat",
+        "Dwanaście lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aurelia miała jedenaście lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się szkoła?",
+      "answers": [
+        "Wierzbowy Dom",
+        "Klinika pod Dębem",
+        "Iskra",
+        "Lipowa Polana"
+      ],
+      "correctIndex": 0,
+      "explanation": "Szkoła nazywała się Wierzbowy Dom."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto siedzi na parapecie i przedstawia się Aurelii?",
+      "answers": [
+        "Sowa Melania",
+        "Jeż o imieniu Ignacy",
+        "Panna Eleonora",
+        "Chłopiec Bartłomiej"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na parapecie siedzi jeż i mówi: nazywam się Ignacy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię sowa?",
+      "answers": [
+        "Apolonia",
+        "Celestyna",
+        "Grzmot",
+        "Melania"
+      ],
+      "correctIndex": 3,
+      "explanation": "Panna Eleonora mówi, że sowa to Melania."
+    },
+    {
+      "type": "single_choice",
+      "question": "O czym Bartłomiej opowiada Aurelii?",
+      "answers": [
+        "O meczu z Orłem",
+        "O tym, że jego tata wyjechał",
+        "O znikających szyldach",
+        "O złotym jaju"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bartłomiej opowiada, że jego tata wyjechał."
+    }
+  ]
+}

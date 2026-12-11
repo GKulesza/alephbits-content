@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Emilka?",
+      "answers": [
+        "Sześć lat",
+        "Osiem lat",
+        "Dziesięć lat",
+        "Dwanaście lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emilka miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Bartek?",
+      "answers": [
+        "Osiem lat",
+        "Sześć lat",
+        "Jedenaście lat",
+        "Dziesięć lat"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bartek miał dziesięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dokąd pani Honorata zabrania wchodzić?",
+      "answers": [
+        "Do komnaty za kotarą",
+        "Do młyna nad rzeką",
+        "Na strych dziadka",
+        "Do kliniki pod dębem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zasada pani Honoraty brzmi: nie wchodzimy do komnaty za kotarą."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię duszek w czerwonej czapeczce?",
+      "answers": [
+        "Pyrtek",
+        "Bonifacy",
+        "Piskotek",
+        "Grzmot"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na parapecie siedzi duszek, który ma na imię Piskotek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo pani Honorata chce sprowadzić po wyścigu krzeseł?",
+      "answers": [
+        "Nauczycielkę śpiewu",
+        "Pogromcę duchów",
+        "Weterynarza",
+        "Kapitana piratów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Krzyczy, że jutro sprowadza pogromcę duchów."
+    }
+  ]
+}

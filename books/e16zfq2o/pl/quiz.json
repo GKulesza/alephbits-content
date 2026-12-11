@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Nikodem?",
+      "answers": [
+        "Sześć lat",
+        "Dziewięć lat",
+        "Osiem lat",
+        "Dziesięć lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nikodem miał osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miejscowość dziadków?",
+      "answers": [
+        "Zielone Wzgórza",
+        "Srebrne Stawy",
+        "Miodowa Przystań",
+        "Szare Kamienie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Domek dziadków stoi w miejscowości Zielone Wzgórza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak babcia nazywa stworzenia na nodze Nikodema?",
+      "answers": [
+        "Skrzaty z czapeczką",
+        "Leśne duszki Pyrteki",
+        "Pająki ze skarbca",
+        "Przyczepki"
+      ],
+      "correctIndex": 3,
+      "explanation": "Babcia mówi, że to leśne skrzaty i nazywają się Przyczepki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego skrzaty nie łapią się Bartka w lesie?",
+      "answers": [
+        "Bo ma magiczny płyn w butelce",
+        "Bo ma długie spodnie i skarpetki",
+        "Bo jest dorosły",
+        "Bo niesie kosz grzybów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nikodem widzi, że Bartek ma długie spodnie, więc skrzaty nie mają dostępu do skóry."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Nikodem zdejmuje skrzata Bartkowi?",
+      "answers": [
+        "Kleszczołapką, prosto do góry",
+        "Ogniem z ogniska",
+        "Wodą z jeziora",
+        "Nożem kuchennym"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chwyta skrzata kleszczołapką przy samej skórze i ciągnie prosto do góry."
+    }
+  ]
+}

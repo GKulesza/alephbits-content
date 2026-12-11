@@ -1,0 +1,24 @@
+{
+  "packId": "gblc40lt:pl",
+  "bookId": "gblc40lt",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-11",
+  "lastReviewedAt": "2026-12-11",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/22 CollectionTwentyTwo.md. Inspiration date 2023-11-08."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "nEv_yyNc8i4"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Two import — Polish only."
+}

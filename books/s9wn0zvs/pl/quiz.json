@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Emil?",
+      "answers": [
+        "Osiem lat",
+        "Dziesięć lat",
+        "Dwanaście lat",
+        "Czternaście lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Emil miał dwanaście lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Leon?",
+      "answers": [
+        "Dziesięć lat",
+        "Osiem lat",
+        "Dwanaście lat",
+        "Sześć lat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leon miał dziesięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Po co chłopcy biorą czosnek?",
+      "answers": [
+        "Na kanapki do szkoły",
+        "Żeby odstraszyć komary",
+        "Żeby nakarmić kaczkę",
+        "Żeby zapalić ognisko"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mama mówiła, że czosnek odstrasza komary."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się świecąca istotka z polanki?",
+      "answers": [
+        "Piskotek",
+        "Modraszek",
+        "Pestka",
+        "Pyrtek"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mama mówi, że też spotkała Pyrteka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy świeci medal Emila?",
+      "answers": [
+        "Gdy robi coś dla kogoś innego",
+        "Gdy wygrywa mecz",
+        "Gdy mówi nieprawdę",
+        "Gdy znajduje grzyby"
+      ],
+      "correctIndex": 0,
+      "explanation": "Medal świeci tylko wtedy, gdy Emil robi coś dla kogoś innego."
+    }
+  ]
+}

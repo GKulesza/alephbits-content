@@ -1,0 +1,7 @@
+book_id: "kbh7eypc"
+created: "2026-12-11"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_ignacy_i_ksiega_ktora_oddycha"
+legacy_slug: "ignacy-i-ksiega-ktora-oddycha"

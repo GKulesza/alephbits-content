@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Ignacy?",
+      "answers": [
+        "Sześć lat",
+        "Osiem lat",
+        "Dziesięć lat",
+        "Dwanaście lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ignacy miał osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie Ignacy znajduje księgę?",
+      "answers": [
+        "W szkolnej bibliotece",
+        "Nad rzeką w lesie",
+        "Na strychu, pod stosem koców",
+        "W pokoju mamy na półce"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na strychu, pod stosem koców, leżała ogromna księga."
+    },
+    {
+      "type": "single_choice",
+      "question": "Przez które trzy strony każe przejść żaba?",
+      "answers": [
+        "Rzekę, pustynię i noc",
+        "Las, morze i góry",
+        "Zamek, studnię i skarbiec",
+        "Strych, podwórko i pokój"
+      ],
+      "correctIndex": 0,
+      "explanation": "Żaba mówi, że musi przejść przez rzekę, pustynię i noc."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Ignacy kładzie na stronie pustyni?",
+      "answers": [
+        "Niebieskie piórko",
+        "Srebrny suwak",
+        "Atlas zwierząt",
+        "Gładki kamyk z kieszeni"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kładzie na stronie kamyk, który nosił jako szczęściarza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto rozpoznaje księgę na końcu?",
+      "answers": [
+        "Jego mama",
+        "Jego tata",
+        "Żaba ze strychu",
+        "Wielbłąd z pustyni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mama mówi, że to jej księga z dzieciństwa."
+    }
+  ]
+}

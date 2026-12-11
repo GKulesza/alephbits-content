@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jakiego języka Tobiasz nie zna?",
+      "answers": [
+        "Polskiego",
+        "Indyczego",
+        "Gęsiego",
+        "Kurzego"
+      ],
+      "correctIndex": 0,
+      "explanation": "Po polsku Tobiasz nie umie ani słowa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie mieszka Tobiasz?",
+      "answers": [
+        "W starym młynie",
+        "Na wyspie Keksowej",
+        "Na piątym piętrze przy ulicy Bema",
+        "Pod starym dębem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mieszka na ulicy Bema, na piątym piętrze, bez windy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto daje mu kredę?",
+      "answers": [
+        "Gęś Bianka",
+        "Kura Apolonia",
+        "Kaczka Celestyna",
+        "Sprzedawca w sklepie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kura Apolonia daje mu białą kredę, żeby narysował kalosze."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Tobiasz kupuje kalosze?",
+      "answers": [
+        "Mówi po polsku",
+        "Śpiewa piosenkę",
+        "Pisze list do gęsi",
+        "Rysuje je kredą na kartce"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zamiast mówić, rysuje na kartce kalosze."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie kalosze dostaje?",
+      "answers": [
+        "Zielone w żółte kropki",
+        "Czerwone w białe paski",
+        "Niebieskie i gładkie",
+        "Złote z mosiężną klamrą"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kalosze były zielone, w żółte kropki."
+    }
+  ]
+}

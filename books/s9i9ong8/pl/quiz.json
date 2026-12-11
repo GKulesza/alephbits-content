@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak Tobiasz nazywa swoją piłkę?",
+      "answers": [
+        "Iskrą",
+        "Orłem",
+        "Słupkiem",
+        "Pestką"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nazywał piłkę Pestką, bo była mała i obdarta."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co pan Anastazy mówi po pierwszym kopnięciu?",
+      "answers": [
+        "Masz siłę, ale nie masz celności",
+        "Masz celność, ale nie masz siły",
+        "Jesteś już najlepszy w klubie",
+        "Nie wolno ci więcej kopać"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trener mówi, że Tobiasz ma siłę, ale nie ma celności."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy Pestka mówi?",
+      "answers": [
+        "Tylko na boisku",
+        "Tylko w sobotę",
+        "Tylko nocą",
+        "Tylko podczas meczu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pestka mówi tylko nocą, a w dzień milczy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się klub, do którego idzie Tobiasz?",
+      "answers": [
+        "Orzeł",
+        "Iskra",
+        "Srebrne Stawy",
+        "Pestka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pan Anastazy mówi o małym klubie, który nazywa się Iskra."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki jest wynik meczu Iskry z Orłem?",
+      "answers": [
+        "Iskra przegrywa dwa do jednego",
+        "Iskra wygrywa dwa do zera",
+        "Mecz kończy się remisem",
+        "Orzeł przegrywa trzy do zera"
+      ],
+      "correctIndex": 0,
+      "explanation": "Iskra przegrała dwa do jednego, ale Tobiasz strzelił gola."
+    }
+  ]
+}

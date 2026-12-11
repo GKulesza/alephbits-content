@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Tobiasz w tej opowieści?",
+      "answers": [
+        "Indykiem z kamienicy",
+        "Chłopcem z piłką",
+        "Kapitanem piratów",
+        "Małym jeżem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pod starym dębem mieszka mały jeż o imieniu Tobiasz."
+    },
+    {
+      "type": "single_choice",
+      "question": "Od kogo dostał latarenkę?",
+      "answers": [
+        "Od dziadka Barnaby",
+        "Od sowy Melanii",
+        "Od żabki Apolonii",
+        "Od świetlika Klemensa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Latarenkę dostał od dziadka Barnaby."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto patrzy na niego z gałęzi w lesie?",
+      "answers": [
+        "Żabka Apolonia",
+        "Świetlik Klemens",
+        "Sowa Melania",
+        "Wiewiórka Orzeszek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Z gałęzi odzywa się sowa, która nazywa się Melania."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co świeci przy strumyku zamiast latarenki?",
+      "answers": [
+        "Księżyc w kałuży",
+        "Trzy świetliki",
+        "Złoty okruch",
+        "Ognisko piratów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nad wodą latały trzy świetliki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym Tobiasz ładuje latarenkę?",
+      "answers": [
+        "Ogniem z ogniska",
+        "Światłem świetlików",
+        "Wodą ze strumyka",
+        "Odbitym światłem księżyca"
+      ],
+      "correctIndex": 3,
+      "explanation": "Podnosi lusterko do księżyca i latarenka rozbłyska."
+    }
+  ]
+}

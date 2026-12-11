@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Karmelek?",
+      "answers": [
+        "Papugą Papryczką",
+        "Kotem w zielonych butach",
+        "Myszką Wanilią",
+        "Wiewiórką Orzeszkiem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Karmelek to kot w zielonych butach i czapce z piórkiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się kapitan piratów?",
+      "answers": [
+        "Kapitan Cynamon",
+        "Kapitan Grzmot",
+        "Kapitan Okruch",
+        "Kapitan Barnaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kapitan nazywał się Kapitan Cynamon."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto pomaga Karmelkowi szukać w młynie?",
+      "answers": [
+        "Papuga Papryczka",
+        "Mysz Wanilia",
+        "Pani Apolonia",
+        "Wiewiórka Orzeszek"
+      ],
+      "correctIndex": 3,
+      "explanation": "W starym młynie pracuje jego przyjaciółka, wiewiórka Orzeszek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dokąd Karmelek płynie z okruchem?",
+      "answers": [
+        "Do Lipowej Polany",
+        "Do Szarych Kamieni",
+        "Na Wyspę Keksową",
+        "Na piąte piętro"
+      ],
+      "correctIndex": 2,
+      "explanation": "Płynie w stronę Wyspy Keksowej, gdzie piraci mają obóz."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co pojawia się na banderze po ugodzie?",
+      "answers": [
+        "Rogalik i widelec",
+        "Garnek",
+        "Czaszka i piszczele",
+        "Złoty okruch"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zamiast rogalika i widelca na banderze pojawia się garnek."
+    }
+  ]
+}

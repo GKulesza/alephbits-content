@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat mają Aniela i Bianka?",
+      "answers": [
+        "Po sześć lat",
+        "Po osiem lat",
+        "Po dziesięć lat",
+        "Po dwanaście lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aniela i Bianka miały po osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim są na karaoke tego dnia?",
+      "answers": [
+        "Ostatnim chórem wieczoru",
+        "Solistkami z miasta",
+        "Prowadzącymi scenę",
+        "Pierwszym duetem dnia"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pani mówi, że będą pierwszym duetem dzisiejszego dnia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się chmura burzowa?",
+      "answers": [
+        "Aurelia",
+        "Iskra",
+        "Melania",
+        "Grzmot"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chmura burzowa nazywała się Grzmot."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim jest pani Aurelia?",
+      "answers": [
+        "Kapitanem statku",
+        "Piekarzem z miasteczka",
+        "Nauczycielką śpiewu",
+        "Weterynarzem z kliniki"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aurelia jest nauczycielką śpiewu z miasta."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Aniela wiesza w pokoju po burzy?",
+      "answers": [
+        "Kolorowy balon z plaży",
+        "Złoty medalik",
+        "Niebieskie piórko",
+        "Mapę jeziora"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wiesza kolorowy balon, który przetrwał burzę na plaży."
+    }
+  ]
+}

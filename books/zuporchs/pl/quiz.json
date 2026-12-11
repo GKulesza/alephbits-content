@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się biuro Lusi?",
+      "answers": [
+        "Biuro pod Starym Dębem",
+        "Piekarnia pani Anastazji",
+        "Biuro Detektywistyczne pod Liściem",
+        "Skarbiec Cieni"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lusia prowadzi Biuro Detektywistyczne pod Liściem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto jest asystentem Lusi?",
+      "answers": [
+        "Kot Bonifacy",
+        "Ślimak Bartłomiej",
+        "Wiewiórka Celestyna",
+        "Ptak Modraszek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Asystentem Lusi jest ślimak Bartłomiej."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Bartłomiej znajduje przy zniszczonym szyldzie?",
+      "answers": [
+        "Rudy wąs kota",
+        "Okruszek chleba",
+        "Złoty gwóźdź",
+        "Małe niebieskie piórko"
+      ],
+      "correctIndex": 3,
+      "explanation": "Przy szyldzie leży małe niebieskie piórko."
+    },
+    {
+      "type": "single_choice",
+      "question": "Po co Modraszek brał drewno z szyldów?",
+      "answers": [
+        "Na gniazdo dla piskląt",
+        "Na nowy szyld piekarni",
+        "Na biurko Lusi",
+        "Na karmnik dla kota"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jego gniazdo się rozpadło, a w środku są pisklęta."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile piskląt siedzi w gnieździe Modraszka?",
+      "answers": [
+        "Jedno pisklę",
+        "Trzy pisklaki",
+        "Pięć piskląt",
+        "Siedem piskląt"
+      ],
+      "correctIndex": 1,
+      "explanation": "W gnieździe siedzą trzy małe pisklaki."
+    }
+  ]
+}

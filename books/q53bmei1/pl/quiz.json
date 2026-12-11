@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Nikodem?",
+      "answers": [
+        "Osiem lat",
+        "Dziesięć lat",
+        "Jedenaście lat",
+        "Dwanaście lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nikodem miał dziesięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Nikodem nazywa swoje terraria?",
+      "answers": [
+        "Skarbiec Cieni",
+        "Komnata za kotarą",
+        "Biuro pod Liściem",
+        "Klinika pod Dębem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trzy terraria nazywa Skarbcem Cieni."
+    },
+    {
+      "type": "single_choice",
+      "question": "Które zwierzę wychodzi i straszy mamę?",
+      "answers": [
+        "Wąż Leon",
+        "Ćma spod lampy",
+        "Pająk Puszek",
+        "Kot Hipolit"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nikodem woła, że to tylko Puszek i że nic nie zrobi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Nikodem przyznaje, że trzyma w pokoju?",
+      "answers": [
+        "Jednego chomika",
+        "Pięć rybek",
+        "Tylko sowę",
+        "Trzy pająki i węża"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że ma ich trzy i węża."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię wąż?",
+      "answers": [
+        "Leon",
+        "Puszek",
+        "Anastazy",
+        "Kłębuszek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wąż ma na imię Leon."
+    }
+  ]
+}

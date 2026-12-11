@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Iga?",
+      "answers": [
+        "Osiem lat",
+        "Dziewięć lat",
+        "Jedenaście lat",
+        "Czternaście lat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Iga miała jedenaście lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko, z którego Iga się wyprowadza?",
+      "answers": [
+        "Szare Kamienie",
+        "Srebrne Stawy",
+        "Miodowa Polana",
+        "Zielone Wzgórza"
+      ],
+      "correctIndex": 0,
+      "explanation": "Iga mieszkała w miasteczku o nazwie Szare Kamienie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego kot Hipolit jest gruby?",
+      "answers": [
+        "Bo za mało śpi",
+        "Bo pani go przekarmia",
+        "Bo złamał łapkę",
+        "Bo nie chce pić wody"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tata mówi, że Hipolit jest gruby, bo pani go przekarmia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię pies Liliany?",
+      "answers": [
+        "Hipolit",
+        "Pestka",
+        "Leon",
+        "Kropka"
+      ],
+      "correctIndex": 3,
+      "explanation": "Liliana ma psa o imieniu Kropka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile kociaków przynosi Celestyna?",
+      "answers": [
+        "Trzy kociaki",
+        "Jednego kota",
+        "Dwa króliki",
+        "Pięć chomików"
+      ],
+      "correctIndex": 0,
+      "explanation": "W pudełku były trzy małe kociaki."
+    }
+  ]
+}

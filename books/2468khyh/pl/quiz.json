@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Nela?",
+      "answers": [
+        "Sześć lat",
+        "Osiem lat",
+        "Dziesięć lat",
+        "Jedenaście lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nela miała osiem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "U kogo Nela zostaje na kilka dni?",
+      "answers": [
+        "U pani Honoraty",
+        "U mamy w mieście",
+        "U trenera Anastazego",
+        "U dziadka Anastazego"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rodzice wyjeżdżają, a Nela zostaje u dziadka Anastazego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Nela znajduje na strychu pod kocem?",
+      "answers": [
+        "Złote jajo",
+        "Niebieskie piórko",
+        "Srebrny suwak",
+        "Wiklinowy kosz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pod starym kocem leżało złote jajo."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo Nela spotyka w klatce w lesie?",
+      "answers": [
+        "Jeża Ignacego",
+        "Indyka Tobiasza",
+        "Słowika",
+        "Pająka Puszka"
+      ],
+      "correctIndex": 2,
+      "explanation": "W krzakach stoi klatka, a w klatce siedzi słowik."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Nela robi z jajem na końcu?",
+      "answers": [
+        "Rozbija je i znajduje iskierkę",
+        "Zanosi je na konkurs",
+        "Chowa je pod kocem",
+        "Oddaje je słowikowi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pcha jajo, jajo spada i rozbija się, a w środku jest iskierka."
+    }
+  ]
+}

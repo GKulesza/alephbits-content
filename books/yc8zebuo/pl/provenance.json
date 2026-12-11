@@ -1,0 +1,24 @@
+{
+  "packId": "yc8zebuo:pl",
+  "bookId": "yc8zebuo",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-11",
+  "lastReviewedAt": "2026-12-11",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/22 CollectionTwentyTwo.md. Inspiration date 2025-07-10."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "YnhSYmISPeY"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Two import — Polish only."
+}

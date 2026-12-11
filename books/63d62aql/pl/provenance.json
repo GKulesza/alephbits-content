@@ -1,0 +1,24 @@
+{
+  "packId": "63d62aql:pl",
+  "bookId": "63d62aql",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-11",
+  "lastReviewedAt": "2026-12-11",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/22 CollectionTwentyTwo.md. Inspiration date 2025-08-09."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "K7tetHUn2cg"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Two import — Polish only."
+}
