@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat kończy Runa?",
+      "answers": [
+        "Siedem",
+        "Osiem",
+        "Sześć",
+        "Pięć"
+      ],
+      "correctIndex": 0,
+      "explanation": "Runa kończy siedem lat i na stole stoi siedem świeczek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego robi bębenek?",
+      "answers": [
+        "Z pokrywki i ryżu",
+        "Z puszki po kakao i fasoli",
+        "Z czajnika",
+        "Z dwóch łyżek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bierze puszkę po kakao, naciąga papier i wsypuje suchą fasolę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto dostaje bębenek?",
+      "answers": [
+        "Pola",
+        "Babcia",
+        "Borys",
+        "Wujek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Runa mówi bratu, że on dostanie bębenek z fasoli."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Runa mówi, gdy ktoś zagra inaczej przy drugim koncercie?",
+      "answers": [
+        "Że to będzie pomyłka",
+        "Że koncert się kończy",
+        "Że trzeba zacząć od nowa",
+        "Że posłuchają, jak to brzmi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na pytanie taty odpowiada, że posłuchają, jak brzmi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówi o kocie, który trąca bębenek?",
+      "answers": [
+        "Że chyba ma solówkę",
+        "Że ma zejść z podłogi",
+        "Że zepsuł membranę",
+        "Że to pomyłka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przesuwa bębenek bliżej kota i mówi, że chyba ma solówkę."
+    }
+  ]
+}

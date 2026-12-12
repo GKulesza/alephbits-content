@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jakie imię dostaje papierowy żuk?",
+      "answers": [
+        "Pan Wiraż",
+        "Pan Chrup",
+        "Kłap",
+        "Borys"
+      ],
+      "correctIndex": 1,
+      "explanation": "Klementyna nadaje mu imię Pan Chrup."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie jest pierwsze zdanie dyktanda?",
+      "answers": [
+        "Morze jutro pójdziemy na spacer",
+        "Jutro poćwiczę słowo rzeka",
+        "Może jutro po deszczu pójdziemy nad rzekę",
+        "Chrząszcz ma za dużo nóg"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pani czyta zdanie o tym, że może jutro pójdą nad rzekę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie słowo pani poprawia na czerwono?",
+      "answers": [
+        "Morze na może",
+        "Chmurę na wczoraj",
+        "Żółty na może",
+        "Żekę na rzekę"
+      ],
+      "correctIndex": 3,
+      "explanation": "Żekę zostaje poprawione na rzekę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Klementyna pisze na karteczce do klasowej kolekcji?",
+      "answers": [
+        "RZEKA",
+        "MORZE",
+        "MOŻE",
+        "CHRZĄSZCZ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pisze starannie: RZEKA."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co zapisuje pod ostatnim zdaniem wieczorem?",
+      "answers": [
+        "Trudno, będziesz chodził po swojemu",
+        "Jutro poćwiczę słowo rzeka",
+        "To słowo ma za dużo nóg",
+        "Dobrze, że sprawdziłaś"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pisze, że jutro poćwiczy słowo rzeka, i niczego nie skreśla."
+    }
+  ]
+}

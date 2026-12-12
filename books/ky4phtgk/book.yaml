@@ -1,0 +1,7 @@
+book_id: "ky4phtgk"
+created: "2026-12-12"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_zegar_z_jednego_patyka"
+legacy_slug: "zegar-z-jednego-patyka"

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co spada Dagnie ze stołka?",
+      "answers": [
+        "Łódka w kształcie ryby",
+        "Kompas",
+        "Kluczyk Bereniki",
+        "Zielony dzwonek"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zielone szkło pęka na dwie nierówne części."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto opowiada o prababci i dzwonku?",
+      "answers": [
+        "Szklarz",
+        "Berenika",
+        "Dagna",
+        "Rybak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Berenika przekazuje dzwonek i opowiada historię prababci."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki sygnał ustalają dzieci we mgle?",
+      "answers": [
+        "Jedno uderzenie",
+        "Dwa uderzenia",
+        "Trzy uderzenia",
+        "Pięć uderzeń"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trzy uderzenia w garnek albo kubki oznaczają rozpoczęcie poszukiwań."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do kogo Dagna zanosi potłuczone szkło?",
+      "answers": [
+        "Do latarnika",
+        "Do kapitana",
+        "Do szklarza",
+        "Do prababci"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że zaniosła szkło do szklarza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaką linię ma dzwonek po naprawie?",
+      "answers": [
+        "Złotą jak żagiel",
+        "Srebrną jak błyskawica",
+        "Zieloną jak trzcina",
+        "Czarną jak hak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Szkło przecina cienka, srebrna linia jak błyskawica."
+    }
+  ]
+}

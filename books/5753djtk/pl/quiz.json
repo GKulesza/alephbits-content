@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się przedszkole Jagny?",
+      "answers": [
+        "Pod Kasztanem",
+        "Pod Srebrnym Dębem",
+        "W Rozlewisku",
+        "Na plaży"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poranek zaczyna się w przedszkolu Pod Kasztanem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto pierwszy mówi, że to nie farba?",
+      "answers": [
+        "Jagna",
+        "Pani opiekunka",
+        "Sikorka",
+        "Iwo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Iwo zauważa, że po dotknięciu szyba jest mokra."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie pojawiają się kropelki w doświadczeniu?",
+      "answers": [
+        "W środku ciepłego słoika",
+        "Na zewnątrz zimnego słoika",
+        "Na papierowym ręczniku w środku",
+        "Na karmniku"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kropelki zbierają się na zewnętrznej powierzchni zimnego słoika."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co dzieje się z ciepłym słoikiem?",
+      "answers": [
+        "Pozostaje suchy",
+        "Pęka",
+        "Zamarza",
+        "Robi się mleczny"
+      ],
+      "correctIndex": 0,
+      "explanation": "Słoik, który stał w ciepłej sali, pozostał suchy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co, według pani, jest w powietrzu?",
+      "answers": [
+        "Para wodna",
+        "Farba",
+        "Śnieg",
+        "Pył z jabłoni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że w powietrzu jest para wodna."
+    }
+  ]
+}

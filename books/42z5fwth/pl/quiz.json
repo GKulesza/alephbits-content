@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jakie święto zbliża się w warsztacie?",
+      "answers": [
+        "Święto Małych Żagli",
+        "Wielki Festyn Latawców",
+        "Święto Wiatru",
+        "Turniej bramek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zbliża się Święto Wiatru."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki kształt ma największy latawiec?",
+      "answers": [
+        "Ryby",
+        "Statku",
+        "Naleśnika",
+        "Wieloryba"
+      ],
+      "correctIndex": 3,
+      "explanation": "Największą atrakcją ma być ogromny latawiec w kształcie wieloryba."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co oznacza czerwony odcinek linki?",
+      "answers": [
+        "Że został już tylko krótki zapas",
+        "Że linka jest nowa",
+        "Że hamulec nie działa",
+        "Że wiatr ustał"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pani Wrzos mówi, że to znak ostrzegawczy przed końcem linki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto obserwuje wstążki i wiatr?",
+      "answers": [
+        "Tymian",
+        "Noemi",
+        "Mama",
+        "Pani Wrzos przy hamulcu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Noemi obserwuje wstążki i mówi, kiedy nadchodzi podmuch."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego pani Wrzos każe nie odcinać?",
+      "answers": [
+        "Ogonu wieloryba",
+        "Korby",
+        "Czerwonej nitki",
+        "Hamulca"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, żeby nie odcinał czerwonej nitki."
+    }
+  ]
+}

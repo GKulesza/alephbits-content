@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Tytus?",
+      "answers": [
+        "Trzy lata",
+        "Pięć lat",
+        "Osiem lat",
+        "Dziesięć lat"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tytus miał pięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Gaja szuka według swojej listy?",
+      "answers": [
+        "Czerwonego liścia, kasztana i szelestu",
+        "Żołędzia, szyszki i deszczu",
+        "Muszelki, piórka i kamyka",
+        "Biletu, mostu i fontanny"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że znajdą czerwony liść, kasztan i prawdziwy jesienny szelest."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakiego kota Gaja uprzedza, że kasztan nie jest dla niego?",
+      "answers": [
+        "Pętla",
+        "Karmela",
+        "Felka",
+        "Węgielka"
+      ],
+      "correctIndex": 2,
+      "explanation": "Przy stole siedzi Felek, rudy kot o białej brodzie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Tytus wyjmuje z kieszeni w altanie?",
+      "answers": [
+        "Czerwony liść",
+        "Mokrą szyszkę",
+        "Żołędzia z daszkiem",
+        "Brązową łódkę"
+      ],
+      "correctIndex": 3,
+      "explanation": "Z kieszeni wyjmuje brązową łódkę z liścia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Gaja postanawia o czerwonym liściu na gałęzi?",
+      "answers": [
+        "Zerwać go patykiem",
+        "Zostawić go na drzewie",
+        "Schować go do zeszytu",
+        "Oddać go Felkowi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, żeby został, bo ktoś inny też może chcieć go zobaczyć."
+    }
+  ]
+}

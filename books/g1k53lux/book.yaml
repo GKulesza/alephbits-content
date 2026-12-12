@@ -1,0 +1,7 @@
+book_id: "g1k53lux"
+created: "2026-12-12"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_mosiezny_naparstek"
+legacy_slug: "mosiezny-naparstek"

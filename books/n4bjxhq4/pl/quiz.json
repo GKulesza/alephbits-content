@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się walec, który wytyczył pierwszą drogę?",
+      "answers": [
+        "Łata",
+        "Pędnik",
+        "Gipsik",
+        "Pan Wiraż"
+      ],
+      "correctIndex": 3,
+      "explanation": "Założyciel drogi to walec drogowy zwany Panem Wirażem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co oznaczają trzy krótkie kreski na mapie?",
+      "answers": [
+        "Starą drogę Pana Wiraża",
+        "Późniejszy skrót",
+        "Warsztat",
+        "Mostek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trzy krótkie kreski oznaczają starą drogę Pana Wiraża."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile kilometrów ma trasa według Kreski?",
+      "answers": [
+        "Trzy",
+        "Niecałe dwadzieścia",
+        "Sto",
+        "Pięć"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kreska mówi, że niecałe dwadzieścia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis jest na słupku na Wzgórzu Wiraża?",
+      "answers": [
+        "Najkrótsza trasa",
+        "Szeroka droga",
+        "Pierwsza droga Zakrętowa",
+        "Meta"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na tablicy jest napis o pierwszej drodze Zakrętowa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Kreska robi z trzema nacięciami na białym słupku?",
+      "answers": [
+        "Zamalowuje je nowoczesnym znakiem",
+        "Zdejmuje tabliczkę",
+        "Maluje skrót",
+        "Odsłania je i odświeża białą farbę"
+      ],
+      "correctIndex": 3,
+      "explanation": "Oczyszcza tabliczkę z mchu i odświeża białą farbę, nie zamieniając znaku."
+    }
+  ]
+}

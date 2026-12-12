@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile kamyków Lila pakuje w niedzielę?",
+      "answers": [
+        "Jeden",
+        "Dwa",
+        "Trzy",
+        "Cztery"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wkłada do plecaka trzy kamyki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Który kamyk ginie w sali?",
+      "answers": [
+        "Biały i gładki",
+        "Szary z jasną kreską",
+        "Ten w kształcie ziemniaka",
+        "Żółty z opaski"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trzeci kamyk jest szary, z jasną kreską, i właśnie jego brakuje."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię pani w przedszkolu?",
+      "answers": [
+        "Daria",
+        "Berenika",
+        "Irena",
+        "Rozalia"
+      ],
+      "correctIndex": 2,
+      "explanation": "Do zabawy zaprasza pani Irena."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie Lila znajduje szary kamyk?",
+      "answers": [
+        "Pod szafką",
+        "W szatni",
+        "W wagoniku",
+        "W kieszeni mamy"
+      ],
+      "correctIndex": 0,
+      "explanation": "W szczelinie pod szafką błyska jasna kreska."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym wypycha kamyk spod szafki?",
+      "answers": [
+        "Linijką",
+        "Długim drewnianym klockiem",
+        "Patykiem z parku",
+        "Kredką"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pani Irena podaje jej długi, drewniany klocek."
+    }
+  ]
+}

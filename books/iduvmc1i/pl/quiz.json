@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak mieszkańcy nazywają las Loty?",
+      "answers": [
+        "Borowym Lasem",
+        "Lasem Szarym",
+        "Tęczowym Lasem",
+        "Doliną Trzech Wzgórz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mieszkańcy nazywają to miejsce Tęczowym Lasem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim jest Lota?",
+      "answers": [
+        "Borsukiem",
+        "Sójką",
+        "Jeżem",
+        "Wiewiórką o rudym ogonie"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lota jest młodą wiewiórką o rudym ogonie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do czego Lota porównuje kroplę na liściu?",
+      "answers": [
+        "Do małego okna",
+        "Do farby",
+        "Do mapy",
+        "Do tęczy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że kropla jest jak małe okno."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Lota odkrywa po deszczu?",
+      "answers": [
+        "Że kolory uciekły do innego lasu",
+        "Że kolory nie uciekły",
+        "Że farba z jagód zniknęła",
+        "Że chmura zabrała słońce na zawsze"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że kolory nie uciekły, tylko były przygaszone."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Lota dopisuje na mapie nad zachodnim wzgórzem?",
+      "answers": [
+        "Nazwę ścieżki",
+        "Złoty dąb",
+        "Nowy kolor",
+        "Czerwoną jagodę"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rysuje szarą chmurę i mówi, że dodaje nowy kolor do mapy."
+    }
+  ]
+}

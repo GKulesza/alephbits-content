@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co głosi wielki napis na plakacie?",
+      "answers": [
+        "Darmowe naleśniki",
+        "Larysa wie, jak zmienić naszą szkołę",
+        "Projekt Dagny",
+        "Głosowanie odwołane"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na plakacie jest napis, że Larysa wie, jak zmienić szkołę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Dagna mówi o plakacie?",
+      "answers": [
+        "Że od razu na niego zagłosuje",
+        "Że chce naleśników",
+        "Że plakat to nie plan",
+        "Że fontanna jest jej"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że plakat to nie plan."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak podpisano rysunek ogrodu na plakacie?",
+      "answers": [
+        "Projekt Dagny",
+        "Projekt Jaremy",
+        "Projekt komisji",
+        "Projekt Larysy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na środku rysunku jest napis: projekt Larysy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co komisja robi z głosowaniem tego dnia?",
+      "answers": [
+        "Zatrzymuje je do wyjaśnienia",
+        "Ogłasza zwycięstwo Larysy",
+        "Skreśla wszystkich kandydatów",
+        "Liczy głosy od razu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dyrektorka mówi, że zatrzymają głosowanie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co zapisują na odwrocie starego plakatu?",
+      "answers": [
+        "Nowe obietnice Larysy",
+        "Nazwiska osób, które pracowały przy ogrodzie",
+        "Cennik fontanny",
+        "Hasło kampanii"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na pustym rewersie zapisują nazwiska wszystkich, którzy pracowali przy ogrodzie."
+    }
+  ]
+}

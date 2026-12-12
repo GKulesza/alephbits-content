@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Roch?",
+      "answers": [
+        "Wilkiem, dawnym strażnikiem lasów",
+        "Księciem",
+        "Jelonkiem",
+        "Sarną"
+      ],
+      "correctIndex": 0,
+      "explanation": "W kamiennej wieży mieszka wilk o imieniu Roch."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Roch odmówił księciu Żegocie?",
+      "answers": [
+        "Zamknięcia przejścia do źródła",
+        "Noszenia medalionu",
+        "Rozpalenia ognia",
+        "Otwarcia lecznicy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Żegota kazał zamknąć leśne przejście do źródła, a Roch odmówił."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Roch zawiesza na szyi w drodze do zamku?",
+      "answers": [
+        "Miecz",
+        "Medalion z liściem",
+        "Zielony płaszcz",
+        "Koszyk ziół"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wyjmuje stary medalion z liściem, znak dawnych strażników."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Żegota każe zrobić z lecznicą?",
+      "answers": [
+        "Zamknąć ją",
+        "Otworzyć ją dla mieszkańców boru",
+        "Oddać ją wilkowi",
+        "Przenieść ją do wieży"
+      ],
+      "correctIndex": 1,
+      "explanation": "Każe sprawdzić zapasy i otworzyć lecznicę dla mieszkańców boru."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest napisane pod rysunkiem na belce?",
+      "answers": [
+        "Dla Rocha. Żebyś zawsze wracał",
+        "Nie moja sprawa",
+        "Jest wolna",
+        "Otworzyć drzwi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dziecięca łapka napisała: dla Rocha, żebyś zawsze wracał."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się dolina?",
+      "answers": [
+        "Zatoka Trzech Wiatrów",
+        "Tęczowy Las",
+        "Karuzelowo",
+        "Dolina Trzech Wzgórz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wszystkie drogi są w Dolinie Trzech Wzgórz."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto daje Weli kompas?",
+      "answers": [
+        "Deren",
+        "Młynarz",
+        "Gospodarz",
+        "Pani Mirt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deren wyjmuje kompas i mówi, że to dla niej."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego igła nie pokazuje?",
+      "answers": [
+        "Domu",
+        "Północy",
+        "Młyna",
+        "Kapliczki"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wela mówi, że kompas nie pokazuje północy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis jest na spodzie kompasu?",
+      "answers": [
+        "Zawsze na północ",
+        "Mapa całej doliny",
+        "Pomyśl, komu możesz się przydać",
+        "Nie przyjmuję obcych"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na spodzie jest napis: pomyśl, komu możesz się przydać."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Wela robi, gdy igła porusza się wieczorem?",
+      "answers": [
+        "Rysuje nową drogę do miasta",
+        "Pyta, co może za to dostać",
+        "Zostaje przy biurku",
+        "Pomaga sąsiadowi wnieść kosz z drewnem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Widzi sąsiada z ciężkim koszem i wychodzi mu pomóc."
+    }
+  ]
+}

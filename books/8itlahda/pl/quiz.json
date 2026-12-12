@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jaką książkę mama wyjmuje z półki?",
+      "answers": [
+        "Książkę w granatowej płóciennej okładce",
+        "Zeszyt z dźwiękami",
+        "Mapę zatoki",
+        "Notes Rozalii"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mama wyjmuje grubą książkę w granatowej, płóciennej okładce."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest na liście bez adresu?",
+      "answers": [
+        "Rysunek trzech fal",
+        "Czerwony sznurek",
+        "Numer telefonu",
+        "Nazwa młyna"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na liście jest mały rysunek trzech fal."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo Blanka zauważa w dolnym rogu?",
+      "answers": [
+        "Listonosza",
+        "Rybaka",
+        "Burego kota z białą plamką",
+        "Babcię w fotelu"
+      ],
+      "correctIndex": 2,
+      "explanation": "W prawym dolnym rogu siedzi mały, bury kot z białą plamką na piersi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czy kot jest wymieniony w tekście bajki?",
+      "answers": [
+        "Tak, na każdej stronie",
+        "Nie, ani razu",
+        "Tylko w tytule",
+        "Tylko w spisie treści"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mama sprawdza tekst i ani razu nie wspomniano o kocie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto pierwszy pokazał mamie tego kota?",
+      "answers": [
+        "Babcia",
+        "Listonosz",
+        "Blanka",
+        "Rybak"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mama mówi, że to babcia jej go pokazała."
+    }
+  ]
+}

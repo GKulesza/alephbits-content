@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie żółwie zakopują jaja?",
+      "answers": [
+        "Pod paprocią w borze",
+        "Przy przedszkolu",
+        "Na pomoście w Rozlewisku",
+        "Na końcu Zatoki Trzech Wiatrów"
+      ],
+      "correctIndex": 3,
+      "explanation": "Plaża leży na końcu Zatoki Trzech Wiatrów."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co stoi przy namiocie i ściąga żółwiki?",
+      "answers": [
+        "Zielony dzwonek",
+        "Latarnia na trójnogu",
+        "Ognisko",
+        "Księżyc w pełni"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rodzina ustawia wysoką latarnię na trójnogu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego opiekunka zabrania Rozalii?",
+      "answers": [
+        "Gasić latarnię",
+        "Rozmawiać z rodziną",
+        "Przenosić żółwików",
+        "Rysować w notesie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że nie mogą ich przenosić, bo muszą same dotrzeć do morza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto prosi tatę, żeby zgasił latarnię?",
+      "answers": [
+        "Opiekunka plaży",
+        "Chłopiec w czapce",
+        "Mama z herbatą",
+        "Rybak znad rzeki"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chłopiec w czapce mówi: tato, zgaś."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Rozalia zapisuje w notesie?",
+      "answers": [
+        "Że zaniosła maluchy do wody",
+        "Że latarnia została na plaży na zawsze",
+        "Że tej nocy nie przeniosła ani jednego żółwia",
+        "Że żółwie wykluły się rano"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pisze, że nie przeniosła ani jednego żółwia, tylko pomogła odsłonić drogę."
+    }
+  ]
+}

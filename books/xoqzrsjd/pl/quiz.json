@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jaką serię kart zbiera klasa?",
+      "answers": [
+        "Trzy gwiazdki",
+        "Numer zero",
+        "Mistrzowie Podwórka",
+        "Drużyna Miry"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wszyscy zbierają karty z serii Mistrzowie Podwórka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest na odwrocie ulubionej karty Efraima?",
+      "answers": [
+        "Trzy gwiazdki",
+        "Numer trzydzieści osiem",
+        "Zielone buty",
+        "Numer zero"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na odwrocie bramkarza w fioletowym stroju widnieje numer zero."
+    },
+    {
+      "type": "single_choice",
+      "question": "Od kogo Efraim dostał tę kartę?",
+      "answers": [
+        "Od taty",
+        "Od Bazylego",
+        "Od Miry",
+        "Z paczki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dostał ją od taty przy pierwszym albumie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto woła go na bramkę po lekcjach?",
+      "answers": [
+        "Bazyli",
+        "Mira",
+        "Trener",
+        "Tata"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mira woła, że brakuje im bramkarza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Bazyli oddaje na boisku?",
+      "answers": [
+        "Kartę zero",
+        "Segregator",
+        "Napastnika z trzema gwiazdkami",
+        "Album"
+      ],
+      "correctIndex": 2,
+      "explanation": "Oddaje napastnika i proponuje odwrócenie wymiany."
+    }
+  ]
+}

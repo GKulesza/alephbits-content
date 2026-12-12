@@ -1,0 +1,24 @@
+{
+  "packId": "5753djtk:pl",
+  "bookId": "5753djtk",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-12",
+  "lastReviewedAt": "2026-12-12",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/24 CollectionTwentyFour.md. Inspiration date 2026-10-01."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "thoxaO-CaxA"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Four import — Polish only."
+}

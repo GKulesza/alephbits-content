@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak lekarz nazywa otwór w sercu Seweryna?",
+      "answers": [
+        "Kolką",
+        "Szmerem w płucach",
+        "Zakrzepem",
+        "Ubytkiem międzyprzedsionkowym"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że w ścianie jest otwór nazywany ubytkiem międzyprzedsionkowym."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do czego Seweryn porównuje urządzenie zamykające otwór?",
+      "answers": [
+        "Do zapinki",
+        "Do guzika od piżamy",
+        "Do gwizdka",
+        "Do mapy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pyta, czy to jak zapinka, i lekarz potwierdza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak mała jest zapinka według Seweryna?",
+      "answers": [
+        "Większa od dłoni",
+        "Mniejsza od guzika przy piżamie",
+        "Jak stetoskop",
+        "Jak bieżnia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zapinka jest mniejsza od guzika przy jego piżamie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co trener mówi na pierwszym treningu po powrocie?",
+      "answers": [
+        "Że start jest za trzy okrążenia",
+        "Że trzeba pobić zeszłoroczny wynik",
+        "Że dzisiaj nie mierzą czasu",
+        "Że stoper jest gotowy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trener nie przynosi stopera i mówi, że dzisiaj nie mierzą czasu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Seweryn dopisuje na mapie przy stawie?",
+      "answers": [
+        "Najszybszą trasę",
+        "Czerwoną kreskę",
+        "Meta",
+        "Miejsce na odpoczynek"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zamiast nowej trasy rysuje ławkę i dopisuje: miejsce na odpoczynek."
+    }
+  ]
+}

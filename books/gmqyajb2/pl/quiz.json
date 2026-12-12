@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Malwina?",
+      "answers": [
+        "Osiem lat",
+        "Pięć lat",
+        "Sześć lat",
+        "Dziesięć lat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Malwina jest ośmioletnia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile lat mają Leon i Franek?",
+      "answers": [
+        "Po trzy lata",
+        "Po osiem lat",
+        "Po pięć lat",
+        "Leon pięć, Franek osiem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chłopcy mieli po pięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie lody dostaje Malwina?",
+      "answers": [
+        "Cytrynowe, o które prosiła",
+        "Truskawkowe",
+        "Waniliowe",
+        "Żadnych"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prosi o cytrynowe, a dostaje waniliowe."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do kogo podchodzi, gdy gubi rodzinę?",
+      "answers": [
+        "Do Darii w zielonej kamizelce",
+        "Do sprzedawcy lodów",
+        "Do chłopca w czapce",
+        "Do opiekunki plaży"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pracownica ma na plakietce imię Daria."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mama zakłada jej na nadgarstek?",
+      "answers": [
+        "Żółtą opaskę z numerem telefonu",
+        "Srebrny medalion",
+        "Papierową żabkę",
+        "Bilet na karuzelę"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przed wyjściem mama zakłada żółtą opaskę z numerem telefonu."
+    }
+  ]
+}

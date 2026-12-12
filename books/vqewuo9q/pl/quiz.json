@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jaki numer ma autobus Kai?",
+      "answers": [
+        "Numer trzy",
+        "Numer pięć",
+        "Numer siedem",
+        "Numer dziewięć"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na boku namalowany jest numer siedem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto jest pasażerem?",
+      "answers": [
+        "Królik twarzą do ściany",
+        "Ludzik z korka w czerwonej czapce",
+        "Miś bez biletu",
+        "Kotek z dolnego rogu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pasażerem jest mały ludzik z korka w czerwonej czapce."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego zrobiona jest fontanna?",
+      "answers": [
+        "Z niebieskiego kapsla",
+        "Z guzika",
+        "Z klocka",
+        "Z papierowej taśmy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fontanna jest niebieskim kapslem od butelki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Kaja pisze na bilecie?",
+      "answers": [
+        "Dobranoc",
+        "Jutro",
+        "Stop",
+        "Dom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na bilecie zapisuje jedno słowo: jutro."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie autobus spędza noc?",
+      "answers": [
+        "Na moście",
+        "W piekarni",
+        "W pudełku po kredkach",
+        "Pod łóżkiem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pudełko po kredkach staje się garażem nocnym."
+    }
+  ]
+}

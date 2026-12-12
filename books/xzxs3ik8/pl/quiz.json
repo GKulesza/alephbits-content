@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kto chce zostać kompozytorem?",
+      "answers": [
+        "Cezary",
+        "Tola",
+        "Bibliotekarka",
+        "Dziadek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cezary oznajmia, że kiedyś zostanie kompozytorem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego pozytywka nie gra całej melodii?",
+      "answers": [
+        "Nie ma uchwytu",
+        "Niektóre ząbki są uszkodzone",
+        "Szufladka jest pusta",
+        "Ktoś zabrał papier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bibliotekarka mówi, że niektóre ząbki są już uszkodzone."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Cezary przyznaje przed wystawą?",
+      "answers": [
+        "Że znalazł taśmę u dziadka",
+        "Że pamięta całą melodię",
+        "Że sam wymyślił końcówkę",
+        "Że pozytywka jest nowa"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że sam wymyślił końcówkę i przeprasza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile nut wylatuje z wieczka na rysunku Toli?",
+      "answers": [
+        "Trzy",
+        "Dwie",
+        "Siedem",
+        "Pięć"
+      ],
+      "correctIndex": 3,
+      "explanation": "Z otwartego wieczka wylatuje pięć nut."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Cezary podpisuje nową melodię w zeszycie?",
+      "answers": [
+        "Kompozycja własna",
+        "To naprawdę zagrała pozytywka",
+        "Wspomnienie prababci",
+        "Prawda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na górze strony pisze: kompozycja własna."
+    }
+  ]
+}

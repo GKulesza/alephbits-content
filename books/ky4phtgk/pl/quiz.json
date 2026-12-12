@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się festyn pod dębem?",
+      "answers": [
+        "Święto Małych Żagli",
+        "Wielki Festyn Latawców",
+        "Wesołe miasteczko",
+        "Festyn kasztanów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tego dnia odbywa się Wielki Festyn Latawców."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co porwał wiatr z tablicy?",
+      "answers": [
+        "Niebieski szalik",
+        "Żółty latawiec",
+        "Harmonogram",
+        "Notes Pika"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wiatr porywa kartkę z harmonogramem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Pik potrzebuje do pomiaru?",
+      "answers": [
+        "Zegarka z cyframi",
+        "Dzwonka",
+        "Kompasu",
+        "Jednego prostego patyka"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że potrzebuje jednego prostego patyka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy Pik zapisuje w notesie „Najkrótszy”?",
+      "answers": [
+        "Gdy cień jest najkrótszy",
+        "Gdy cień sięga dębu",
+        "Gdy wstążka opada",
+        "Gdy startuje statek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cień jest najkrótszy ze wszystkich i Pik zapisuje: najkrótszy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki latawiec Pik wypuszcza jako pierwszy próbny?",
+      "answers": [
+        "Czerwony statek",
+        "Latawiec w kształcie ryby",
+        "Naleśnik z ogonami",
+        "Żółty latawiec myszki"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bierze do ręki latawiec w kształcie ryby."
+    }
+  ]
+}

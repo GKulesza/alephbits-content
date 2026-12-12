@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się wyspa?",
+      "answers": [
+        "Błękitna Laguna",
+        "Zielony Cypel",
+        "Karuzelowo",
+        "Zakrętowo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Akcja dzieje się na wyspie Zielony Cypel."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim jest Nurt?",
+      "answers": [
+        "Rybakiem",
+        "Dyrektorem kurortu",
+        "Wydrą i detektywem",
+        "Lekarzem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na wyspę przypływa detektyw Nurt, który jest wydrą."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Suri zapisuje obok dat chorych?",
+      "answers": [
+        "Nazwy hoteli",
+        "Ceny ananasów",
+        "Godziny kliniki",
+        "Znaczki chmury albo słońca"
+      ],
+      "correctIndex": 3,
+      "explanation": "W notesie są daty, nazwiska i znaczki chmury albo słońca."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie ukrywa się odpowiedź według Suri?",
+      "answers": [
+        "W zwykłej rurce pod palmami",
+        "W fontannie z delfinem",
+        "W recepcji kliniki",
+        "W kapeluszu Nurta"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że odpowiedź ukrywała się w zwykłej rurce pod palmami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto przechodzi do publicznego punktu medycznego we wsi?",
+      "answers": [
+        "Ravel",
+        "Omi",
+        "Suri",
+        "Stary rybak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Słonica Omi przyjmuje pracę w publicznym punkcie medycznym."
+    }
+  ]
+}

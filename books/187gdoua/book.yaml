@@ -1,0 +1,7 @@
+book_id: "187gdoua"
+created: "2026-12-12"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_latarnia_na_trojnogu"
+legacy_slug: "latarnia-na-trojnogu"

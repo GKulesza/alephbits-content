@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile papierowych płatków przynosi Oda?",
+      "answers": [
+        "Pięć",
+        "Sześć",
+        "Siedem",
+        "Osiem"
+      ],
+      "correctIndex": 2,
+      "explanation": "W pudełku leży siedem papierowych płatków."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z kim Oda wycinała płatki?",
+      "answers": [
+        "Z Emilem",
+        "Z panią",
+        "Z siostrą",
+        "Z dziadkiem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wycinała je poprzedniego wieczoru razem z dziadkiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co porywa siódmy płatek z okna?",
+      "answers": [
+        "Podmuch od otwartych drzwi",
+        "Deszcz",
+        "Ptak",
+        "Emil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przez otwarte drzwi wpada gwałtowny podmuch i płatek wylatuje."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile płatków zostaje w pudełku po powrocie?",
+      "answers": [
+        "Siedem",
+        "Jeden",
+        "Żaden",
+        "Sześć"
+      ],
+      "correctIndex": 3,
+      "explanation": "W pudełku zostaje sześć, a siódmy leży osobno."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co dzieci dorabiają odnalezionemu płatkowi?",
+      "answers": [
+        "Nową gwiazdkę",
+        "Niebieskie skrzydło",
+        "Czerwoną nitkę",
+        "Drewniany dziób"
+      ],
+      "correctIndex": 1,
+      "explanation": "Z niebieskiego papieru wycinają skrzydło."
+    }
+  ]
+}

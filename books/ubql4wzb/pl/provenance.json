@@ -1,0 +1,24 @@
+{
+  "packId": "ubql4wzb:pl",
+  "bookId": "ubql4wzb",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-12",
+  "lastReviewedAt": "2026-12-12",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/24 CollectionTwentyFour.md. Inspiration date 2026-09-30."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "oP9wLVY7AOY"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Four import — Polish only."
+}

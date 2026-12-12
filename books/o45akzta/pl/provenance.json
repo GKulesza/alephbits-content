@@ -1,0 +1,24 @@
+{
+  "packId": "o45akzta:pl",
+  "bookId": "o45akzta",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-12",
+  "lastReviewedAt": "2026-12-12",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/25 CollectionTwentyFive.md. Inspiration date 2025-06-26."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "2zG72sfdAak"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Five import — Polish only."
+}

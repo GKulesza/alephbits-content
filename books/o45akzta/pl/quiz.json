@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko bliźniaków?",
+      "answers": [
+        "Zakrętowo",
+        "Nadstrumień",
+        "Karuzelowo",
+        "Zatoka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Klemens i Cyprian mieszkają w miasteczku Nadstrumień."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na ile razy Klemens godzi się na zamianę?",
+      "answers": [
+        "Na całe wakacje",
+        "Na jeden mecz",
+        "Na jeden raz",
+        "Na dwa tygodnie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że zgodzi się tylko jeden raz."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto prowadzi warsztaty w miejskiej pracowni?",
+      "answers": [
+        "Pani Malina",
+        "Trener",
+        "Dziadek",
+        "Pan Borys"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zajęcia prowadzi pan Borys."
+    },
+    {
+      "type": "single_choice",
+      "question": "W czym Klemens jedzie na warsztaty?",
+      "answers": [
+        "W czerwonej bluzie Cypriana",
+        "W piłkarskiej koszulce",
+        "W fartuchu",
+        "W kamizelce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zakłada czerwoną bluzę brata, żeby wyglądać jak Cyprian."
+    },
+    {
+      "type": "single_choice",
+      "question": "Pod czym każdy z braci robi swoją robotę na końcu?",
+      "answers": [
+        "Pod wspólnym nazwiskiem",
+        "Pod własnym imieniem",
+        "Pod numerem drużyny",
+        "Pod podpisem pana Borysa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Każdy robi swoje pod własnym imieniem."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Gaja rysuje na kartce przed wyjściem?",
+      "answers": [
+        "Mapę parku",
+        "Łódkę i kapitana",
+        "Deszcz na dachu",
+        "Trzy kratki: liść, kasztan i szelest"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na kartce są trzy kratki: czerwony liść, kasztan i szelest."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Gaja odpowiada, gdy Tytus pokazuje brązowy liść?",
+      "answers": [
+        "Że od razu go bierze",
+        "Że liść ma być czerwony, a nie fajny",
+        "Że to kapitan",
+        "Że deszcz już minął"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że liść ma być czerwony, a nie fajny."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Gaja nazywa liść, który płynie po kałuży?",
+      "answers": [
+        "Mostem",
+        "Czajnikiem",
+        "Łódką",
+        "Kasztanem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Woła, że to łódka, kiedy liść unosi się na wodzie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Tytus kładzie na czubku żołędzia?",
+      "answers": [
+        "Czerwoną kredkę",
+        "Kamyk",
+        "Piórko",
+        "Kawałeczek żółtego liścia"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na czubku żołędzia umieszcza kawałeczek żółtego liścia i mówi, że kapitan ma czapkę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Tytus słyszy z kuchni?",
+      "answers": [
+        "Czajnik, który śpiewa",
+        "Deszcz na dachu",
+        "Kroki taty",
+        "Szelest zeszytu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nadstawia ucha i mówi, że czajnik śpiewa."
+    }
+  ]
+}

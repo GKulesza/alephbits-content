@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię smok?",
+      "answers": [
+        "Teofil",
+        "Żegota",
+        "Pętel",
+        "Gwidon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Smok Teofil nie mieści się w żadnej bajce."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na co czekają ciasteczka?",
+      "answers": [
+        "Na lisa",
+        "Na herbatę",
+        "Na wilka",
+        "Na ostatnią stronę"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówią, że czekają na herbatę, a lis jest na diecie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego świnka chce od Teofila?",
+      "answers": [
+        "Żeby przestraszył wilka",
+        "Żeby przytrzymał deskę",
+        "Żeby zdmuchnął domek",
+        "Żeby znalazł guzik"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prosi, żeby przytrzymał deskę, która ucieka przy wbijaniu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wiatr porywa z pagórka?",
+      "answers": [
+        "Ostatnią stronę",
+        "Guzik myszki",
+        "Kominek świnki",
+        "Ciasteczko z rodzynkami"
+      ],
+      "correctIndex": 0,
+      "explanation": "Myszka krzyczy, że to ostatnia strona."
+    },
+    {
+      "type": "single_choice",
+      "question": "O kim Teofil zaczyna opowiadać wieczorem?",
+      "answers": [
+        "O myszce, która zgubiła guzik",
+        "O lisie na diecie",
+        "O rycerzu z księgi",
+        "O wilku pod belką"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zaczyna od myszki, która zgubiła guzik."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co jest nie tak z Apolonią rano?",
+      "answers": [
+        "Gubi misia",
+        "Nie może oddychać nosem",
+        "Spóźnia się na sobotę",
+        "Nie lubi cynamonu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Powietrze nie chce przejść przez nos."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co robią z tatą w soboty?",
+      "answers": [
+        "Kanapki",
+        "Zupę",
+        "Naleśniki",
+        "Pierogi"
+      ],
+      "correctIndex": 2,
+      "explanation": "W każdą sobotę robią naleśniki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki kształt miały mieć dzisiejsze naleśniki?",
+      "answers": [
+        "Serca",
+        "Ryby",
+        "Dinozaura",
+        "Księżyca"
+      ],
+      "correctIndex": 3,
+      "explanation": "Miały powstać dwa duże naleśniki w kształcie księżyca."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym są brązowe kropki na placu?",
+      "answers": [
+        "Jagodami",
+        "Cynamonem",
+        "Rodzynkami",
+        "Kawą"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tata mówi, że to cynamon dodany do ciasta."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Apolonia nazywa krzywy półksiężyc z patelni?",
+      "answers": [
+        "Kapciem",
+        "Kapitanem",
+        "Kometą taty",
+        "Księżycem po przeziębieniu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że to jest księżyc po przeziębieniu."
+    }
+  ]
+}

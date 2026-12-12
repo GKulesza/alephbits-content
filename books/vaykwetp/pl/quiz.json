@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się park?",
+      "answers": [
+        "Nadstrumień",
+        "Zakrętowo",
+        "Karuzelowo",
+        "Zielony Cypel"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wycieczka jedzie do parku Karuzelowo."
+    },
+    {
+      "type": "single_choice",
+      "question": "Którą atrakcję Oskar chce odwiedzić najpierw?",
+      "answers": [
+        "Pawilon akustyczny",
+        "Dom Luster",
+        "Diabelski młyn",
+        "Rykoszet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zaraz po wyjściu z autobusu woła: Rykoszet."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co dzieje się z dźwiękiem w drugiej sali?",
+      "answers": [
+        "Odbija się od wielu powierzchni",
+        "Znika w miękkich panelach",
+        "Wraca tylko raz",
+        "Zamienia się w ciepło od razu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pracownica mówi, że dźwięk może odbijać się od wielu powierzchni."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki komunikat pokazuje ekran w trzeciej sali, gdy echo jest słabe?",
+      "answers": [
+        "TRZY SALE",
+        "BRAK WYRAŹNEGO ECHA",
+        "HALO",
+        "KARUZELOWO"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ekran pokazuje komunikat BRAK WYRAŹNEGO ECHA."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Błażej rysuje na odwrocie biletu?",
+      "answers": [
+        "Tor kolejki",
+        "Mapę parku",
+        "Trzy małe fale",
+        "Żabę"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rysuje trzy małe fale: odbicie, kilka kierunków i zanikanie."
+    }
+  ]
+}

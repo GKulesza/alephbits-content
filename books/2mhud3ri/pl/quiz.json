@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co jest nie tak z błękitną miską?",
+      "answers": [
+        "Przecieka",
+        "Straciła połysk",
+        "Jest wyszczerbiona",
+        "Ma pęknięte ucho"
+      ],
+      "correctIndex": 3,
+      "explanation": "Miska ma pęknięte ucho, przez co nie można jej bezpiecznie podnosić."
+    },
+    {
+      "type": "single_choice",
+      "question": "Po kim babcia dostała miskę?",
+      "answers": [
+        "Po mamie, prababci Dobrosi",
+        "Po sąsiadce",
+        "Po tacie",
+        "Po ciotce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że to miska jej mamy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Który przedmiot Dobrosia odkłada, bo źle brzmi?",
+      "answers": [
+        "Drewnianą łyżkę",
+        "Kamyk",
+        "Naparstek",
+        "Gazetę"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kamyk wydaje tak nieprzyjemny odgłos, że od razu go odkłada."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na czym miska staje wieczorem?",
+      "answers": [
+        "Na najwyższej półce",
+        "Na parapecie",
+        "Na drewnianej podstawce",
+        "W spiżarni"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tata przynosi niewielką drewnianą podstawkę i babcia stawia na niej miskę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego nie będą w niej trzymać?",
+      "answers": [
+        "Łyżki",
+        "Wspomnień",
+        "Dźwięku",
+        "Jedzenia ani wody"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mama mówi, że nie będą w niej trzymać jedzenia ani wody."
+    }
+  ]
+}

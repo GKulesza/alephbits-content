@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Gwidon?",
+      "answers": [
+        "Małym jeżem",
+        "Dzięciołem",
+        "Żabą w kamizelce",
+        "Kretem z błotem"
+      ],
+      "correctIndex": 0,
+      "explanation": "W Borowym Lesie mieszka mały jeż o imieniu Gwidon."
+    },
+    {
+      "type": "single_choice",
+      "question": "W czym chce zebrać dźwięki?",
+      "answers": [
+        "W pustej łupince orzecha",
+        "W metalowym pudełku",
+        "W zielonym dzwonku",
+        "W notesie Pika"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pod bukiem znajduje pustą łupinkę orzecha laskowego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto odzywa się jako pierwszy?",
+      "answers": [
+        "Sowa",
+        "Wiewiórka",
+        "Dzięcioł",
+        "Żaba"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pierwszy odzywa się dzięcioł na sośnie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak przelatuje sowa nad paprociami?",
+      "answers": [
+        "Z głośnym pohukiwaniem",
+        "Bez żadnego dźwięku",
+        "Ze stukaniem dzioba",
+        "Z pluskiem wody"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sowa nie wydaje żadnego dźwięku."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Gwidon nazywa ciszę między dźwiękami?",
+      "answers": [
+        "Półnutką",
+        "Kołysanką",
+        "Bębnem kreta",
+        "Szelestem liścia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wymyśla, że to była półnutka, coś pomiędzy dźwiękiem a ciszą."
+    }
+  ]
+}

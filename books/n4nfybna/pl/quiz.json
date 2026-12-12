@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się łódka dziadka?",
+      "answers": [
+        "Pestka",
+        "Łódeczka taty",
+        "Kapitan",
+        "Trzcina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Łódka nazywa się Pestka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Po czym dziadek każe rozpoznać wyspę?",
+      "answers": [
+        "Po złocie i klejnotach",
+        "Po trzech trzcinach, kamieniu z dziurką i pniu jak widelec",
+        "Po żółtej czapce",
+        "Po przystani"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wyspę poznaje się po trzech trzcinach, białym kamieniu z dziurką i pniu jak widelec."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego trzy trzciny nie wystarczają, żeby rozpoznać?",
+      "answers": [
+        "Mapy",
+        "Kanapki",
+        "Wyspy",
+        "Kamizelki"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ludka mówi, że trzy trzciny to za mało, żeby rozpoznać wyspę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Ludka oddaje chłopcu w żółtej czapce?",
+      "answers": [
+        "Lupę",
+        "Mapę dziadka",
+        "Jabłko",
+        "Jego łódeczkę"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wyjmuje łódeczkę z torby i podaje ją chłopcu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co dopisuje w notesie przy rysunku wyspy?",
+      "answers": [
+        "Że znaleźli coś, czego ktoś bardzo szukał",
+        "Że złota nie było",
+        "Że Pestka przecieka",
+        "Że lupa zmokła"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dopisuje, że znaleźli coś, czego ktoś bardzo szukał."
+    }
+  ]
+}

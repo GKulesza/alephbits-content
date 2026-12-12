@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kto schodzi do warsztatu pod poduszką?",
+      "answers": [
+        "Zuzia",
+        "Mama Idalii",
+        "Idalia",
+        "Siostra kreta"
+      ],
+      "correctIndex": 2,
+      "explanation": "To Idalia znajduje nitkę w poszewce i schodzi po schodkach."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak przedstawia się kret w fartuchu?",
+      "answers": [
+        "Pętel",
+        "Felek",
+        "Tytus",
+        "Roch"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kret mówi, że jest Pętel i ceruje to, co się w nocy poplącze."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak kret nazywa tkaninę pod sufitem?",
+      "answers": [
+        "Kołdrą snów",
+        "Mapą zatoki",
+        "Zeszytem jesieni",
+        "Kołdrą myśli"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wyjaśnia, że to kołdra myśli, a każda myśl zostawia na niej nitkę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Pętel podaje Idalii do trudnych nitek?",
+      "answers": [
+        "Srebrny języczek",
+        "Mosiężny naparstek",
+        "Czerwoną czapkę",
+        "Zielony dzwonek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Z szuflady wyjmuje niewielki, mosiężny naparstek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Idalia mówi Zuzi na przerwie?",
+      "answers": [
+        "Że łódka była za mała",
+        "Że zapomniała wierszyka",
+        "Że łódka wcale nie była mokrą kanapką",
+        "Że mama się spóźni"
+      ],
+      "correctIndex": 2,
+      "explanation": "Przeprasza, że nazwała łódkę mokrą kanapką."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+book_id: "2lk4x67d"
+created: "2026-12-12"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_papierowy_zuk"
+legacy_slug: "papierowy-zuk"

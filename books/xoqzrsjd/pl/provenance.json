@@ -1,0 +1,24 @@
+{
+  "packId": "xoqzrsjd:pl",
+  "bookId": "xoqzrsjd",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-12",
+  "lastReviewedAt": "2026-12-12",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/25 CollectionTwentyFive.md. Inspiration date 2025-08-20."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "UnAmE2xy39k"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Five import — Polish only."
+}

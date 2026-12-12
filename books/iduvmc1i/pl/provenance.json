@@ -1,0 +1,24 @@
+{
+  "packId": "iduvmc1i:pl",
+  "bookId": "iduvmc1i",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-12",
+  "lastReviewedAt": "2026-12-12",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/25 CollectionTwentyFive.md. Inspiration date 2026-02-19."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "SN-5ywH7DEg"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Five import — Polish only."
+}

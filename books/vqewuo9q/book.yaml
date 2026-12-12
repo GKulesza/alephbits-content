@@ -1,0 +1,7 @@
+book_id: "vqewuo9q"
+created: "2026-12-12"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_autobus_numer_siedem"
+legacy_slug: "autobus-numer-siedem"

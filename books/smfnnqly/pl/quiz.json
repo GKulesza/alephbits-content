@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "W co owinięty jest Miko?",
+      "answers": [
+        "W fioletowy szal",
+        "W czerwoną bluzę",
+        "W płaszcz z łatami",
+        "W kapelusz detektywa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Miko siedzi na pniaku owinięty fioletowym szalem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię kot?",
+      "answers": [
+        "Felek",
+        "Kłap",
+        "Nurt",
+        "Borys"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obok wygrzewa się Kłap, szary kot o białej końcówce ogona."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co unieruchamia wskazówkę?",
+      "answers": [
+        "Złamana zębatka",
+        "Brak herbaty",
+        "Cienka nić",
+        "Mech"
+      ],
+      "correctIndex": 2,
+      "explanation": "Miko widzi cienką, niemal niewidoczną nić sięgającą wskazówki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wykluwa się z osłonki?",
+      "answers": [
+        "Motyle",
+        "Mrówki",
+        "Chrząszcze",
+        "Pajączki"
+      ],
+      "correctIndex": 3,
+      "explanation": "Z jasnej osłonki jajowej wyłania się maleńki pajączek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy zegar znów dzwoni w sobotę?",
+      "answers": [
+        "O dziesiątej",
+        "O ósmej",
+        "W południe",
+        "Wieczorem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zegar dzwoni o dziesiątej, jak przy sobotnim spotkaniu."
+    }
+  ]
+}

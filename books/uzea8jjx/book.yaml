@@ -1,0 +1,7 @@
+book_id: "uzea8jjx"
+created: "2026-12-12"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_nalesnik_w_ksztalcie_ksiezyca"
+legacy_slug: "nalesnik-w-ksztalcie-ksiezyca"

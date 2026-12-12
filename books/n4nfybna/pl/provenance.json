@@ -1,0 +1,24 @@
+{
+  "packId": "n4nfybna:pl",
+  "bookId": "n4nfybna",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-12",
+  "lastReviewedAt": "2026-12-12",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/25 CollectionTwentyFive.md. Inspiration date 2019-12-19."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "gRlPOVGSd5g"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Five import — Polish only."
+}
