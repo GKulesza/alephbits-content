@@ -1,0 +1,24 @@
+{
+  "packId": "8raavgee:pl",
+  "bookId": "8raavgee",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/26 CollectionTwentySix.md. Inspiration date 2026-09-04."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "_NgOBFuji-0"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Six import — Polish only."
+}

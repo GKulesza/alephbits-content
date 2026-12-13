@@ -1,0 +1,24 @@
+{
+  "packId": "23y90sy2:pl",
+  "bookId": "23y90sy2",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/26 CollectionTwentySix.md. Inspiration date 2026-02-15."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "Yf0NYvp-EYA"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Six import — Polish only."
+}

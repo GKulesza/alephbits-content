@@ -1,0 +1,7 @@
+book_id: "23y90sy2"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_gwizdek_z_jarzebinowego_drewna"
+legacy_slug: "gwizdek-z-jarzebinowego-drewna"

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się dolina bobrów?",
+      "answers": [
+        "Mchowe Wzgórza",
+        "Srebrne Stawy",
+        "Łoziny",
+        "Wierzbowe Rozlewisko"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rodzina mieszka w dolinie Wierzbowe Rozlewisko."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię mama?",
+      "answers": [
+        "Berta",
+        "Blanka",
+        "Ada",
+        "Fela"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mama ma na imię Berta."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego Augustyn chce zbudować tamę?",
+      "answers": [
+        "Z mułu i patyków",
+        "Z kamieni i gałęzi",
+        "Z liści łopianu",
+        "Z samego piasku"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że zbuduje z kamieni i gałęzi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Augustyn nazywa tamę Blanki?",
+      "answers": [
+        "Poduszką mamy",
+        "Skałą",
+        "Gniazdem",
+        "Mostem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że to nie tama, tylko gniazdo."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mama mówi o trzech tamach po wezbraniu?",
+      "answers": [
+        "Że woda je zabrała",
+        "Że liście trzeba wyrzucić",
+        "Że wygrał tylko Augustyn",
+        "Że razem trzymają"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dokańcza, że razem trzymają."
+    }
+  ]
+}

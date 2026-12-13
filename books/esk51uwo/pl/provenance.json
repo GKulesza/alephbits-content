@@ -1,0 +1,24 @@
+{
+  "packId": "esk51uwo:pl",
+  "bookId": "esk51uwo",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/26 CollectionTwentySix.md. Inspiration date 2019-10-19."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "GX0G1THnUDo"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Six import — Polish only."
+}

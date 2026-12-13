@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego Kaja nie uznaje na początku?",
+      "answers": [
+        "Słowa nie",
+        "Jabłek",
+        "Huśtawki",
+        "Ogrodnika"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ma jedną wielką wadę: nie uznaje słowa nie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówią zielone drzwi?",
+      "answers": [
+        "Że ogród jest zamknięty na zimę",
+        "Że nie wejdzie, dopóki nie powie swojego nie",
+        "Że ma zawołać Benedykta",
+        "Że lody się skończyły"
+      ],
+      "correctIndex": 1,
+      "explanation": "Drzwi mówią, że nie wejdzie, dopóki nie powie nie temu, co ją ogranicza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim jest Benedykt w tym ogrodzie?",
+      "answers": [
+        "Tygrysem",
+        "Misiem",
+        "Siwym ślimakiem ogrodnikiem",
+        "Bobrem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Siwy ślimak mówi, że nazywa się Benedykt i jest ogrodnikiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie nie otwiera drzwi na początku?",
+      "answers": [
+        "Nie jedz ciasta",
+        "Nie skacz po kanapie",
+        "Nie biegaj po schodach",
+        "Nie muszę mieć wszystkiego natychmiast"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kaja mówi to cicho i drzwi się uchylają."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Kaja ściska w kieszeni na końcu?",
+      "answers": [
+        "Srebrne nożyce",
+        "Biały kwiat",
+        "Łopatkę",
+        "Jabłko"
+      ],
+      "correctIndex": 0,
+      "explanation": "W kieszeni ściska srebrne nożyce."
+    }
+  ]
+}

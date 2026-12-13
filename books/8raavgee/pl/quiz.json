@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się asystent Maksyma?",
+      "answers": [
+        "Berenika",
+        "Sowa",
+        "Pytajnik",
+        "Rejestrator"
+      ],
+      "correctIndex": 2,
+      "explanation": "Asystent nazywa się po prostu Pytajnik."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się klasowa wystawa?",
+      "answers": [
+        "Pingwiny mają kolana",
+        "Tajemniczy gość po zmroku",
+        "Brama sowy",
+        "Nasze podwórko brzmi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wychowawczyni ogłasza wystawę Nasze podwórko brzmi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do czego Maksym porównuje dźwięk bramy?",
+      "answers": [
+        "Do sowy",
+        "Do tramwaju",
+        "Do deszczu w rynnie",
+        "Do piłki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Słyszy wiii, wiu, wiii i mówi: jak sowa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówi później, gdy wracają do bramy?",
+      "answers": [
+        "Że Pytajnik miał rację",
+        "Że to nie sowa",
+        "Że nagranie zniknęło",
+        "Że Berenika się myliła"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi cicho, że to nie sowa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co tata mówi, gdy deska półki piszczy?",
+      "answers": [
+        "Że zawias jest nowy",
+        "Że trzeba zapytać ekran",
+        "Że mają kolejną sowę",
+        "Że projekt jest gotowy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tata żartuje: mamy kolejną sowę?"
+    }
+  ]
+}

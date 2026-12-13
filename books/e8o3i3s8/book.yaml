@@ -1,0 +1,7 @@
+book_id: "e8o3i3s8"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_dzwonek_z_drugiej_strony_grani"
+legacy_slug: "dzwonek-z-drugiej-strony-grani"

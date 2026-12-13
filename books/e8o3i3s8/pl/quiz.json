@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Pod jaką górą leży miasteczko Feli?",
+      "answers": [
+        "Pod bukiem Mietki",
+        "Pod skalną granią bez nazwy",
+        "Pod Mchowym Wzgórzem",
+        "Pod Górą Trzech Świstów"
+      ],
+      "correctIndex": 3,
+      "explanation": "Opowieść krąży w miasteczku pod Górą Trzech Świstów."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Fela gubi ze plecaka?",
+      "answers": [
+        "Mosiężny dzwonek od dziadka",
+        "Czerwoną wstążkę",
+        "Rękawiczkę",
+        "Klucz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Szczególnie ceni mały mosiężny dzwonek od dziadka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis maluje na skrzynce?",
+      "answers": [
+        "Dzwonek dziadka",
+        "ZNALEZIONE NA GÓRZE",
+        "Nie uciekaj",
+        "Skrzynka Kłęba"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na desce maluje duży napis: znalezione na górze."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co daje Kłębowi na znak, że ktoś był przy skrzynce?",
+      "answers": [
+        "Rękawiczkę",
+        "Drugi dzwonek",
+        "Czerwoną wstążkę",
+        "Szalik w paski"
+      ],
+      "correctIndex": 2,
+      "explanation": "Z kieszeni wyciąga mały kawałek czerwonej wstążki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Za co Kłęb dziękuje Feli?",
+      "answers": [
+        "Za kominek",
+        "Za naprawę zawiasów",
+        "Za sanie dziadka",
+        "Za to, że nie uciekła"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dziękuje, że nie uciekła."
+    }
+  ]
+}

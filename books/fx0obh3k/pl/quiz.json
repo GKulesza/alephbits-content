@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię pies Wojmira?",
+      "answers": [
+        "Szymon",
+        "Pędrak",
+        "Łozina",
+        "Ryba"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ma psa o imieniu Pędrak, który zasypia w nieodpowiednim momencie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dokąd ich proszą?",
+      "answers": [
+        "Do kina",
+        "Na Wyspę Trzech Wierzb od razu",
+        "Do osady Łoziny",
+        "Za granią"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dostaje wiadomość z osady Łoziny."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki kompas ma w torbie?",
+      "answers": [
+        "Z rysunkiem ryby",
+        "Bez igły",
+        "Złoty",
+        "Z pękniętym szkiełkiem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ma kompas z pękniętym szkiełkiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa wyspę na nowej mapie?",
+      "answers": [
+        "Wyspa Trzech Wierzb",
+        "Wyspa, której nie było",
+        "Łoziny",
+        "Psi nos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na środku mapy jest Wyspa Trzech Wierzb."
+    },
+    {
+      "type": "single_choice",
+      "question": "Za czym idą przy osuwisku?",
+      "answers": [
+        "Za kompasem na zachód",
+        "Za nosem Pędraka",
+        "Za starą mapą",
+        "Za liną Szymona"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wojmir mówi, że tym razem pójdą za jego nosem."
+    }
+  ]
+}

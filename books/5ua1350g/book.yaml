@@ -1,0 +1,7 @@
+book_id: "5ua1350g"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_kamienna_zapora"
+legacy_slug: "kamienna-zapora"

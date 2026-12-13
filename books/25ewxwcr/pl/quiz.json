@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie Roksana spędza wolne chwile?",
+      "answers": [
+        "Na basenie Delfin",
+        "Nad rzeką",
+        "W lesie",
+        "U pani Honoraty od rana"
+      ],
+      "correctIndex": 0,
+      "explanation": "Każdą wolną chwilę spędza na basenie Delfin."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak mama nazywa kamyczki na dłoni?",
+      "answers": [
+        "Odciskiem od deski",
+        "Kurzajkami",
+        "Pieprzykami",
+        "Piaskiem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że to nie kamyczki, tylko kurzajki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do kogo idą następnego dnia?",
+      "answers": [
+        "Do trenera",
+        "Do Blanki",
+        "Do pani Honoraty",
+        "Do wirusa"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mama mówi, że odwiedzą panią Honoratę, pielęgniarkę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówi chłopiec w przebieralni?",
+      "answers": [
+        "Wracamy do wody",
+        "Noś klapki",
+        "Każdy ma brzydkie palce",
+        "Fuj, co ty masz na ręce"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi głośno, że ma jakieś gule."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Roksana krzyczy z pastą na brodzie?",
+      "answers": [
+        "Że kamyczek tonie",
+        "Że rycerze przegrali",
+        "Że Blanka ma znamię",
+        "Że mikstura się skończyła"
+      ],
+      "correctIndex": 0,
+      "explanation": "Woła, że jej kamyczek tonie."
+    }
+  ]
+}

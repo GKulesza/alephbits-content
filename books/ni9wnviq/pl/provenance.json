@@ -1,0 +1,24 @@
+{
+  "packId": "ni9wnviq:pl",
+  "bookId": "ni9wnviq",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/26 CollectionTwentySix.md. Inspiration date 2025-12-12."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "Ud2C1GN_Mc8"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Six import — Polish only."
+}

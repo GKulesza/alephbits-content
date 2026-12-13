@@ -1,0 +1,7 @@
+book_id: "esk51uwo"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_kamyk_pachnacy_domem"
+legacy_slug: "kamyk-pachnacy-domem"

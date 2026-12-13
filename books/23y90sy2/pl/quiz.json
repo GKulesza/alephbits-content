@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Z czego babcia robi gwizdek?",
+      "answers": [
+        "Z gałązki jarzębiny",
+        "Z dębu",
+        "Z metalu",
+        "Z trzciny"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wystrugała go z gałązki jarzębiny."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki sygnał Sonia ma gwizdać?",
+      "answers": [
+        "Jedno długie",
+        "Trzy krótkie gwizdnięcia",
+        "Dwa tony naraz bez przerwy",
+        "Pięć krótkich"
+      ],
+      "correctIndex": 1,
+      "explanation": "Babcia mówi: trzy krótkie gwizdnięcia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dokąd wilk mówi, że zna drogę?",
+      "answers": [
+        "Na polanę bez znaków",
+        "Do szkoły",
+        "Do domku z niebieskimi okiennicami",
+        "Do leśniczówki na grani"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że pewnie idzie do domku z niebieskimi okiennicami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Sonia odpowiada na propozycję skrótu?",
+      "answers": [
+        "Że wilk może iść pierwszy",
+        "Że pójdzie przez młodnik",
+        "Że odda koszyk",
+        "Że nie potrzebuje skrótu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że nie potrzebuje skrótu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na czym według babci polega odwaga?",
+      "answers": [
+        "Na tym, że potrafi się zatrzymać i poprosić o pomoc",
+        "Na tym, że nigdy się nie boi",
+        "Na pójściu skrótem",
+        "Na niesieniu zupy samej przez las"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że odwaga nie polega na tym, że człowiek nigdy się nie boi."
+    }
+  ]
+}

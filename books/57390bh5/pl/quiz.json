@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie pracował dziadek Róży?",
+      "answers": [
+        "W szkole",
+        "W teatrze",
+        "W bibliotece",
+        "W kinie Jutrzenka"
+      ],
+      "correctIndex": 3,
+      "explanation": "Przez wiele lat pracował w małym kinie Jutrzenka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim był w tym kinie?",
+      "answers": [
+        "Kinooperatorem",
+        "Aktorem",
+        "Scenarzystą",
+        "Bileterem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Był kinooperatorem i pilnował projektora."
+    },
+    {
+      "type": "single_choice",
+      "question": "Za kogo bierze Różę przy projektorze?",
+      "answers": [
+        "Za wnuczkę od razu",
+        "Za panią z obsługi",
+        "Za mamę",
+        "Za lekarkę"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pyta, czy to pani z obsługi, i prosi sprawdzić taśmę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co trzyma w ręku zamiast filmu?",
+      "answers": [
+        "Zeszyt Róży",
+        "Kartonowego ptaka od początku",
+        "Pustą szpulę",
+        "Okulary"
+      ],
+      "correctIndex": 2,
+      "explanation": "W ręku trzyma pustą szpulę."
+    },
+    {
+      "type": "single_choice",
+      "question": "O jaki film prosi na koniec?",
+      "answers": [
+        "O kałużę",
+        "O western",
+        "O komedię",
+        "O coś z morzem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Prosi, żeby następnym razem przygotować coś z morzem."
+    }
+  ]
+}

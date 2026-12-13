@@ -1,0 +1,24 @@
+{
+  "packId": "8pmgevx3:pl",
+  "bookId": "8pmgevx3",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/26 CollectionTwentySix.md. Inspiration date 2025-07-22."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "UlR7QPe0TFQ"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Six import — Polish only."
+}

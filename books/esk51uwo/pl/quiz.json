@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego Liwia nigdy nie robiła?",
+      "answers": [
+        "Nie miała koca",
+        "Nie spała poza domem",
+        "Nie znała Filipa",
+        "Nie lubiła babci"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jej tajemnica: nigdy nie spała poza domem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego bierze kamyk na nocowanie?",
+      "answers": [
+        "Bo jest od Ady",
+        "Bo świeci jak gwiazdki",
+        "Bo pachnie domem",
+        "Bo Filip go znalazł"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że kamyk pachnie domem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto zaprasza ją do namiotu?",
+      "answers": [
+        "Mama",
+        "Ada",
+        "Babcia",
+        "Filip"
+      ],
+      "correctIndex": 3,
+      "explanation": "Filip, przyjaciel z podwórka, zaprasza ją na nocowanie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Komu później pożycza kamyk?",
+      "answers": [
+        "Adzie, która boi się nocować u babci",
+        "Filipowi",
+        "Mamie",
+        "Dziewczynce z basenu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ada płacze, bo boi się iść do babci na noc."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym według morału jest dom?",
+      "answers": [
+        "Tylko łóżkiem",
+        "Uczuciem, które można nosić w kieszeni",
+        "Namiotem Filipa",
+        "Gwiazdką na suficie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Morał mówi, że dom to nie miejsce."
+    }
+  ]
+}

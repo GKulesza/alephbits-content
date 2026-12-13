@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się miasteczko sióstr?",
+      "answers": [
+        "Łoziny",
+        "Mchowe Wzgórza",
+        "Srebrne Stawy",
+        "Wierzbowe Rozlewisko"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hanna i Ilona mieszkają w Srebrnych Stawach."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Hanna?",
+      "answers": [
+        "Jedenaście",
+        "Osiem",
+        "Siedem",
+        "Dziesięć"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hanna miała dziesięć lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto mówi, że las zgubił pieśń?",
+      "answers": [
+        "Fikuś",
+        "Wierzba",
+        "Zając w kamizelce",
+        "Świetliki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kudłate stworzenie przedstawia się jako Fikuś."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest odpowiedzią na zagadkę wierzby?",
+      "answers": [
+        "Mech",
+        "Drewno",
+        "Wiatr",
+        "Marzenia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hanna mówi, że to drewno, i wierzba otwiera przejście."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie słowa są na liściu pierwszego Echa?",
+      "answers": [
+        "Las zamilknie na zawsze",
+        "Pieśń wraca z kimś",
+        "Zielone jak nadzieja, ciepłe jak dom",
+        "Idziemy, ale szybko"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na liściu widnieją te słowa."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Jagoda?",
+      "answers": [
+        "Osiem",
+        "Siedem",
+        "Dziesięć",
+        "Pięć"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jagoda miała siedem lat."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa to, co rośnie jej w brzuchu?",
+      "answers": [
+        "Kredką Niny",
+        "Kamykiem z rzeki",
+        "Złością, czarną kulką",
+        "Cukierkiem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Szepcze, że to złość, taka czarna kulka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mama mówi o kamyku znad rzeki?",
+      "answers": [
+        "Że należy do Niny",
+        "Że humi sam z siebie",
+        "Że trzeba go wrzucić do wody",
+        "Że nie jest magiczny"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że to nie jest magiczny kamyk, tylko przypomnienie oddechu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Jagoda nazywa kamyk, gdy daje go Ninie?",
+      "answers": [
+        "Kamykiem spokoju",
+        "Czarną kulką",
+        "Kredką",
+        "Balonem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że to kamyk spokoju i że humi, kiedy ktoś się złości."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak każe Ninie oddychać?",
+      "answers": [
+        "Krzyczeć w poduszkę",
+        "Wdech nosem, wydech ustami, jak balon",
+        "Tupnąć trzy razy",
+        "Policzyć do dziesięciu w myślach"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prosi o wdech nosem i wydech ustami, raz, dwa, trzy, jak balon."
+    }
+  ]
+}

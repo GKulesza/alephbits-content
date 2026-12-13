@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kto słyszy pukanie w norze?",
+      "answers": [
+        "Jeż",
+        "Króliczka Mietka",
+        "Sarniątko",
+        "Nietoperz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mała króliczka Mietka nie może zasnąć, bo słyszy kap."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mama bierze za pukanie?",
+      "answers": [
+        "Wiatr w trawie",
+        "Jeża pod krzakiem",
+        "Kroplę deszczu",
+        "Nietoperza"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mama mówi, że to pewnie kropla deszczu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na co spada kropla pod bukiem?",
+      "answers": [
+        "Na kałużę",
+        "Na mech poduszki",
+        "Na nos mamy",
+        "Na pustą łupinkę orzecha"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pod liściem paproci leży pusta łupinka orzecha laskowego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do czego Mietka porównuje dźwięk łupinki?",
+      "answers": [
+        "Do małego dzwonka",
+        "Do drzwi nory",
+        "Do furkotu nietoperzy",
+        "Do szelestu trawy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że brzmi trochę jak mały dzwonek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego las nie robi naraz?",
+      "answers": [
+        "Nie pachnie deszczem",
+        "Nie idzie spać",
+        "Nie słyszy księżyca",
+        "Nie trzyma sarniątka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mietka mówi, że las wcale nie idzie spać naraz."
+    }
+  ]
+}

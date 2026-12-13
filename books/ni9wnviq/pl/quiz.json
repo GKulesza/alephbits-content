@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak przedstawia się stworzenie za granią?",
+      "answers": [
+        "Nazywam się Kłęb i nie będę podchodził",
+        "Jestem leśniczym",
+        "Jestem niedźwiedziem, który czyta",
+        "Jestem dziadkiem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że nazywa się Kłęb i nie będzie podchodził."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co leży na dnie skrzynki, którą otwiera?",
+      "answers": [
+        "Czerwona wstążka",
+        "Mosiężny dzwonek",
+        "Szalik",
+        "Klucz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kłęb otwiera skrzynkę, a na dnie leży mosiężny dzwonek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy dziadek dzwonił tym dzwonkiem?",
+      "answers": [
+        "Kiedy padał śnieg",
+        "Kiedy szedł spać",
+        "Kiedy wracał z lasu",
+        "Kiedy Fela gubiła rękawiczkę"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fela mówi, że dziadek zawsze nim dzwonił, wracając z lasu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest przy przedmiotach na półkach?",
+      "answers": [
+        "Sanie",
+        "Czerwone wstążki",
+        "Napis znalezione na górze",
+        "Karteczki z miejscem i datą, stare zapiski"
+      ],
+      "correctIndex": 3,
+      "explanation": "Przy każdym przedmiocie jest karteczka, a niektóre zapiski pożółkły."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaką kartkę pokazuje mu Fela?",
+      "answers": [
+        "Kartkę z numerem siedem i rysunkiem dzwonka",
+        "Kartkę z podziękowaniem dziadka",
+        "Mapę grani",
+        "List od mamy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pokazuje kartkę z numerem siedem, a na niej jest narysowany dzwonek."
+    }
+  ]
+}

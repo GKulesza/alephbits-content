@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię kotek Hanny?",
+      "answers": [
+        "Fikuś",
+        "Edmund",
+        "Kropka",
+        "Benedykt"
+      ],
+      "correctIndex": 2,
+      "explanation": "W domu jest mały kotek o imieniu Kropka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego Kropka pije mleko?",
+      "answers": [
+        "Z kubka Hanny",
+        "Z rzeki mleka",
+        "Ze spodka Edmunda",
+        "Z niebieskiej wyszczerbionej miseczki"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pije z niebieskiej miseczki z wyszczerbionym brzegiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo Kropka spotyka we śnie?",
+      "answers": [
+        "Rudego kota Edmunda",
+        "Mamę Hanny",
+        "Weterynarza",
+        "Ślimaka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stary rudy kot mówi, że nazywa się Edmund."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Edmund każe jej zrobić?",
+      "answers": [
+        "Pić, aż będzie pełna",
+        "Obudzić się",
+        "Zostać nad rzeką",
+        "Szukać nowej miseczki"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, żeby się obudziła i sprawdziła, czy ktoś czeka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Po co Hanna biegnie rano do sklepu?",
+      "answers": [
+        "Bo miseczka pękła",
+        "Bo śniła o rzece",
+        "Bo obiecała Kropce mleko",
+        "Bo Edmund jest głodny"
+      ],
+      "correctIndex": 2,
+      "explanation": "Przypomina sobie, że obiecała Kropce mleko."
+    }
+  ]
+}

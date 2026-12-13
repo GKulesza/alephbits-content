@@ -1,0 +1,7 @@
+book_id: "57390bh5"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_seans_bez_tasmy"
+legacy_slug: "seans-bez-tasmy"

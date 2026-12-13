@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "O czym Kaja marzy na początku?",
+      "answers": [
+        "O szpitalu",
+        "O drewnianej gwieździe ze strychu",
+        "O bracie Filipa",
+        "O rodzeństwie"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ma jedno wielkie marzenie: chciała mieć rodzeństwo."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wyjmuje z szuflady po wiadomości mamy?",
+      "answers": [
+        "Drewnianą gwiazdkę",
+        "Rysunek piłki",
+        "Kocyk",
+        "Pudełko bez niczego"
+      ],
+      "correctIndex": 0,
+      "explanation": "W drewnianym pudełku leży drewniana gwiazdka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo poznaje w szpitalu?",
+      "answers": [
+        "Siostrę",
+        "Swojego brata",
+        "Babcię",
+        "Psa sąsiada"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mama mówi: poznaj swojego brata."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię noworodek?",
+      "answers": [
+        "Tata",
+        "Filip",
+        "Mieszko",
+        "Kaja"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kaja szepcze: cześć, Mieszko."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówi morał o rodzinie?",
+      "answers": [
+        "Że szpital pachnie kwiatami",
+        "Że gwiazdka świeci sama",
+        "Że brat musi umieć grać w piłkę",
+        "Że to nie tylko krew"
+      ],
+      "correctIndex": 3,
+      "explanation": "Morał mówi, że rodzina to nie tylko krew."
+    }
+  ]
+}

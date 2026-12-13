@@ -1,0 +1,24 @@
+{
+  "packId": "fx0obh3k:pl",
+  "bookId": "fx0obh3k",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/26 CollectionTwentySix.md. Inspiration date 2016-04-27."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "I3gNKjVeKjA"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Six import — Polish only."
+}

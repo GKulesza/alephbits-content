@@ -1,0 +1,7 @@
+book_id: "qftjanjm"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_tort_z_jedna_swieczka"
+legacy_slug: "tort-z-jedna-swieczka"

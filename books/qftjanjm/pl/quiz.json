@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie mieszka miś Benedykt?",
+      "answers": [
+        "Na basenie",
+        "W Srebrnych Stawach",
+        "W lesie Mchowe Wzgórza",
+        "W Wierzbowym Rozlewisku"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mieszka w lesie o nazwie Mchowe Wzgórza."
+    },
+    {
+      "type": "single_choice",
+      "question": "Za kogo Benedykt się uważa?",
+      "answers": [
+        "Za zajączka",
+        "Za najlepszego piekarza",
+        "Za tygrysa",
+        "Za najmądrzejszego misia w lesie"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uważa, że jest najmądrzejszym misiem w całym lesie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim jest Ada?",
+      "answers": [
+        "Prosiaczkiem, jego przyjacielem",
+        "Tygrysem",
+        "Sową",
+        "Zajączkiem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi do prosiaczka, który jest jego najlepszym przyjacielem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim jest Tymon?",
+      "answers": [
+        "Prosiaczkiem",
+        "Tygrysem o miękkich łapach",
+        "Sową",
+        "Filipem z patykami"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tymon to tygrys o miękkich łapach."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego świeczka uczy zajączka?",
+      "answers": [
+        "Że miód jest w kuchni",
+        "Że urodziny są co tydzień",
+        "Że nie trzeba być najmądrzejszym",
+        "Że tort musi mieć wiele świeczek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że nie musi być najmądrzejszy, wystarczy, że jest sobą."
+    }
+  ]
+}
