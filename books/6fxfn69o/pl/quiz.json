@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak mają na imię trzy młode bobry?",
+      "answers": [
+        "Tarnik, żabka i kret",
+        "Świst, Kłap i Bąbel",
+        "Augustyn, Benedykt i Blanka",
+        "Mika i maluch"
+      ],
+      "correctIndex": 1,
+      "explanation": "W zakolu rzeki mieszkają Świst, Kłap i Bąbel."
+    },
+    {
+      "type": "single_choice",
+      "question": "O co prosi ich babka?",
+      "answers": [
+        "O zostawienie dziupli",
+        "O zbudowanie tamy z kamieni",
+        "O przeniesienie sadzonek wierzby na wyższy brzeg",
+        "O nową norę na wyspie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wielki wiatr połamał wierzbę, a woda może zabrać zapas gałązek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym łączą belki kładki?",
+      "answers": [
+        "Liną Wawrzyna",
+        "Gliną",
+        "Kamieniami",
+        "Wierzbowym warkoczem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zaczynają splatać wierzbowy warkocz."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto według braci znalazł dobre miejsce?",
+      "answers": [
+        "Bąbel",
+        "Świst",
+        "Kłap",
+        "Babka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kłap mówi, że Bąbel znalazł dobre miejsce."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co warkocz łączy jeszcze po opadnięciu liści?",
+      "answers": [
+        "Spiżarnię i norę",
+        "Dwa brzegi",
+        "Wyspę z dębem",
+        "Olchy z kaczeńcami"
+      ],
+      "correctIndex": 1,
+      "explanation": "Warkocz łączy dwa brzegi jeszcze długo po tym, jak spadły liście."
+    }
+  ]
+}

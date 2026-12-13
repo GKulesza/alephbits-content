@@ -1,0 +1,24 @@
+{
+  "packId": "lzx6m0tk:pl",
+  "bookId": "lzx6m0tk",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/27 CollectionTwentySeven.md. Inspiration date 2026-07-28."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "Ozms-fz7mSw"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Seven import — Polish only."
+}

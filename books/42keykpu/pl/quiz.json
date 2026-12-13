@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak ma na imię najmłodszy kos?",
+      "answers": [
+        "Kruklik",
+        "Runa",
+        "Brat bez imienia",
+        "Matka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Najmłodszy nazywa się Kruklik."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wyróżnia jedno jego skrzydło?",
+      "answers": [
+        "Krótsze pióro",
+        "Biała kreska",
+        "Błoto, które nie schodzi",
+        "Brak piór"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na jednym skrzydle ma białą kreskę jak po kredzie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówi matka o piórach?",
+      "answers": [
+        "Że tylko rodzeństwo wygląda tak samo",
+        "Że kreskę trzeba zmyć",
+        "Że nie muszą być takie same, żeby być rodziną",
+        "Że biała smuga zniknie latem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że nie muszą mieć takich samych piór, żeby być rodziną."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto ma krótsze pióro na ogonie?",
+      "answers": [
+        "Kruklik",
+        "Starszy brat",
+        "Matka",
+        "Sroka Runa"
+      ],
+      "correctIndex": 3,
+      "explanation": "Brat widział go z Runą, a Kruklik mówi, że krótsze pióro nie czyni jej gorszą sroką."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czy Kruklik uważa, że wszystkie pióra muszą być takie same?",
+      "answers": [
+        "Chyba nie muszą",
+        "Tak, kiedy dorośnie",
+        "Tylko w gnieździe",
+        "Tylko ogon Runy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Odpowiada Runie, że chyba nie muszą."
+    }
+  ]
+}

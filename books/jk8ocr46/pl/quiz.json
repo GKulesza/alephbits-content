@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego Celina nie lubi wyrzucać?",
+      "answers": [
+        "Kartek",
+        "Glinianych misek",
+        "Fartuchów",
+        "Nasion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Celina nie lubiła wyrzucać kartek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki rysunek zostaje w domu?",
+      "answers": [
+        "Krzywy dom",
+        "Smok z bardzo długą szyją",
+        "Paproć",
+        "Laurka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Smok zostaje w domu, a na warsztat idzie stary rysunek domu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest napisane na tabliczce przy stole?",
+      "answers": [
+        "Nie wyrzucać rysunków",
+        "Stary młyn",
+        "Papier czerpany. Warsztaty dla ciekawych",
+        "Paproć na sprzedaż"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na tabliczce widnieje napis o papierze czerpanym."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto mówi, że chcieli zrobić coś innego?",
+      "answers": [
+        "Tata",
+        "Mama",
+        "Kobieta w fartuchu",
+        "Marcel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Marcel odpowiada, że chcieli zrobić coś innego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Celina pisze na dolnym brzegu papieru?",
+      "answers": [
+        "Paproć z warsztatu przy starym młynie",
+        "Smok z gwiazdkami",
+        "Dom z marchewkowym kominem",
+        "Nowy papier ze sklepu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pisze: paproć z warsztatu przy starym młynie."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "packId": "kfam4mky:pl",
+  "bookId": "kfam4mky",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/27 CollectionTwentySeven.md. Inspiration date 2026-08-04."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "0ndzm7UfiMc"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Seven import — Polish only."
+}

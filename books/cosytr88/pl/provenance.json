@@ -1,0 +1,24 @@
+{
+  "packId": "cosytr88:pl",
+  "bookId": "cosytr88",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/27 CollectionTwentySeven.md. Inspiration date 2026-09-30."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "IHykedwms2Q"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Seven import — Polish only."
+}

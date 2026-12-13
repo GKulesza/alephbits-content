@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego szuka młody dzięcioł?",
+      "answers": [
+        "Szklanki",
+        "Strumienia",
+        "Nory wiewiórki",
+        "Pnia, który zabrzmi najpiękniej"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ma jeden wielki plan: znaleźć pień, który będzie brzmiał najpiękniej."
+    },
+    {
+      "type": "single_choice",
+      "question": "Przed czym ostrzega go ojciec?",
+      "answers": [
+        "Żeby nie wybierał drzewa tylko dlatego, że głośno odpowiada",
+        "Żeby nie stukał w sosnę",
+        "Żeby naśladował kosa",
+        "Żeby znalazł strumień"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ojciec mówi, żeby najpierw sprawdził, co w drzewie mieszka."
+    },
+    {
+      "type": "single_choice",
+      "question": "W jakim drzewie znajduje wspaniały dźwięk?",
+      "answers": [
+        "W sośnie",
+        "W starym buku",
+        "W młodej brzozie",
+        "W jesionie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Znajduje go przy skraju polany, w starym buku."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto odpoczywa w dziupli tego buka?",
+      "answers": [
+        "Wiewiórka",
+        "Kos",
+        "Nietoperzyca z młodymi",
+        "Ojciec dzięcioła"
+      ],
+      "correctIndex": 2,
+      "explanation": "W dziupli odpoczywa nietoperzyca z młodymi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co ojciec mówi, gdy syn ćwiczy na suchym pniu?",
+      "answers": [
+        "Że las nie ma innych dźwięków",
+        "Że musi wrócić do buka",
+        "Że echo jest za ciche",
+        "Że znalazł swój rytm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ojciec mówi: znalazłeś swój rytm."
+    }
+  ]
+}

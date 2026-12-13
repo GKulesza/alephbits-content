@@ -1,0 +1,7 @@
+book_id: "akjlmzmj"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_koncert_na_siedem_dzwonkow"
+legacy_slug: "koncert-na-siedem-dzwonkow"

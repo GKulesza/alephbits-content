@@ -1,0 +1,24 @@
+{
+  "packId": "ymu5jb10:pl",
+  "bookId": "ymu5jb10",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/27 CollectionTwentySeven.md. Inspiration date 2015-12-18."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "o5DyHwterbk"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Seven import — Polish only."
+}

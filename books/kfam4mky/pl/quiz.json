@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego Nestor nie lubi?",
+      "answers": [
+        "Lupy",
+        "Rysowania map",
+        "Wysokości",
+        "Paproci"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nie wspina się na drzewa i omija wysokie zjeżdżalnie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto opiekuje się grupą w ośrodku?",
+      "answers": [
+        "Leśniczy",
+        "Mama Nestora",
+        "Szczepan",
+        "Pani Jagoda"
+      ],
+      "correctIndex": 3,
+      "explanation": "Opiekunka przedstawia się jako pani Jagoda."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z kim Nestor rysuje mapę?",
+      "answers": [
+        "Ze Szczepanem",
+        "Z panią Jagodą sam na sam",
+        "Z mamą",
+        "Z kretem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pracuje ze Szczepanem, który ma na czapce drewnianą żabę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak podpisana jest druga kartka na tablicy?",
+      "answers": [
+        "Las z samej góry",
+        "Las z niskiego pomostu",
+        "Mapa miast i rzek",
+        "Ścieżka bez paproci"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pod drugą kartką pani Jagoda pisze: las z niskiego pomostu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Która mapa według Nestora jest lepsza?",
+      "answers": [
+        "Ta z wysokiej platformy",
+        "Ta z ziemi",
+        "Żadna, bo potrzebne są obie",
+        "Ta z ulotki"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi mamie, że potrzebne są obie."
+    }
+  ]
+}

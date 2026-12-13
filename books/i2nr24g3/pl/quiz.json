@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kto dostaje nowe klocki?",
+      "answers": [
+        "Wiewiórka",
+        "Bóbr Tarnik",
+        "Żabka",
+        "Kret"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tarnik dostaje pudełko klocków w sobotę rano."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile drewnianych łuków jest w pudełku?",
+      "answers": [
+        "Cztery",
+        "Dwa",
+        "Sześć",
+        "Osiem"
+      ],
+      "correctIndex": 2,
+      "explanation": "W środku są belki, bloczki i sześć łuków."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co chce zbudować wiewiórka z żabką?",
+      "answers": [
+        "Łódkę",
+        "Wyższą wieżę",
+        "Dom dla kreta",
+        "Most, po którym przejedzie wózek z żołędziem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Postanawiają zrobić most, żeby przejechał po nim wózek z żołędziem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Za co Tarnik przeprasza na końcu?",
+      "answers": [
+        "Że od razu odmówił wspólnej zabawy",
+        "Że połamał łuki",
+        "Że zabrał deskę",
+        "Że spóźnił się do świetlicy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przeprasza, że wcześniej od razu odmówił."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile łuków liczy, zanim zamknie pudełko?",
+      "answers": [
+        "Dwa, które zostały w moście",
+        "Sześć, wszystkie bez nowej rysy",
+        "Cztery, które zostały w domu",
+        "Żaden, bo jeden pękł"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dotyka każdego po kolei i mówi: sześć."
+    }
+  ]
+}

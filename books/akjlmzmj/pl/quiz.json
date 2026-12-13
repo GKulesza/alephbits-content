@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kto ma przygotować zapowiedź koncertu?",
+      "answers": [
+        "Pani Łucja",
+        "Nina",
+        "Mela",
+        "Tata"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mela dostaje zadanie przygotowania zapowiedzi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto zostawia siódme miejsce na belce?",
+      "answers": [
+        "Pies za płotem",
+        "Nina bez pytania",
+        "Tata",
+        "Bibliotekarka, pani Łucja"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pani Łucja wyjaśnia, że siódme miejsce jest na finałowy dźwięk."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego Nina lepi dzwonek dla pani Łucji?",
+      "answers": [
+        "Z błękitnej gliny, w kształcie ptaka",
+        "Z drewna",
+        "Z zielonej gruszki",
+        "Z niebieskich plamek na domku"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wyjmuje niewielki dzwonek z błękitnej gliny w kształcie ptaka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile dzwonków odzywa się, gdy powieje wiatr?",
+      "answers": [
+        "Sześć",
+        "Siedem",
+        "Jeden ptasi",
+        "Trzy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Siedem ceramicznych dzwonków odzywa się niemal jednocześnie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Mela nie potrafi opowiedzieć w drodze do domu?",
+      "answers": [
+        "Imienia Niny",
+        "Koloru pomidorów",
+        "Wszystkich dźwięków siedmiu dzwonków",
+        "Miejsca koncertu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że nie da się ich wszystkich opowiedzieć."
+    }
+  ]
+}

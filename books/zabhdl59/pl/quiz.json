@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Z kim mieszka Tola?",
+      "answers": [
+        "Z pasterzem",
+        "Sama w wieży",
+        "Z Wawrzynem od początku",
+        "Z ciotką zielarką"
+      ],
+      "correctIndex": 3,
+      "explanation": "W domu zielarki mieszka Tola z ciotką."
+    },
+    {
+      "type": "single_choice",
+      "question": "Po co przychodzi Wawrzyn?",
+      "answers": [
+        "Żeby ją uwolnić",
+        "Na jarmark nasion",
+        "Żeby naprawić mostek",
+        "Po miętę"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że nazywa się Wawrzyn i przybył ją uwolnić."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile czerwonych chorągiewek pokazuje mu Tola?",
+      "answers": [
+        "Dwie",
+        "Trzy",
+        "Jedną",
+        "Cztery"
+      ],
+      "correctIndex": 1,
+      "explanation": "Następnego ranka pokazuje mu trzy czerwone chorągiewki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czym Wawrzyn myli odwagę?",
+      "answers": [
+        "Z mgłą",
+        "Z liną",
+        "Z pośpiechem",
+        "Z nasionami"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że chyba pomylił odwagę z pośpiechem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na co Tola wymienia nasiona macierzanki?",
+      "answers": [
+        "Na linę",
+        "Na fasolę",
+        "Na nagietki",
+        "Na odmianę groszku, która znosi chłodne noce"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na jarmarku wymienia nasiona macierzanki na odmianę groszku."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Do kogo Mira przyjeżdża na wakacje?",
+      "answers": [
+        "Do dziadków",
+        "Do aptekarza w mieście",
+        "Do pana Borka",
+        "Do sąsiadki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przyjeżdża na wakacje do dziadków."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis zachował się nad drzwiami?",
+      "answers": [
+        "Piwnica",
+        "APTEKA",
+        "Na zapas",
+        "Dawny ogród"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nad drzwiami jest wyblakły napis: apteka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki kształt jest wycięty w metalowej kratce?",
+      "answers": [
+        "Fala",
+        "Gwiazda",
+        "Półksiężyc",
+        "Koło"
+      ],
+      "correctIndex": 2,
+      "explanation": "W środku kratki wycięto kształt półksiężyca."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis jest pod błękitnym półksiężycem na słoju?",
+      "answers": [
+        "Miejsce roślin",
+        "Nasiona do wymiany",
+        "Dla ogrodu",
+        "NA ZAPAS"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pod półksiężycem są ręcznie napisane słowa: na zapas."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co dziadek przykręca obok oczyszczonego napisu?",
+      "answers": [
+        "Tabliczkę: dawna apteka, miejsce roślin i opowieści",
+        "Nowy szyld sklepu",
+        "Zdjęcie sąsiadki",
+        "Pustą półkę"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przykręca małą drewnianą tabliczkę z tym napisem."
+    }
+  ]
+}

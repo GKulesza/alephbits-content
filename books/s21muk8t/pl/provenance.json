@@ -1,0 +1,24 @@
+{
+  "packId": "s21muk8t:pl",
+  "bookId": "s21muk8t",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/27 CollectionTwentySeven.md. Inspiration date 2025-04-04."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "jS2ziVZTFZs"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Seven import — Polish only."
+}

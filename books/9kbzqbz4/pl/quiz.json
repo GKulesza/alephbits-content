@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Gdzie Dobrochna lubi siedzieć?",
+      "answers": [
+        "Na krześle przy oknie w kuchni",
+        "W ogrodzie na sałacie",
+        "U babci",
+        "Przy półmisku od rana"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ma w kuchni ulubione miejsce: krzesło przy oknie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile przegródek ma półmisek?",
+      "answers": [
+        "Dwie",
+        "Cztery",
+        "Jedną",
+        "Sześć"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tata stawia duży, płaski półmisek z czterema przegródkami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Dobrochna chce ułożyć najpierw?",
+      "answers": [
+        "Zwykłą sałatkę",
+        "Ogród z sałaty",
+        "Słonecznik z żółtych i pomarańczowych rzeczy",
+        "Tylko wodę"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że zrobi z niego słonecznik."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co babci podoba się najbardziej?",
+      "answers": [
+        "Że nie ma ogórka",
+        "Że wszystko jest żółte",
+        "Że fasola jest niespodzianką",
+        "Że każdy może wybrać coś innego"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że każdy może wybrać coś innego i nic nie musi udawać."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Dobrochna zapowiada następnego ranka?",
+      "answers": [
+        "Że zrobi ogród",
+        "Że zrobi drugi słonecznik",
+        "Że schowa fasolę pod ziemniakami",
+        "Że odda półmisek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ogłasza, że dzisiaj zrobi ogród."
+    }
+  ]
+}

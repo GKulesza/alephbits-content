@@ -1,0 +1,7 @@
+book_id: "mzzehb2x"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_kwiaty_z_drugiej_zmiany"
+legacy_slug: "kwiaty-z-drugiej-zmiany"

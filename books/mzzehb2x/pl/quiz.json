@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Nira?",
+      "answers": [
+        "Pszczołą",
+        "Młodą ćmą",
+        "Motylem",
+        "Trzmielem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nira, młoda ćma, nie umie znaleźć miejsca w dziennym ogrodzie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówi jej ciotka?",
+      "answers": [
+        "Że wiciokrzew pachnie w południe",
+        "Żeby wstała jeszcze wcześniej",
+        "Że nie każdy ogród pracuje tylko za dnia",
+        "Że konkurs wygrywa ten, kto zbierze najwięcej nektaru"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ciotka mówi to, odpoczywając na spodzie liścia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto pokazuje grządkę z dużą ilością nektaru?",
+      "answers": [
+        "Nira",
+        "Motyl",
+        "Ciotka",
+        "Bzyk, młoda pszczoła"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bzyk wskazuje grządkę, na której zawsze znajduje dużo nektaru."
+    },
+    {
+      "type": "single_choice",
+      "question": "Który krzew otwiera kwiaty wieczorem?",
+      "answers": [
+        "Wiciokrzew",
+        "Lawenda",
+        "Warzywnik",
+        "Dzwonki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wieczorne spotkanie odbywa się obok wiciokrzewu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile pór ma ogród według ciotki?",
+      "answers": [
+        "Tylko południe",
+        "Więcej niż jedną",
+        "Tylko noc",
+        "Żadnej, bo to nie konkurs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ciotka mówi cicho, że ogród ma więcej niż jedną porę."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+book_id: "cosytr88"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_ptak_z_gruszkowego_drewna"
+legacy_slug: "ptak-z-gruszkowego-drewna"

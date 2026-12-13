@@ -1,0 +1,24 @@
+{
+  "packId": "k1lper29:pl",
+  "bookId": "k1lper29",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/27 CollectionTwentySeven.md. Inspiration date 2025-05-23."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "CAIjT3boyfc"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Seven import — Polish only."
+}

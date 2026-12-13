@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Kalina zabiera na plażę na znaleziska?",
+      "answers": [
+        "Dmuchanego wieloryba",
+        "Siatkę na kraby",
+        "Wiadro ratownika",
+        "Przezroczyste pudełko po cukierkach"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zabrała przezroczyste pudełko po cukierkach."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki numer ma wieżyczka ratowników?",
+      "answers": [
+        "Sześć",
+        "Trzy",
+        "Dziewięć",
+        "Jeden"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nad wejściem wisi tabliczka z dużą cyfrą sześć."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co tata rysuje na kartoniku?",
+      "answers": [
+        "Wieżyczkę",
+        "Niebieską falę",
+        "Kraba",
+        "Muszlę"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na jednej stronie rysuje niebieską falę, na drugiej imiona i telefon."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do kogo idzie Kalina, kiedy nie może znaleźć rodziców?",
+      "answers": [
+        "Sama przez całą plażę",
+        "Do nieznajomego, który obiecuje pomoc",
+        "Do ratowniczki",
+        "Do mew"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że nie biegała po plaży i poszła do ratowniczki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto według taty ma znaleźć drogę, gdy dziecko się zgubi?",
+      "answers": [
+        "Ktoś, kto obieca zaprowadzić do mamy",
+        "Samo dziecko",
+        "Mewy",
+        "Dorośli, którzy dbają o bezpieczeństwo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tata mówi, że od tego są dorośli."
+    }
+  ]
+}

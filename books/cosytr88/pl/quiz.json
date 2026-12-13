@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Z czego stolarz struga jaskółkę?",
+      "answers": [
+        "Z wierzby",
+        "Z dębu",
+        "Z gałęzi starej gruszy",
+        "Z metalu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Znajduje pod starą gruszą gałąź, która gwiżdże na wietrze."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak ją nazywa?",
+      "answers": [
+        "Młynarz",
+        "Jaskółka z dachu",
+        "Słowik",
+        "Terk"
+      ],
+      "correctIndex": 3,
+      "explanation": "Stolarz nazywa ją Terk."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie miała stać na początku?",
+      "answers": [
+        "Na dachu pobliskiego młyna",
+        "Na parapecie na zawsze",
+        "Nad jeziorem",
+        "W sadzie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stolarz zamierza umieścić ją nad dachem pobliskiego młyna."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Terk opisuje swój lot z latawcem?",
+      "answers": [
+        "Poleciała sama za drzewa",
+        "Poleciała, tylko nie sama",
+        "Wcale nie poleciała",
+        "Poleciała jako prawdziwa jaskółka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że poleciała, tylko nie sama."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie chce wrócić po naprawie?",
+      "answers": [
+        "Na łąkę z latawcem na zawsze",
+        "Do warsztatu na stałe",
+        "Na dach, żeby ostrzegać młynarza",
+        "Do sadu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że chce wrócić na dach i ostrzegać przed burzą."
+    }
+  ]
+}

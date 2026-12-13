@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kto buduje łódki z kory i trzcin?",
+      "answers": [
+        "Bóbr",
+        "Piżmaka Juta",
+        "Żaba",
+        "Piżmak Cyran"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nad jeziorem mieszka młody piżmak imieniem Cyran."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo woła, żeby obejrzała łódkę?",
+      "answers": [
+        "Jutę",
+        "Mamę",
+        "Stolarza",
+        "Młynarza"
+      ],
+      "correctIndex": 0,
+      "explanation": "Woła przyjaciółkę, młodą piżmakę Jutę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest na dziobie?",
+      "answers": [
+        "Żagiel z kory",
+        "Gliniana ozdoba w kształcie rybiej głowy",
+        "Kamienna kotwica",
+        "Liść mięty"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na dziobie umieszcza glinianą ozdobę w kształcie rybiej głowy."
+    },
+    {
+      "type": "single_choice",
+      "question": "O co prosi Jutę na jutro?",
+      "answers": [
+        "Żeby zmniejszyła dziób",
+        "Żeby ulepiła drugą rybę",
+        "Żeby pomogła zrobić ster",
+        "Żeby schowała łódkę"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pyta, czy pomoże mu jutro zrobić ster."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy Cyranowi łatwiej usłyszeć, że coś trzeba poprawić?",
+      "answers": [
+        "Kiedy żagiel jest za mały",
+        "Kiedy łódka tonie",
+        "Kiedy Juta milczy",
+        "Kiedy ktoś mówi to po to, żeby pomóc"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że łatwiej, kiedy ktoś mówi to po to, żeby pomóc."
+    }
+  ]
+}

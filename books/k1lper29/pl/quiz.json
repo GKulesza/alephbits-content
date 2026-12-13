@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Sawa prowadzi w notesie?",
+      "answers": [
+        "Melodie i piosenki",
+        "Dźwięki wyspy",
+        "Mapę miast",
+        "Listę wulkanów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sawa prowadzi notes dźwięków wyspy, nie melodii."
+    },
+    {
+      "type": "single_choice",
+      "question": "Skąd dochodzą trzy głuche uderzenia?",
+      "answers": [
+        "Z przystani",
+        "Z muzeum",
+        "Od strony Czarnej Góry",
+        "Z kuchni"
+      ],
+      "correctIndex": 2,
+      "explanation": "Budzą ją trzy uderzenia dochodzące z Czarnej Góry."
+    },
+    {
+      "type": "single_choice",
+      "question": "Komu najpierw odtwarza nagranie?",
+      "answers": [
+        "Przewodnikowi w tunelu",
+        "Mamie",
+        "Pani Orli od razu",
+        "Wujkowi Egonowi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Odtwarza je wujkowi Egonowi, który pracuje w muzeum."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto mówi, że same dźwięki nie mówią, co dzieje się pod ziemią?",
+      "answers": [
+        "Pani Orla",
+        "Wujek Egon",
+        "Mama",
+        "Sawa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pani Orla mówi, że od tego są pomiary i obserwacje."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co według Sawy gra na rurach?",
+      "answers": [
+        "Wulkan",
+        "Powietrze",
+        "Wiatr na dachu muzeum",
+        "Głos góry"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi mamie, że to powietrze gra na rurach."
+    }
+  ]
+}

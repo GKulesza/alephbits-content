@@ -1,0 +1,7 @@
+book_id: "k1lper29"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_organy_pod_czarna_gora"
+legacy_slug: "organy-pod-czarna-gora"

@@ -1,0 +1,24 @@
+{
+  "packId": "zabhdl59:pl",
+  "bookId": "zabhdl59",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-13",
+  "lastReviewedAt": "2026-12-13",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/27 CollectionTwentySeven.md. Inspiration date 2019-09-09."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "ki_DGMh2r0c"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Seven import — Polish only."
+}

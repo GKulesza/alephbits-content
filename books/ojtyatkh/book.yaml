@@ -1,0 +1,7 @@
+book_id: "ojtyatkh"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_kolysanka_pod_korzeniami"
+legacy_slug: "kolysanka-pod-korzeniami"

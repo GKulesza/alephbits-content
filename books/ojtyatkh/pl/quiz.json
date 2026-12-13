@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Mika?",
+      "answers": [
+        "Młodszym bratem",
+        "Sową",
+        "Starszym z dwóch młodych wydr",
+        "Dzięciołem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mika jest starszym z dwóch młodych wydr."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto nie może zasnąć?",
+      "answers": [
+        "Wierzba",
+        "Mika",
+        "Sowa",
+        "Młodszy brat"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jego młodszy brat nie ma tak łatwo."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Mika mówi o dźwięku kap, kap, kap?",
+      "answers": [
+        "Że woda spada z liścia",
+        "Że to sowa",
+        "Że gałąź uderzyła o pień",
+        "Że to trzciny"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wyjaśnia, że woda spada z liścia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Który dźwięk maluch rozpoznaje sam?",
+      "answers": [
+        "Skrzypnięcie wierzby",
+        "Trzciny",
+        "Plusk z jeziora",
+        "Krople na kamieniu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że to już zna: to trzciny."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa odgłosy nory pod koniec?",
+      "answers": [
+        "Stukiem dzięcioła",
+        "Burzą",
+        "Dobrą kołysanką",
+        "Piosenką sowy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mamrocze, że to chyba dobra kołysanka."
+    }
+  ]
+}

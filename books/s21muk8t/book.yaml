@@ -1,0 +1,7 @@
+book_id: "s21muk8t"
+created: "2026-12-13"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_lodka_z_glinianym_dziobem"
+legacy_slug: "lodka-z-glinianym-dziobem"
