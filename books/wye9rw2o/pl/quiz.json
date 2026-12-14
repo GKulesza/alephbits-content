@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak Jowita nazywa drewnianą latarnię?",
+      "answers": [
+        "Pomostem",
+        "Wartownikiem",
+        "Zieloną ławką",
+        "Pocztówką"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mała latarnia z niebieskim daszkiem nazywa się Wartownik."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile okienek ma figurka?",
+      "answers": [
+        "Sześć",
+        "Dwa",
+        "Cztery",
+        "Jedno"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ma niebieski daszek i cztery maleńkie okienka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie Jowita zostawia Wartownika podczas rysowania pocztówki?",
+      "answers": [
+        "Przy lemoniadzie",
+        "W hotelu",
+        "W kieszeni bluzy",
+        "Obok pudełka z kredkami"
+      ],
+      "correctIndex": 3,
+      "explanation": "Siada przy długim stole i stawia go obok kredek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest namalowane na zielonej ławce przy budce?",
+      "answers": [
+        "Biały kotwicowy znak",
+        "Niebieski daszek",
+        "Mewa",
+        "Numer portu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na bocznej desce ktoś namalował biały kotwicowy znak."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie zostawia latarenkę następnego ranka?",
+      "answers": [
+        "W plecaku",
+        "Na półce, bo tam będzie bezpiecznie",
+        "Na plaży",
+        "W porcie u organizatora"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cofa rękę i mówi, że tutaj będzie bezpiecznie."
+    }
+  ]
+}

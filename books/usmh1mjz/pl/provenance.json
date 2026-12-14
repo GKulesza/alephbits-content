@@ -1,0 +1,24 @@
+{
+  "packId": "usmh1mjz:pl",
+  "bookId": "usmh1mjz",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-14",
+  "lastReviewedAt": "2026-12-14",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/28 CollectionTwentyEight.md. Inspiration date 2025-07-19."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "Z4uWwfAl9IE"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Eight import — Polish only."
+}

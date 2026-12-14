@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kto przygotowuje taniec w teatrze cieni?",
+      "answers": [
+        "Nauczycielka",
+        "Oriana",
+        "Tata",
+        "Dziadek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Oriana uwielbia tańczyć i ma zatańczyć na tle ekranu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wykazuje badanie po upadku ze sceny?",
+      "answers": [
+        "Złamanie przedramienia",
+        "Skręcenie nadgarstka",
+        "Złamanie kości w okolicy kostki",
+        "Stłuczenie kolana"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zdjęcie wykazuje złamanie kości w okolicy kostki."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie Oriana siedzi podczas jesiennego spektaklu?",
+      "answers": [
+        "Na widowni z gipsem",
+        "Na scenie w butach do tańca",
+        "W szpitalu",
+        "Za ekranem, przy stoliku z kalką i latarką"
+      ],
+      "correctIndex": 3,
+      "explanation": "Siedzi za ekranem przy małym stoliku z kalką i latarką."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak porusza się księżyc na ekranie?",
+      "answers": [
+        "Od wąskiego sierpa do pełnego kręgu",
+        "Znika od razu",
+        "Stoi w miejscu",
+        "Spada za kulisy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Przesuwa papierowy księżyc: sierp, półkole, pełny krąg."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Oriana uczy się, czekając na powrót do tańca?",
+      "answers": [
+        "Że kalka jest lepsza od tańca",
+        "Że może robić inne rzeczy, kiedy musi poczekać",
+        "Że przedstawienie już jej nie obchodzi",
+        "Że nie trzeba odpoczywać"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi mamie, że nadal chce tańczyć, ale umie też robić inne rzeczy, kiedy musi poczekać."
+    }
+  ]
+}

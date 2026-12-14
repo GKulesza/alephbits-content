@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Witek chce utrzymać na moście?",
+      "answers": [
+        "Słoiczek z dziesięcioma podkładkami",
+        "Dwa samochody",
+        "Maszynę do szycia",
+        "Guziki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nie skończy, dopóki most nie utrzyma całego słoiczka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto przyjeżdża i potrzebuje stołu do szycia?",
+      "answers": [
+        "Mama",
+        "Ciocia Rozalia",
+        "Tata",
+        "Listonosz"
+      ],
+      "correctIndex": 1,
+      "explanation": "W jej mieszkaniu wymieniają instalację, więc zatrzyma się u nich."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym Witek odmierza połowę stołu?",
+      "answers": [
+        "Sznurkiem od mostu",
+        "Linijką i ołówkiem",
+        "Niebieską taśmą malarską",
+        "Nicią"
+      ],
+      "correctIndex": 2,
+      "explanation": "Przykleja prostą linię od jednego brzegu do drugiego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis daje cioci na kartoniku?",
+      "answers": [
+        "Większy stół",
+        "Stół tylko dla mostu",
+        "Guziki po lewej",
+        "Granica ruchoma, ale tylko po uzgodnieniu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nad niebieską kreską dopisuje to zdanie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Witek robi z taśmą ostatniego wieczoru?",
+      "answers": [
+        "Zdejmuje ją, bo zasady są już zapisane",
+        "Przykleja ją na stałe",
+        "Oddaje ją cioci",
+        "Chowa ją w moście"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taśma nie jest już potrzebna."
+    }
+  ]
+}

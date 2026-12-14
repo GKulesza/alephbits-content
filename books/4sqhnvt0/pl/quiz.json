@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego szuka Mieszko w bibliotece?",
+      "answers": [
+        "Pocztówek",
+        "Bajki o listonoszu od razu",
+        "Zielonych drzwi",
+        "Książki o wielorybach z mapą oceanu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chce znaleźć książkę o wielorybach, w której jest mapa oceanu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie drzwi ma stary budynek?",
+      "answers": [
+        "Zielone",
+        "Żółte",
+        "Niebieskie",
+        "Czerwone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Grupa idzie do starego budynku z zielonymi drzwiami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto prowadzi grupę z przedszkola?",
+      "answers": [
+        "Bibliotekarka sama",
+        "Pani Paulina",
+        "Chłopiec w pasiastym swetrze",
+        "Borsuczyca"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pani Paulina uśmiecha się i mówi, że biblioteka jest po to, żeby szukać."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie zdanie proponuje Mieszko do wspólnego zakończenia?",
+      "answers": [
+        "Koperta była jak kamień",
+        "Drzwi otworzyła borsuczyca z lampką",
+        "Listonosz zapukał trzy razy, bo nie chciał przestraszyć mieszkańca",
+        "Jeż zgubił drogę we mgle"
+      ],
+      "correctIndex": 2,
+      "explanation": "To jego zdanie, które łączy wcześniejsze pomysły."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Mieszko dopisuje na kartce do atlasu oceanów?",
+      "answers": [
+        "Że historia nie ma zakończenia",
+        "Że książka ma najwięcej niebieskiego",
+        "Że warto polecieć na Księżyc",
+        "Że można tam znaleźć miejsca, do których nie da się dojść na piechotę"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rysuje falę i dopisuje to zdanie."
+    }
+  ]
+}

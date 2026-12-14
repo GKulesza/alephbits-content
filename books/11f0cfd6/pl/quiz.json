@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Figa?",
+      "answers": [
+        "Czaplą",
+        "Kijanką",
+        "Ślimakiem",
+        "Żabką, która zna melodie strumyka"
+      ],
+      "correctIndex": 3,
+      "explanation": "Figa jest żabką i najbardziej lubi strumyk."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co znika pewnego ranka?",
+      "answers": [
+        "Śpiew strumyka na łące",
+        "Wszystkie kamienie",
+        "Kaczki",
+        "Poziomki"
+      ],
+      "correctIndex": 0,
+      "explanation": "Strumyk nie śpiewa, a koryto przy łące jest prawie suche."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto przydreptuje z muszlą koloru mokrego kasztana?",
+      "answers": [
+        "Sroka",
+        "Kropel",
+        "Grom",
+        "Ważka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kropel to ślimak, który pomaga szukać szczeliny."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile bąbli pojawia się znów przy korzeniu?",
+      "answers": [
+        "Jeden",
+        "Dwa",
+        "Trzy",
+        "Pięć"
+      ],
+      "correctIndex": 2,
+      "explanation": "Przy korzeniu znów pojawiają się trzy bąble."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Figa uczy się, gdy woda wraca?",
+      "answers": [
+        "Że kijanki wolą suche liście",
+        "Że las jest ważniejszy od łąki",
+        "Że bąble trzeba zatkać",
+        "Że trzeba najpierw dowiedzieć się, którędy płynie"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że myślała, iż trzeba tylko znaleźć wodę."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+book_id: "nxdaihjq"
+created: "2026-12-14"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_ksiezyc_z_kalki"
+legacy_slug: "ksiezyc-z-kalki"

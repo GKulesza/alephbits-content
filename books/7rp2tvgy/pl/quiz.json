@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co mama wyjmuje z pudła z pawlacza?",
+      "answers": [
+        "Nowy magnetofon ze sklepu",
+        "Zieloną kredkę",
+        "Kasetę z napisem Klub Pod Schodami",
+        "Zdjęcie Mili"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na pomarańczowej naklejce napisała kiedyś: Klub Pod Schodami, próba czwarta."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Mila zauważa po pierwszym odtworzeniu?",
+      "answers": [
+        "Że mama śpiewa za cicho",
+        "Że kaseta jest pusta",
+        "Że magnetofon nie działa",
+        "Że koleżanki chyba nie umiały robić pauz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że chyba nie umiały robić pauz."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego nagrywają nowy dżingiel?",
+      "answers": [
+        "Z trzech dźwięków łyżeczki o szklankę i cichego śmiechu",
+        "Z fanfar",
+        "Z krzyków",
+        "Z piosenki ze szkolnego przedstawienia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tym razem są tylko trzy dźwięki i cichy śmiech."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mama mówi, kiedy kaseta się zatrzymuje?",
+      "answers": [
+        "Puść jeszcze raz",
+        "Wystarczy na dziś",
+        "Wyrzućmy ją",
+        "Nagrajmy całą noc"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nie włącza kasety ponownie i mówi, że wystarczy na dziś."
+    },
+    {
+      "type": "single_choice",
+      "question": "O co Mila prosi na koniec?",
+      "answers": [
+        "Żeby wymazać klub",
+        "Żeby schować magnetofon na pawlacz",
+        "Żeby jutro nagrać kolejną stronę",
+        "Żeby zrobić konkurs na najdłuższe słowo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pyta, czy mogą jutro nagrać kolejną stronę."
+    }
+  ]
+}

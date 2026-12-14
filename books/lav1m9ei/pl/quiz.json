@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Miron dostaje na urodziny?",
+      "answers": [
+        "Czerwoną kredkę",
+        "Kask",
+        "Deskorolkę z dwoma zielonymi kółkami",
+        "Rower"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deska ma ciemny spód, dwa zielone kółka i białą błyskawicę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego Miron nie chce jeździć tego dnia?",
+      "answers": [
+        "Alwin ma już gips",
+        "Deska jest zepsuta",
+        "Plac jest zamknięty",
+        "Nie ma przy nich jego taty"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że dzisiaj nie ma taty i że tata miał być z nim jutro."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wykazuje badanie Alwina?",
+      "answers": [
+        "Złamanie kości przedramienia",
+        "Złamanie kostki",
+        "Stłuczenie łokcia",
+        "Że nic się nie stało"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lekarze nastawiają kość i unieruchamiają ją w gipsie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Przy czym zatrzymuje się Miron przed powrotem do domu?",
+      "answers": [
+        "Przy ławce taty",
+        "Przy czerwonej kresce",
+        "Przy sklepie",
+        "Przy szpitalu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zatrzymuje się przy czerwonej kresce i mówi, że kiedyś przejadą cały plac."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Alwin podpisuje rysunek deski?",
+      "answers": [
+        "Bez kasku",
+        "Już dziś",
+        "Jeszcze nie. Ale kiedyś",
+        "Moja deska"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pod rysunkiem dwóch postaci przy czerwonej kresce pisze te słowa."
+    }
+  ]
+}

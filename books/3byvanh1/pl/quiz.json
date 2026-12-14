@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat kończy Marlena?",
+      "answers": [
+        "Dziesięć",
+        "Osiem",
+        "Dziewięć",
+        "Siedem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kończy dziewięć lat i chce papierowe niebo."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile gwiazd wiesza?",
+      "answers": [
+        "Dziewięć świeczek zamiast gwiazd",
+        "Osiem, bez swojej",
+        "Jedną dużą",
+        "Dziewięć, po jednej dla każdego dziecka"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zaprasza ośmioro przyjaciół, razem jest ich dziewięcioro."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co przynosi Dorian?",
+      "answers": [
+        "Kometę z kartonu po płatkach",
+        "Tort",
+        "Statek z drewna",
+        "Szczoteczkę"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kometa ma długi ogon i jedno oko wyżej niż drugie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie życzenie zapisuje Marlena?",
+      "answers": [
+        "Sto lat brokułów",
+        "Żeby zawsze znajdowali czas na wspólne przygody",
+        "Żeby kometa poleciała na nocleg",
+        "Żeby wiatr ustał"
+      ],
+      "correctIndex": 1,
+      "explanation": "Długo myśli i zapisuje to zdanie w gwieździe."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Marlena nie robi pod koniec?",
+      "answers": [
+        "Nie patrzy na gwiazdy",
+        "Nie podaje mu komety",
+        "Nie zagląda Dorianowi przez ramię",
+        "Nie pamięta urodzin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nie wypytuje go i po prostu podaje mu kometę."
+    }
+  ]
+}

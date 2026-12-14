@@ -1,0 +1,24 @@
+{
+  "packId": "ykf065tp:pl",
+  "bookId": "ykf065tp",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-14",
+  "lastReviewedAt": "2026-12-14",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/28 CollectionTwentyEight.md. Inspiration date 2023-11-04."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "q8TD7yvqTmU"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Eight import — Polish only."
+}

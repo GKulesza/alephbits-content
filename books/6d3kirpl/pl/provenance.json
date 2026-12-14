@@ -1,0 +1,24 @@
+{
+  "packId": "6d3kirpl:pl",
+  "bookId": "6d3kirpl",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-14",
+  "lastReviewedAt": "2026-12-14",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/28 CollectionTwentyEight.md. Inspiration date 2025-08-30."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "HxYJLbv0PwQ"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Eight import — Polish only."
+}

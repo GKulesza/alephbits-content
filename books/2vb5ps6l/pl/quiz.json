@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma Bazyli?",
+      "answers": [
+        "Osiem",
+        "Dwanaście",
+        "Dziewięć",
+        "Tyle co Alda nie wiadomo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wakacje na wsi są dla dwunastoletniego Bazylego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile lat ma jego siostra?",
+      "answers": [
+        "Pięć",
+        "Dwanaście",
+        "Osiem",
+        "Dziesięć"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lusia jest ośmioletnią siostrą."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakie krzesło stoi na ganku?",
+      "answers": [
+        "Tylko dla Alda",
+        "Niebieskie, z poduszką w kratę",
+        "Puste od początku",
+        "Stare, z zieloną poduszką"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na ganku stoi stare krzesło z zieloną poduszką."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto proponuje przedstawienie o domu, który zgubił okna?",
+      "answers": [
+        "Alda",
+        "Lusia",
+        "Ciocia",
+        "Kot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alda przychodzi z arkuszem papieru i tym pomysłem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto według Lusi może usiąść na zielonym krześle?",
+      "answers": [
+        "Tylko Alda",
+        "Może smok",
+        "Tylko ciocia",
+        "Nikt już nigdy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na pytanie Alda odpowiada, że jeszcze nie wie, może smok."
+    }
+  ]
+}

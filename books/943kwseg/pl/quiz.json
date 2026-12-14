@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Mieszko czuje w torbie od rana?",
+      "answers": [
+        "Kopertę jak mały kamień",
+        "Atlas wielorybów",
+        "Żółte okno",
+        "Kartkę polecam dalej"
+      ],
+      "correctIndex": 0,
+      "explanation": "Została mu jedna przesyłka i boi się, że nie zdąży jej dostarczyć."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego obiecuje sobie listonosz?",
+      "answers": [
+        "Że ominie mostek",
+        "Że nigdy nie wróci z niedostarczonym listem",
+        "Że nie zapyta zwierząt",
+        "Że zostanie w bibliotece"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obiecał sobie, że nigdy nie będzie wracał z niedostarczonym listem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto zauważa, że drzewa się nie boją?",
+      "answers": [
+        "Pani Paulina",
+        "Ktoś z końca stołu",
+        "Dziecko siedzące najbliżej okna",
+        "Mieszko"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi to dziecko siedzące najbliżej okna."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto otwiera drzwi w zdaniu Mieszka?",
+      "answers": [
+        "Listonosz",
+        "Stara borsuczyca bez lampki",
+        "Jeż",
+        "Borsuczyca z zapaloną lampką na parapecie"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mieszko proponuje, że drzwi otworzyła borsuczyca z lampką."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis jest na pudełku w przedszkolu?",
+      "answers": [
+        "Polecam dalej",
+        "Niedostarczone listy",
+        "Mapa oceanu",
+        "Żółte okno"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na stoliku stoi pudełko z napisem polecam dalej."
+    }
+  ]
+}

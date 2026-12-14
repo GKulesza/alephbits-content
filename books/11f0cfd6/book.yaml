@@ -1,0 +1,7 @@
+book_id: "11f0cfd6"
+created: "2026-12-14"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_trzy_bable_pod_olcha"
+legacy_slug: "trzy-bable-pod-olcha"

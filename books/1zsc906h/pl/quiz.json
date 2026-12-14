@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co babcia przyszywa do czerwonego kapturka?",
+      "answers": [
+        "Drewniany guzik w kształcie żołędzia",
+        "Czerwoną wstążkę",
+        "Okulary",
+        "Dzwonek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na czubku kapturka jest mały drewniany guzik w kształcie żołędzia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Tekla niesie babci?",
+      "answers": [
+        "Czerwoną wstążkę",
+        "Koszyk z miodem, chlebem i nowymi okularami",
+        "Jabłka",
+        "Mapę sadu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mama wkłada do koszyka miód, chleb i paczuszkę z okularami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto wychodzi z zarośli przy skrzyżowaniu?",
+      "answers": [
+        "Babcia",
+        "Leśniczy",
+        "Wilk",
+        "Mama"
+      ],
+      "correctIndex": 2,
+      "explanation": "Z zarośli wyłania się wilk."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto później przynosi Tekli czerwoną wstążkę?",
+      "answers": [
+        "Mama",
+        "Wilczek",
+        "Babcia",
+        "Leśniczy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Znalazł ją na leszczynie i dziękuje, bo była punktem orientacyjnym."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Tekla nie robi, widząc świeże wilcze ślady?",
+      "answers": [
+        "Nie idzie za nimi",
+        "Nie woła mamy",
+        "Nie patrzy na las",
+        "Nie ma kapturka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nie podchodzi bliżej i nie próbuje iść za śladami."
+    }
+  ]
+}

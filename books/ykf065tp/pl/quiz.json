@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "O jakim kwiecie mówi Sambor przy kolacji?",
+      "answers": [
+        "O maku",
+        "O kwiecie paproci z nocy świętojańskiej",
+        "O mleczu",
+        "O pięciu płatkach jabłoni"
+      ],
+      "correctIndex": 1,
+      "explanation": "Od kilku dni nie mówi o niczym innym, tylko o kwiecie paproci."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego chce sobie zażyczyć najpierw?",
+      "answers": [
+        "Łodzi",
+        "Wyspy",
+        "Dużego warsztatu",
+        "Nowej kredki"
+      ],
+      "correctIndex": 2,
+      "explanation": "Najpierw warsztat ze stołem, imadłem i półkami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Ile złotych płatków ma kwiat, który znajdują?",
+      "answers": [
+        "Jeden",
+        "Cztery",
+        "Dziewięć",
+        "Pięć"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na cienkiej łodyżce jest kwiat z pięcioma złotymi płatkami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis dorysowuje na półce w warsztacie?",
+      "answers": [
+        "Rzeczy do pożyczania",
+        "Tylko dla mnie",
+        "Wyspa",
+        "Kwiat paproci"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na końcu rysuje półkę z tym napisem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co według Sambora może poczekać?",
+      "answers": [
+        "Warsztat",
+        "Wyspa",
+        "Łódź",
+        "Ławka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Na pytanie babci o wyspę odpowiada, że wyspa może poczekać."
+    }
+  ]
+}

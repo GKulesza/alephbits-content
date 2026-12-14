@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak kamień nazywa swoje zagłębienie?",
+      "answers": [
+        "Grządką",
+        "Żyłką",
+        "Porostem",
+        "Kieszonką"
+      ],
+      "correctIndex": 3,
+      "explanation": "Płytkie zagłębienie nazywa swoją kieszonką."
+    },
+    {
+      "type": "single_choice",
+      "question": "Na co według niego wszyscy patrzą?",
+      "answers": [
+        "Na kwiaty, a on jest tylko szary",
+        "Na jego żyłkę",
+        "Na pszczoły",
+        "Na deszcz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wzdycha, że wszyscy patrzą na kwiaty."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co zostaje w kieszonce po wietrze?",
+      "answers": [
+        "Mlecz",
+        "Maleńkie nasionko pod liściem",
+        "Mak",
+        "Pszczoła"
+      ],
+      "correctIndex": 1,
+      "explanation": "Liść zatrzymuje się w kieszeni razem z nasionkiem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakim kwiatem okazuje się kępka?",
+      "answers": [
+        "Stokrotką",
+        "Makiem",
+        "Rozchodnikiem",
+        "Dzwonkiem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kamień rozpoznaje małe żółte gwiazdki jako rozchodnik."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czy kamień chce stać się kwiatem?",
+      "answers": [
+        "Chce pozbyć się żyłki",
+        "Tak, chce być makiem",
+        "Tak, ale tylko na jeden dzień",
+        "Nie, lubi już swoją szarość i kieszonkę"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nie chce zamienić się w rozchodnik ani pozbywać się szarości."
+    }
+  ]
+}

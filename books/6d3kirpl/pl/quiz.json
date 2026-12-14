@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co wisi przy suwaku plecaka Anieli?",
+      "answers": [
+        "Mapa szkoły",
+        "Niebieska klamka",
+        "Breloczek w kształcie żółtej łódki",
+        "Kredka złamana na trzy części"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plecak stoi przy szafie z żółtą łódką przy suwaku."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jakich drzwi szuka pierwszego dnia?",
+      "answers": [
+        "Żółtych",
+        "Zielonych",
+        "Czerwonych",
+        "Niebieskich"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tata pyta o salę z niebieskimi drzwiami."
+    },
+    {
+      "type": "single_choice",
+      "question": "Do czego tata porównuje stary system alarmowy?",
+      "answers": [
+        "Do reakcji na lwa, nawet gdy lwa nie ma",
+        "Do dzwonka na lekcję",
+        "Do mapy korytarza",
+        "Do przyjaciela"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że alarm włącza się też wtedy, gdy czeka nas coś nowego, nie tylko lew."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kogo poznaje w klasie?",
+      "answers": [
+        "Nauczycielkę sprzed roku",
+        "Leona",
+        "Tatę na korytarzu",
+        "Chłopca bez imienia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi tacie, że poznała Leona."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym alarm nie jest?",
+      "answers": [
+        "Powodem, by się rozejrzeć",
+        "Sygnałem",
+        "Przepowiednią",
+        "Czymś, co może wrócić"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aniela wie, że alarm jest sygnałem, a nie przepowiednią."
+    }
+  ]
+}

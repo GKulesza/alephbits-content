@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Po czym Dalia poznaje, że w domu coś jest nie tak?",
+      "answers": [
+        "Po ciszy w kuchni",
+        "Po krzyku mamy",
+        "Po dzwonku taty",
+        "Po zupie cioci"
+      ],
+      "correctIndex": 0,
+      "explanation": "Z kuchni nie dochodzi żaden dźwięk."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co mówi mama?",
+      "answers": [
+        "Że idzie do pracy",
+        "Że chyba dopadło ją przeziębienie",
+        "Że zgubiła notes",
+        "Że pudełko jest zepsute"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ma gorączkę i zachrypnięty głos."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak mama nazywa metalowe pudełko?",
+      "answers": [
+        "Szkatułką na listy",
+        "Apteczką",
+        "Pudełkiem na spokojne rzeczy",
+        "Pudełkiem po herbacie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że to chyba najładniejsza nazwa, jaką dziś słyszała."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto przynosi zupę?",
+      "answers": [
+        "Lekarz",
+        "Tata",
+        "Sąsiadka",
+        "Ciocia Irena"
+      ],
+      "correctIndex": 3,
+      "explanation": "Przez dwa dni tata zajmuje się domem, a ciocia Irena przynosi zupę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co zostaje na dnie otwartego pudełka?",
+      "answers": [
+        "Kredki, notes i zakładka",
+        "Termometr",
+        "Chusteczki",
+        "Łyżeczka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Na dnie zostały kredki, notes i zakładka do następnej strony."
+    }
+  ]
+}

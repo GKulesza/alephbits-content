@@ -1,0 +1,24 @@
+{
+  "packId": "vrz53zvm:pl",
+  "bookId": "vrz53zvm",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-14",
+  "lastReviewedAt": "2026-12-14",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/28 CollectionTwentyEight.md. Inspiration date 2023-12-05."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "iZykmlwepz4"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Eight import — Polish only."
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Kim jest Rufin?",
+      "answers": [
+        "Sroką",
+        "Niedźwiedziem",
+        "Dzięciołem",
+        "Psem o rudych uszach"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rufin jest psem, który wywącha ciastka nawet przez drzwi spiżarni."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak przedstawia się niedźwiedź?",
+      "answers": [
+        "Nazywa się Mruk",
+        "Nazywa się Rufin",
+        "Nie podaje imienia",
+        "Nazywa się Grzmot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mówi, że nazywa się Mruk i że brzmi, jakby był zły."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego niedźwiedź nie zamierza robić?",
+      "answers": [
+        "Śpiewać basem",
+        "Gonić Rufina",
+        "Zostać pod bukiem",
+        "Oddać kasztanów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zatrzymuje się z daleka i mówi, że nie zamierza go gonić."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co według Rufina Mruk znalazł?",
+      "answers": [
+        "Koszyk kasztanów",
+        "Nowy, cichszy głos",
+        "Miejsce dla głosu, który już ma",
+        "Inne futro"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że to coś lepszego niż nowy głos."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Rufin obiecuje przynieść następnym razem?",
+      "answers": [
+        "Nowy koszyk bez dziur",
+        "Więcej szyszek",
+        "Grzyby",
+        "Mniej kasztanów"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kasztany ciągle wypadają mu z koszyka."
+    }
+  ]
+}
