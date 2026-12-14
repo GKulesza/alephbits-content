@@ -1,0 +1,7 @@
+book_id: "0r5dtxv2"
+created: "2026-12-14"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_srebrna_rama_bez_szkla"
+legacy_slug: "srebrna-rama-bez-szkla"

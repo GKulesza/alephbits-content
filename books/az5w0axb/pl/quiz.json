@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Wera dopisuje na tablicy pierwszego dnia?",
+      "answers": [
+        "Zbudować coś wielkiego",
+        "Warsztat różnych pomysłów",
+        "Nie naprawiamy dachu",
+        "Tylko pozytywka"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pod pytaniem dopisuje, żeby zbudować coś wielkiego."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co pan Gwidon robi, gdy woda płynie ku gniazdku?",
+      "answers": [
+        "Każe wejść na stół",
+        "Wychodzi na dach w burzę",
+        "Wyłącza zasilanie przy głównym wyłączniku",
+        "Prosi Lotę o więcej bułeczek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wyłącza zasilanie i każe odsunąć się od ściany."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wypada z pozytywki podczas naprawy?",
+      "answers": [
+        "Drewniany dach",
+        "Mała sprężynka",
+        "Kreda",
+        "Klucz pana Gwidona"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mała sprężynka toczy się pod szafę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis wisi na wejściu, gdy warsztat jest gotowy?",
+      "answers": [
+        "Zbudować coś wielkiego",
+        "Sobotni dzień wspólnych pomysłów",
+        "Warsztat różnych pomysłów",
+        "Tylko dla Wery"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nowa tabliczka mówi o warsztacie różnych pomysłów."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co umie chłopiec, który przychodzi z domkiem?",
+      "answers": [
+        "Naprawiać dachy",
+        "Piekć bułeczki",
+        "Rozpoznawać ptaki",
+        "Rysować okna"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że umie rysować okna."
+    }
+  ]
+}

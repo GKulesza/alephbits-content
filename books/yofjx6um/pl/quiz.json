@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jaki napis siostra umieszcza na przedniej szybie kartonowego autobusu?",
+      "answers": [
+        "Ostatni kurs",
+        "Zajezdnia",
+        "Linia do wszystkich miejsc",
+        "Przystanek pod wielką górą"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na szybie jest napis: linia do wszystkich miejsc."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się jeden z przystanków w wannie?",
+      "answers": [
+        "Zatoka Kwa-Kwa",
+        "Wielka góra",
+        "Zajezdnia budyniowa",
+        "Biała gwiazdka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alma wymyśla Zatokę Kwa-Kwa."
+    },
+    {
+      "type": "single_choice",
+      "question": "Po co zostawiono białą gwiazdkę?",
+      "answers": [
+        "Żeby zakryć okno",
+        "Na coś, co dopiero się wydarzy",
+        "Jako bilet dla kaczki",
+        "Żeby Alma nie zasnęła"
+      ],
+      "correctIndex": 1,
+      "explanation": "Siostra mówi, że zostawiły ją na coś, co dopiero się wydarzy."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Alma żegna siostrę?",
+      "answers": [
+        "Dobranoc, kierowczyni",
+        "Dobranoc, budowniczko przystanków",
+        "Dobranoc, pani z biletami",
+        "Dobranoc, zajezdnio"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi: dobranoc, budowniczko przystanków."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie w wyobraźni Almy kończy się ostatni kurs?",
+      "answers": [
+        "Przy czerwonym dachu autobusu",
+        "W łazience",
+        "Na dywanie przy ziemniaczanym oknie",
+        "Przy białej gwiazdce bez nazwy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na końcu trasy czeka biała gwiazdka."
+    }
+  ]
+}

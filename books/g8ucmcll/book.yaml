@@ -1,0 +1,7 @@
+book_id: "g8ucmcll"
+created: "2026-12-14"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_kartonik_z_dwoma_wyjsciami"
+legacy_slug: "kartonik-z-dwoma-wyjsciami"

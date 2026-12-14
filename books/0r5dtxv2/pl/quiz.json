@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co pojawia się na tafli, gdy Oreliana pyta o piękno?",
+      "answers": [
+        "Jej własna korona",
+        "Słowa, że najpiękniejsze jest to, co sprawia, że ktoś inny rozkwita",
+        "Puste szkło",
+        "Sala pełna luster"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lustro pisze, że najpiękniejsze jest to, co sprawia, że ktoś inny rozkwita."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego stara tafla pęka?",
+      "answers": [
+        "Bo Faryn upuszcza skrzynię",
+        "Bo szklarz odmawia pracy",
+        "Bo królowa każe zdjąć ją tego samego dnia",
+        "Bo rama ma tylko sześć gwiazdek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Oreliana nie daje tygodnia i każe zrobić to dziś."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto układa odłamki w mozaikę?",
+      "answers": [
+        "Nadworny szklarz sam",
+        "Faryn",
+        "Hafciarka",
+        "Ogrodniczka"
+      ],
+      "correctIndex": 3,
+      "explanation": "Faryn wybiera układ i dopasowuje brzegi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie trafia nowe, gładkie zwierciadło?",
+      "answers": [
+        "Do prywatnej komnaty królowej",
+        "Do srebrnej ramy na święcie",
+        "Do warsztatu Faryn na stałe",
+        "Do piekarni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Królowa każe schować je w prywatnej komnacie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Faryn zostawia na dole mozaiki?",
+      "answers": [
+        "Portret królowej większy od innych",
+        "Niewielki jasny fragment bez obrazu",
+        "Siedem nowych gwiazdek",
+        "Jedwabną chustę"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zostawia jasny fragment jako miejsce na kolejną historię."
+    }
+  ]
+}

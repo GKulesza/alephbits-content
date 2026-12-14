@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co naprawdę tworzy wielkiego ptaka na zasłonie?",
+      "answers": [
+        "Płaszcz taty",
+        "Parasol",
+        "Kartonowa szafa",
+        "Duża jasna ćma między lampką a zasłoną"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ćma przelatuje między lampką a zasłoną i jej cień rośnie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Skąd bierze się stukanie za oknem?",
+      "answers": [
+        "Dziób ptaka",
+        "Luźny sznureczek od rolety",
+        "Gałąź jabłoni",
+        "Klamka"
+      ],
+      "correctIndex": 0,
+      "explanation": "Luźny sznureczek od rolety uderza o ramę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kiedy cień na zasłonie robi się ogromny?",
+      "answers": [
+        "Gdy przedmiot jest daleko od światła",
+        "Gdy gaśnie lampka",
+        "Gdy przedmiot znajduje się blisko światła",
+        "Gdy zasłona jest mokra"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tata pokazuje, że blisko światła cień może być ogromny."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Kalista przynosi następnego wieczoru?",
+      "answers": [
+        "Szklankę na ćmę",
+        "Nową zasłonę",
+        "Latarkę taty",
+        "Kartonową figurkę ptaka"
+      ],
+      "correctIndex": 2,
+      "explanation": "Przynosi kartonową figurkę ptaka z szkolnego przedstawienia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Kalista widzi w falujących smugach kilka dni później?",
+      "answers": [
+        "Niedźwiedzia na fotelu",
+        "Żagiel",
+        "Koronę ćmy",
+        "Plecak"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cień przypomina jej żagiel rozpięty nad spokojnym morzem."
+    }
+  ]
+}

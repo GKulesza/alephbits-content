@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jaką książeczkę Mirta znajduje w szafie babci?",
+      "answers": [
+        "Jeża, który zgubił kałużę, z pustą ostatnią stroną",
+        "Zeszyt pana Wacława",
+        "Historię o młynie",
+        "Mapę Kastelu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na okładce jest jeż w kaloszach, a ostatnia kartka jest pusta."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak myszka Nelki chce się odzywać?",
+      "answers": [
+        "Piszczeniem",
+        "Trzema uderzeniami ogonka",
+        "Śpiewem",
+        "Drapaniem w drzwi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gdy chce kogoś zawołać, robi trzy uderzenia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego Nelka nie chce, żeby myszka mieszkała w młynie?",
+      "answers": [
+        "Bo młyn jest za mały",
+        "Bo nie ma tam nietoperzy",
+        "Bo byłoby za głośno i myszka nie usłyszałaby swoich stuknięć",
+        "Bo babcia nie lubi młynów"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że w młynie byłoby za głośno."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nietoperz odpowiada na trzy stuknięcia?",
+      "answers": [
+        "Przylatuje od razu",
+        "Nie odpowiada nigdy",
+        "Jednym puknięciem",
+        "Trzema głośnymi krzykami"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rozlega się pojedyncze puknięcie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Mirta rysuje na pustej stronie starego zeszyciku?",
+      "answers": [
+        "Całą historię myszki",
+        "Jeża w kaloszach od nowa",
+        "Młyn",
+        "Małe trzy kreski"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na dawnej stronie rysuje tylko trzy kreski."
+    }
+  ]
+}

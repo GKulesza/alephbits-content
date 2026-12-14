@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Na jakie święto Tilia ma narysować mapę Kastelu?",
+      "answers": [
+        "Święto Otwartych Bram",
+        "Dzień promu",
+        "Jarmark złotego tuszu",
+        "Otwarcie studni"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pani Zorena szuka osoby do mapy na Święto Otwartych Bram."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego pani Zorena nie chce na złotej mapie?",
+      "answers": [
+        "Fontann",
+        "Starego mostu, studni i błotnistych ulic",
+        "Pałacu galerii",
+        "Nazwisk turystów"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uważa stary most i zaułek przy studni za brzydkie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Tilia odsłania na wystawie?",
+      "answers": [
+        "Tylko złote aleje",
+        "Pusty kontrakt",
+        "Warstwę z drogami, którymi naprawdę chodzą mieszkańcy",
+        "Nowy prom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unosi bibułkę i pokazuje uliczki, studnię i błoto."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co pani Zorena przekreśla w gabinecie?",
+      "answers": [
+        "Szkic wieloryba",
+        "Nazwisko Tilii na mapie",
+        "Drogę przy murze",
+        "Swoje nazwisko na kontrakcie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Przekreśla na kontrakcie swoje nazwisko obok nazwiska Tilii."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki szyld wiesza Tilia na warsztacie?",
+      "answers": [
+        "Złote mapy Zoreny",
+        "Mapy do patrzenia i mapy do chodzenia",
+        "Tylko dla turystów",
+        "Prom ojca"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na drzwiach wisi szyld o mapach do patrzenia i do chodzenia."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "packId": "g8ucmcll:pl",
+  "bookId": "g8ucmcll",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-14",
+  "lastReviewedAt": "2026-12-14",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/29 CollectionTwentyNine.md. Inspiration date 2026-09-29."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "GkKBz-2zHJc"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Nine import — Polish only."
+}

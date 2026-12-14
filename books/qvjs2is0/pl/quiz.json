@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Czego brakuje zegarom w poniedziałek rano?",
+      "answers": [
+        "Wahadeł",
+        "Kukułek",
+        "Wskazówek",
+        "Cyfr"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zegar nad biurkiem nie ma wskazówek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kim jest Przesypnik?",
+      "answers": [
+        "Zegarmistrzem pana Leona",
+        "Kuzynem Poli",
+        "Piekarzem z ulicy",
+        "Stworkiem, który zbiera minuty, których nikt nie zauważa"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że zbiera minuty, których nikt nie zauważa."
+    },
+    {
+      "type": "single_choice",
+      "question": "O co Pola prosi Jędrka przy niedokończonej łódce?",
+      "answers": [
+        "Żeby zbudowali ją razem",
+        "Żeby schował klej",
+        "Żeby oddał jej słoik",
+        "Żeby poszedł do sklepu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pyta, czy mogą zrobić to razem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czym płyną po kałuży, zanim drewniana łódka jest gotowa?",
+      "answers": [
+        "Papierową łódką z zeszytu",
+        "Próbnym statkiem z kory",
+        "Metalową łyżką",
+        "Korkiem od słoika"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jędrek proponuje próbny statek z kory."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Jędrek dopisuje przy budowaniu łódki następnego dnia?",
+      "answers": [
+        "Samą naprawę zwrotnicy",
+        "Godzinę bez Poli",
+        "Wspólną pracę z Polą po śniadaniu",
+        "Tykanie słoika"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zapisuje wspólną pracę z Polą po śniadaniu."
+    }
+  ]
+}

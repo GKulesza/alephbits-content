@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Ile kieszeni ma peleryna ze skrzynki?",
+      "answers": [
+        "Trzy",
+        "Pięć",
+        "Siedem",
+        "Dziewięć"
+      ],
+      "correctIndex": 2,
+      "explanation": "Peleryna ma siedem kieszeni obszytych różnymi nićmi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Felek zachowuje się wobec Tobika, gdy nosi pelerynę?",
+      "answers": [
+        "Ćwiczy z nim wiersz",
+        "Śmieje się, że nie rozumie, jak można tak przeżywać wierszyk",
+        "Oddaje mu srebrną kieszeń",
+        "Siada z jego mamą"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mówi, że nie rozumie, jak można tak przeżywać zwykły wierszyk."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Felek robi z peleryną tuż przed wejściem na scenę?",
+      "answers": [
+        "Zakłada ją i kłania się",
+        "Zostawia ją babci w domu",
+        "Składa ją i chowa do plecaka",
+        "Oddaje ją Tobikowi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Składa materiał i chowa go do plecaka."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak wypada jego występ bez peleryny?",
+      "answers": [
+        "Bez żadnej pomyłki i bardzo głośno",
+        "Myli słowo, czyta dalej i dostaje brawa",
+        "Schodzi ze sceny w połowie",
+        "Czyta wiersz Tobika"
+      ],
+      "correctIndex": 1,
+      "explanation": "Przy drugim wersie myli słowo, potem czyta cały wiersz."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co babcia przyszywa do plecaka?",
+      "answers": [
+        "Srebrną magiczną kieszeń",
+        "Guzik w kształcie gwiazdy",
+        "Zwykłą kieszonkę na kartkę z wierszem",
+        "Całą pelerynę"
+      ],
+      "correctIndex": 2,
+      "explanation": "Uszywa kieszonkę, która mieści kartkę z wierszem."
+    }
+  ]
+}

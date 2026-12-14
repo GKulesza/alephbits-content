@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jakiego kota Kaja spotyka w schronisku?",
+      "answers": [
+        "Małego puszystego kociaka",
+        "Pestkę o grafitowym futerku i czterech białych łapkach",
+        "Kota, który od razu wskakuje na kolana",
+        "Białego kota z czarnym ogonem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Opiekunka przedstawia Pestkę o grafitowym futerku."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego pierwszy karton nie jest dobrym schronieniem?",
+      "answers": [
+        "Jest za mały na drapak",
+        "Ma za dużo okien",
+        "Stoi przy kuwecie",
+        "Ma tylko jedno wejście"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kaja rozumie, że przy jednym wejściu kot nie ma innej drogi wyjścia."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Kaja wiesza na drzwiach przed gośćmi?",
+      "answers": [
+        "Zaproszenie do pałacu",
+        "Prośbę, żeby nie wchodzić, bo Pestka odpoczywa",
+        "Zdjęcie ze schroniska",
+        "Tabliczkę tylko dla króla"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wiesza kartkę, że Pestka odpoczywa i prosi, by nie wchodzić."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak Pestka okazuje Kai bliskość wieczorem?",
+      "answers": [
+        "Wskakuje na kolana i mruczy",
+        "Otarł policzek o jej dłoń i kładzie się przy krześle",
+        "Siada na książce",
+        "Wraca do transportera"
+      ],
+      "correctIndex": 1,
+      "explanation": "Otarł policzek o dłoń i położył się przy krześle."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki napis Kaja przykleja do kartonu na końcu?",
+      "answers": [
+        "Wstęp tylko dla króla",
+        "Jedno wejście",
+        "Dwa wyjścia. Żadnych zamkniętych dróg",
+        "Nie budzić"
+      ],
+      "correctIndex": 2,
+      "explanation": "Na czystej stronie tabliczki pisze o dwóch wyjściach."
+    }
+  ]
+}

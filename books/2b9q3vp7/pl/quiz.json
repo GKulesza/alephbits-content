@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Co Kornel zapisuje na trzeciej stronie zeszytu?",
+      "answers": [
+        "Nazwę Morza Spokoju",
+        "Znaleźć krater, na którego ścianie widać cień",
+        "Godzinę kolejki",
+        "Imię pani Miry"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chce zobaczyć krater, na którego ścianie widać cień."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Iga szuka w okularze przez większość kolejki?",
+      "answers": [
+        "Cienia na ścianie krateru",
+        "Czerwonej latarki",
+        "Granicy Morza Spokoju",
+        "Kopuły na tarasie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że musi znaleźć granicę Morza Spokoju."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co radzi tacie Kornelowi po pierwszej sobocie?",
+      "answers": [
+        "Żeby więcej nie przychodził",
+        "Żeby zabrał teleskop do domu",
+        "Żeby pokłócił się z Igą",
+        "Żeby spokojnie opowiedział pani Mirze, czego nie udało mu się zrobić"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tata mówi, że wystarczy spokojnie opowiedzieć, czego nie udało się zrobić."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak pani Mira zmienia obserwację w następną sobotę?",
+      "answers": [
+        "Daje każdemu osobny czas przy teleskopie",
+        "Zostawia dzieci same na tarasie",
+        "Chowa mapę Księżyca",
+        "Pozwala tylko Izie patrzeć bez końca"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zapisuje dwa cele i wyznacza każdemu osobny czas."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co wiszą na ścianie obserwatorium na końcu warsztatów?",
+      "answers": [
+        "Dwa osobne zeszyty",
+        "Wspólną mapę podpisaną imionami Kornela i Igi",
+        "Sam szkic krateru",
+        "Latarkę z czerwoną osłonką"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pani Mira wiesza wspólną mapę i podpisuje ją imionami obojga."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "packId": "0r5dtxv2:pl",
+  "bookId": "0r5dtxv2",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-14",
+  "lastReviewedAt": "2026-12-14",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/29 CollectionTwentyNine.md. Inspiration date 2019-07-06."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "Bu9xGXmIc0Q"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Nine import — Polish only."
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jakiego Mrużka wybiera Nadia na jarmarku?",
+      "answers": [
+        "Złotą Zorzę",
+        "Jasnozielonego, którego nazywa Drzemkiem",
+        "Mrużka w kształcie gruszki",
+        "Chmurkę"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wskazuje jasnozielonego Mrużka i zgadza się na imię Drzemek."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego jeszcze chce Otylia za Złotą Zorzę?",
+      "answers": [
+        "Lemoniady",
+        "Pudełka po zabawce",
+        "Bransoletki zrobionej dla kuzynki Heli",
+        "Drugiego Mrużka"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zatrzymuje wzrok na bransoletce, którą Nadia zrobiła dla Heli."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co jest pod złotą farbą?",
+      "answers": [
+        "Numer specjalnej edycji",
+        "Mosiężny księżyc",
+        "Zielony Drzemek",
+        "Zwykły różowy Mrużek"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pod złotą farbą prześwituje zwykły różowy materiał."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto oddaje Nadii Drzemka i bransoletkę?",
+      "answers": [
+        "Hela",
+        "Otylia po rozmowie z organizatorem",
+        "Mama sama kupuje nowe",
+        "Dziewczynka z sąsiedniego stoiska"
+      ],
+      "correctIndex": 0,
+      "explanation": "Opiekunka każe oddać rzeczy, a Otylia przynosi pudełko."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co zostaje na zielonym policzku Drzemka?",
+      "answers": [
+        "Bursztynowy koralik",
+        "Maleńka złota plamka",
+        "Różowa farba na całym brzuchu",
+        "Metka edycji"
+      ],
+      "correctIndex": 1,
+      "explanation": "Złota plamka nie schodzi i Nadia nazywa ją piegiem."
+    }
+  ]
+}

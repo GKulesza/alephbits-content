@@ -1,0 +1,7 @@
+book_id: "g4gq5zub"
+created: "2026-12-14"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_mapa_z_miejscem_na_bloto"
+legacy_slug: "mapa-z-miejscem-na-bloto"

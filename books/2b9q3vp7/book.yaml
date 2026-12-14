@@ -1,0 +1,7 @@
+book_id: "2b9q3vp7"
+created: "2026-12-14"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_dwie_mapy_na_jednym_niebie"
+legacy_slug: "dwie-mapy-na-jednym-niebie"

@@ -1,0 +1,7 @@
+book_id: "qvjs2is0"
+created: "2026-12-14"
+status: "official"
+default_locale: "pl"
+legacy_pack_ids:
+  - "polish_sloik_na_zgubione_minuty"
+legacy_slug: "sloik-na-zgubione-minuty"

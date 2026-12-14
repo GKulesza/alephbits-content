@@ -1,0 +1,24 @@
+{
+  "packId": "rohed0wa:pl",
+  "bookId": "rohed0wa",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "editorialStatus": "official",
+  "createdAt": "2026-12-14",
+  "lastReviewedAt": "2026-12-14",
+  "editors": [
+    "AlephBits Editorial"
+  ],
+  "aiAssistance": {
+    "used": true,
+    "tools": [],
+    "humanReview": "From Opowiadania Books/29 CollectionTwentyNine.md. Inspiration date 2026-02-16."
+  },
+  "sources": [
+    {
+      "type": "youtube",
+      "videoId": "2p1BE14y-ig"
+    }
+  ],
+  "revisionNotes": "Collection Twenty Nine import — Polish only."
+}

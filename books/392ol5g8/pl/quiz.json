@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jak wygląda kamień Lumika?",
+      "answers": [
+        "Jest biały i kwadratowy",
+        "Jest ciemnoszary i ma jasną żyłkę",
+        "Jest mokrym kasztanem",
+        "Jest kawałkiem kory"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kamień jest gładki, ciemnoszary i ma jasną żyłkę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czy Numa zna drogę za polaną?",
+      "answers": [
+        "Tak, leci przodem i wskazuje",
+        "Nie, może tylko towarzyszyć",
+        "Tak, bo mieszka w dolinie",
+        "Nie idzie z Lumikiem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Na pytanie, czy będzie wiedziała, którędy iść, odpowiada: nie."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co strąca Lumika do błota?",
+      "answers": [
+        "Numa",
+        "Mokry kasztan",
+        "Powalone drzewo",
+        "Kamień z kieszeni"
+      ],
+      "correctIndex": 0,
+      "explanation": "Z krzaków wytacza się mokry kasztan, a Lumiko wpada w kałużę."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co otwiera się przed nim za drzewami?",
+      "answers": [
+        "Znana polana z malinami",
+        "Norka z doniczką",
+        "Dolina z rzeką, której nazwy nie zna",
+        "Warsztat szewski"
+      ],
+      "correctIndex": 1,
+      "explanation": "Widzi dolinę i rzekę, których wcześniej nie znał."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie kamień zostaje po powrocie?",
+      "answers": [
+        "W kieszeni na zawsze",
+        "Przy progu, obok doniczki z mchem",
+        "Na dnie strumienia",
+        "W dziobie Numy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kładzie go obok doniczki z mchem."
+    }
+  ]
+}

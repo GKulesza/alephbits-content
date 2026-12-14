@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Dlaczego w Dolinie Siedmiu Strumieni nie wolno rozpalać domowych palenisk?",
+      "answers": [
+        "Bo glina pęka od słońca",
+        "Bo Darg nie umie rozpalić ognia",
+        "Bo dawny pożar strawił kilka domów",
+        "Bo w dolinie nie ma drewna"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wiatr porwał iskry i ogień strawił kilka domów."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Narel zabiera z kuźni?",
+      "answers": [
+        "Młot Darga",
+        "Szczypce",
+        "Lampkę z tłuszczem",
+        "Gliniane naczynie z żarem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chwyta naczynie, w którym żar jest przykryty popiołem."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co zajmuje się od iskry na placu?",
+      "answers": [
+        "Dach kuźni",
+        "Sucha mata z trzciny",
+        "Wełniane skarpety",
+        "Piwnica z korzeniami"
+      ],
+      "correctIndex": 0,
+      "explanation": "Iskra spada na suchą matę z trzciny."
+    },
+    {
+      "type": "single_choice",
+      "question": "Od czego zaczynają naukę ognia?",
+      "answers": [
+        "Od ogniska w każdej chacie",
+        "Od jednego wspólnego paleniska z dala od domów",
+        "Od zabrania wszystkich lampek",
+        "Od zakazu dzwonu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Darg proponuje jedno wspólne palenisko oddalone od domów."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Darg mówi o strachu przed ogniem?",
+      "answers": [
+        "Że strach trzeba całkowicie wymazać",
+        "Że ogień już nie jest groźny",
+        "Że strach może ostrzegać, ale nie powinien odbierać nauki",
+        "Że tylko kowale mogą się bać"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że strach może ostrzegać i nie powinien odbierać możliwości uczenia się."
+    }
+  ]
+}

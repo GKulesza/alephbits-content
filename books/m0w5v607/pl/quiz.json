@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jakiego słowa Kalina nie lubi?",
+      "answers": [
+        "Dlaczego",
+        "Nie",
+        "Kalosze",
+        "Wieloryb"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nie lubi słowa „nie”, bo wydaje jej się, że zamyka drzwi."
+    },
+    {
+      "type": "single_choice",
+      "question": "Czego Kalina nie chce oddać Tymkowi na podwórku?",
+      "answers": [
+        "Czerwonego klocka na dach wieży",
+        "Swoich kaloszy",
+        "Kredki",
+        "Książki o wielorybie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mówi, że klocek jest jej potrzebny do dachu."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego pani Jowita zatrzymuje pędzel Tymka?",
+      "answers": [
+        "Bo farba jest za droga",
+        "Bo wieloryb jest już skończony",
+        "Bo Kalina nie chce być malowana",
+        "Bo pędzel jest za duży"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kalina mówi, żeby jej nie malował, i pani to podtrzymuje."
+    },
+    {
+      "type": "single_choice",
+      "question": "Dlaczego mama zabrania biegania po schodach?",
+      "answers": [
+        "Bo Kalina może się potknąć i uderzyć",
+        "Bo schody są od kaloszy",
+        "Bo trzeba iść na wycieczkę",
+        "Bo Tymek czeka na dole"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mama mówi, że można się potknąć na wąskich schodach."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Kalina wybiera na śniadanie zamiast owsianki?",
+      "answers": [
+        "Kalosze",
+        "Kanapkę z pomidorem",
+        "Pędzel",
+        "Puzzle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Odmawia owsianki i prosi o kanapkę z pomidorem."
+    }
+  ]
+}

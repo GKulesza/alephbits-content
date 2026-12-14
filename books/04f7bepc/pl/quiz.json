@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Jaki sygnał dzwonka oznacza niebezpieczeństwo przy moście?",
+      "answers": [
+        "Jedno szybkie uderzenie",
+        "Trzy wolne uderzenia",
+        "Ciągłe dzwonienie",
+        "Dwa krótkie i jedno długie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trzy wolne uderzenia oznaczają niebezpieczeństwo."
+    },
+    {
+      "type": "single_choice",
+      "question": "Z czego zbudowane są domy trzech prosiąt?",
+      "answers": [
+        "Ze słomy, z gałęzi i z kamieni",
+        "Z cegły, z gliny i z lodu",
+        "Z desek promu",
+        "Z jednego wspólnego dachu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kłos buduje ze słomy, Sęczek z gałęzi, Grys z kamieni."
+    },
+    {
+      "type": "single_choice",
+      "question": "Kto ostrzega, że stary most jest podmyty?",
+      "answers": [
+        "Strażnik z drugiej strony rzeki",
+        "Kłos",
+        "Sęczek",
+        "Wilk o imieniu Płowiec"
+      ],
+      "correctIndex": 3,
+      "explanation": "Płowiec mówi, że część poręczy zniknęła."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak strażnik odpowiada na sygnał?",
+      "answers": [
+        "Trzema błyskami latarni",
+        "Głosem przez rzekę",
+        "Czerwonym dymem",
+        "Przybywa od razu po deskach"
+      ],
+      "correctIndex": 0,
+      "explanation": "W wieży zapalają się trzy błyski."
+    },
+    {
+      "type": "single_choice",
+      "question": "Gdzie na końcu wisi mosiężny dzwonek?",
+      "answers": [
+        "W kieszeni Juny",
+        "Na belce altany z trzema daszkami",
+        "Pod dębem Płowca",
+        "W domu Grysa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dzwonek wisi na wspólnej belce nad trzema daszkami."
+    }
+  ]
+}

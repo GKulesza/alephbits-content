@@ -1,0 +1,67 @@
+{
+  "title": "Sprawdź zrozumienie",
+  "generatedBy": "compile_pack",
+  "generatedFrom": "reading-pack.md",
+  "questions": [
+    {
+      "type": "single_choice",
+      "question": "Do czego służył grzebień z wiśniowego drewna?",
+      "answers": [
+        "Do spinania spódnicy Wery",
+        "Do wystawy szkolnej o nowych spinkach",
+        "Mama czesała nim włosy Taisy",
+        "Do zdejmowania zdjęć ze ściany"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tym grzebieniem czesała ją mama."
+    },
+    {
+      "type": "single_choice",
+      "question": "Co Wera mówi o zdjęciu mamy?",
+      "answers": [
+        "Że tata chciał odświeżyć dom",
+        "Że zdjęcie spadło samo",
+        "Że nauczycielka kazała je schować",
+        "Że Taisa je zabrała"
+      ],
+      "correctIndex": 3,
+      "explanation": "Twierdzi, że tata uważa, iż dobrze byłoby odświeżyć dom."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jak nazywa się szkolna wystawa?",
+      "answers": [
+        "Przedmiot z historią",
+        "Spinki Wery",
+        "Dom z otwartymi drzwiami",
+        "Gniazdo bociana"
+      ],
+      "correctIndex": 0,
+      "explanation": "W szkole ogłaszają wystawę Przedmiot z historią."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaką decyzję podejmuje ojciec po rozmowie?",
+      "answers": [
+        "Zostawia Werę i wyjeżdża",
+        "Kończy wspólne mieszkanie i odwołuje zaręczyny",
+        "Każe Taisie przeprosić",
+        "Chowa grzebień"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mówi, że wspólne zamieszkanie się kończy, a zaręczyny są odwołane."
+    },
+    {
+      "type": "single_choice",
+      "question": "Jaki wychodzi trzeci warkocz ojca?",
+      "answers": [
+        "Idealnie równy",
+        "Tak ciasny jak lina",
+        "Krzywy, i nikt go nie rozplata",
+        "Z nową spinką Wery"
+      ],
+      "correctIndex": 2,
+      "explanation": "Włosy nie układają się idealnie, a nikt nie próbuje rozplątać warkocza."
+    }
+  ]
+}
